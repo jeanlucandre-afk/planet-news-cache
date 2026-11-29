@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "sporting-cierra-fuerte-con-victoria-y-entra-con-todo-a-semifinales",
+      "title": "Sporting cierra fuerte con victoria y entra con todo a semifinales",
+      "category": "Costa Rica",
+      "bullets_20s": "• Sporting logró su clasificación a las semifinales tras un destacado partido final.\n• Este triunfo refuerza la confianza del equipo en el Torneo Apertura 2026.\n• Clasificación en tercer lugar no detiene el impulso del equipo hacia el campeonato.\n• La capacidad de competir a alto nivel fue evidenciada en los últimos encuentros.\n• El equipo demuestra crecimiento y cohesión en la recta final del torneo.",
+      "source_name": "Milton Montenegro",
+      "source_url": "https://www.nacion.com/puro-deporte/sporting-cierra-fuerte-con-victoria-y-entra-con/E6O6YW4CZJBLJFUREGO7Y2KSOU/story/",
+      "publish_date": "2026-11-29T03:03:56.000Z",
+      "teaser": "Lo clave en 20 segundos: Sporting avanza a semifinales con un gran triunfo en el torneo.",
+      "image_url": "https://www.nacion.com/resizer/v2/FPWZUIF74NFBJF5ZP764UPQSRQ.jpeg?smart=true&auth=97e9692d3a4bc9de290c7b0469cbe8de4f8b5ac2f6833fdec22e1aff367951f2&width=1440",
+      "description": "Aunque clasificó en tercer lugar, Sporting sacó un nuevo triunfo y demostró que está en capacidad de competir en este Torneo Apertura 2026.",
+      "featured": false
+    },
+    {
+      "slug": "cuando-sera-el-eclipse-solar-mas-largo-del-siglo-que-convertira-el-dia-en-noche-no-se-repetira-en-mas-de-156-anos",
+      "title": "¿Cuándo será el eclipse solar más largo del siglo que convertirá el día en noche? No se repetirá en más de 156 años",
+      "category": "Ciencia",
+      "bullets_20s": "• El próximo eclipse solar total será el 2 de agosto de 2027, despierta gran expectativa en el mundo.\n• Se pronostica que será el más largo del siglo, convirtiendo el día en noche durante varios minutos.\n• La trayectoria del eclipse abarcará varios países y se podrá observar desde distintas regiones.\n• Expertos advierten sobre la importancia de proteger la vista al observar el fenómeno astronómico.\n• Este tipo de eventos astronómicos generan interés tanto en científicos como en turistas.",
+      "source_name": "El  Comercio",
+      "source_url": "https://www.nacion.com/ciencia/cuando-sera-el-eclipse-solar-mas-largo-del-siglo/FFJFGR2QQFETTE5VMTAPVF73X4/story/",
+      "publish_date": "2026-11-29T03:03:00.000Z",
+      "teaser": "Lo clave en 20 segundos: El eclipse solar total más largo ocurrirá el 2 de agosto de 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/WVPBBX7AZ5CU5IWAQPVS26QEFQ.jpg?smart=true&auth=720231d9286f4671493dd974656987310c254f3d203a51896050a0296b22d67e&width=1440",
+      "description": "El eclipse solar total más largo del siglo XXI ocurrirá el 2 de agosto de 2027, según la NASA. Conozca cuánto durará, cuál será su trayectoria y desde qué países podrá observarse.",
+      "featured": false
+    },
+    {
       "slug": "mision-hera-revela-un-crater-del-tamano-de-un-estadio-en-asteroide-tras-impacto-de-una-nave-espacial",
       "title": "Misión Hera revela un cráter del tamaño de un estadio en asteroide tras impacto de una nave espacial",
       "category": "Ciencia",
@@ -316,13 +342,13 @@
       "slug": "el-tribunal-del-mar-rechaza-el-reclamo-de-argentina-para-frenar-sea-lion-el-proyecto-petrolero-britanico-en-las-islas-ma",
       "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
       "category": "Mundo",
-      "bullets_20s": "• El Tribunal del Mar ha tomado una decisión crucial sobre el proyecto petrolero Sea Lion en las Malvinas.\n• Argentina considera el proyecto como una amenaza a su soberanía en el océano Atlántico sur.\n• El gobierno argentino ha calificado el desarrollo de petróleo como urgente y peligroso para la región.\n• Este fallo podría afectar las relaciones diplomáticas entre Argentina y el Reino Unido en el futuro.\n• La situación en las islas Malvinas sigue siendo un tema delicado e importante en la política regional.",
+      "bullets_20s": "• El Tribunal del Mar toma decisiones sobre conflictos marítimos y soberanía territorial.\n• Argentina ha expresado su preocupación sobre el impacto ambiental del proyecto petrolero.\n• Las islas Malvinas son un territorio disputado entre Argentina y Reino Unido.\n• El gobierno argentino considera el proyecto un acto de ocupación y provocación.\n• El proyecto Sea Lion podría permitir la explotación de recursos naturales en la región.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-28T13:38:45.000Z",
-      "teaser": "Lo clave en 20 segundos: El Tribunal del Mar rechaza el reclamo argentino sobre el proyecto Sea Lion.",
+      "teaser": "Lo clave en 20 segundos: Tribunal del Mar rechaza reclamo de Argentina sobre proyecto en Malvinas.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/53ce/live/6d075370-eb25-11f1-bb10-912617c39af7.jpg",
-      "description": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
+      "description": "El gobierno de Javier Milei ha calificado el proyecto como un 'peligro claro y urgente' que permitiría afianzar la 'ocupación' de las islas.",
       "featured": false
     },
     {
@@ -362,19 +388,6 @@
       "teaser": "Lo clave en 20 segundos: el tráfico en la ruta 604 se agrava, afectando la movilidad de todos los usuarios.",
       "image_url": "https://www.nacion.com/resizer/v2/HWQUK2RFGRGPJFIVPMTSGWOVK4.png?smart=true&auth=13b240b0fab5c371f6efd89ffefa1e052b04a2d7fa0cfd6b35036fca7d49e1a3&width=1440",
       "description": "La ruta nacional 604, que pasa por Pitahaya, está siendo usada por buses de transporte público, camiones repartidores y hasta plataformas.",
-      "featured": false
-    },
-    {
-      "slug": "de-espana-a-uruguay-la-herramienta-interactiva-que-permite-ver-la-crisis-global-de-vivienda-pais-por-pais-y-las-posibles",
-      "title": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
-      "category": "Mundo",
-      "bullets_20s": "• La crisis de la vivienda se siente de manera global y sus efectos son preocupantes.\n• Expertos analizan historias de distintos países sobre la falta de acceso a vivienda.\n• Las herramientas interactivas permiten visualizar la crisis en tiempo real y con datos actualizados.\n• Iniciativas en varios países buscan proponer soluciones viables y accesibles para todos.\n• Es necesario un enfoque integral que considere la diversidad de realidades en cada país.",
-      "source_name": "BBC Mundo",
-      "source_url": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo?at_medium=RSS&at_campaign=rss",
-      "publish_date": "2026-11-28T12:49:14.000Z",
-      "teaser": "Lo clave en 20 segundos: La vivienda es un desafío mundial, descubre historias y soluciones interactivas.",
-      "image_url": "",
-      "description": "Analizamos por qué la vivienda se ha vuelto inaccesible para muchos a través de historias de España, Nigeria e India, entrevistas con expertos y datos interactivos.",
       "featured": false
     },
     {
@@ -524,11 +537,11 @@
       "slug": "erika-cheung-la-joven-que-crecio-en-la-pobreza-y-termino-exponiendo-el-fraude-multimillonario-de-elizabeth-holmes-con-th",
       "title": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
       "category": "Mundo",
-      "bullets_20s": "• Erika Cheung, nacida en la pobreza, se convirtió en una voz contra el fraude empresarial.\n• Theranos prometía revolucionar el sector salud, pero sus métodos eran engañosos.\n• La joven denunció irregularidades en los resultados de pruebas médicas.\n• Su coraje ayudó a exponer una de las estafas más grandes de la década.\n• El caso generó debates sobre ética en la tecnología y la salud.\n• Cheung inspiró a otras personas a denunciar fraudes en el ámbito tecnológico.\n• La historia destaca la importancia de la transparencia en las startups.\n• El impacto de su denuncia resonó en el mundo empresarial y mediático.\n• Erika representa un ejemplo de integridad y valentía en un entorno desafiante.",
+      "bullets_20s": "• Erika Cheung es una joven que se enfrentó a un entorno complicado desde su infancia.\n• Trabajo en Theranos, una empresa que prometía innovaciones en la salud y la tecnología.\n• Descubrió irregularidades en la operación de pruebas médicas de la compañía.\n• Su valentía la llevó a denunciar el fraude a las autoridades competentes.\n• El caso de Theranos ha sido un referente en la ética empresarial y la innovación.\n• El escándalo ha tenido repercusiones en la industria tecnológica y de salud.\n• Erika se convierte en un modelo a seguir para quienes luchan por la verdad.\n• Se discute la importancia de la transparencia en el sector tecnológico hoy en día.\n• Las lecciones del caso Theranos siguen siendo relevantes en el mundo empresarial.\n• La historia de Erika destaca la valentía en la búsqueda de justicia y ética.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c60qjwen98jdo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-28T09:59:57.000Z",
-      "teaser": "Lo clave en 20 segundos: Erika Cheung expone el fraude de Theranos y se convierte en un símbolo de valentía.",
+      "teaser": "Lo clave en 20 segundos: La valiente denuncia de Erika Cheung expone fraudes en la industria tecnológica.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/80ce/live/c66ee8b0-e4ef-11f1-8781-bf15c9202663.jpg",
       "description": "Recién graduada, empezó a trabajar en una pujante empresa tecnológica que prometía revolucionar la atención médica. Pero descubrió algo oscuro y se atrevió a denunciarlo.",
       "featured": false
@@ -615,11 +628,11 @@
       "slug": "el-pais-cuya-revolucion-solar-ha-sido-tan-exitosa-que-su-red-electrica-se-esta-desmoronando",
       "title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
       "category": "Mundo",
-      "bullets_20s": "• Pakistán ha visto un aumento notable en la energía solar gracias a iniciativas ciudadanas.\n• La cuota de energía solar ha crecido del 1% al 28% en corto tiempo.\n• Este crecimiento ha generado presiones sobre la red eléctrica existente del país.\n• Los ciudadanos están aprovechando los paneles solares para reducir costos de energía.\n• Sin embargo, la infraestructura eléctrica no está preparada para esta transición rápida.\n• Las autoridades enfrentan desafíos significativos para estabilizar la red eléctrica.\n• Es crucial encontrar un balance entre la energía renovable y la infraestructura tradicional.\n• Expertos advierten sobre el riesgo de apagones debido a esta rápida adopción solar.\n• El futuro energético de Pakistán dependerá de la modernización de su red eléctrica.\n• La experiencia de Pakistán puede ser lección útil para otros países en desarrollo.",
+      "bullets_20s": "• Pakistán ha visto un crecimiento notable en la energía solar en los últimos años.\n• Los ciudadanos han instalado paneles solares en masiva escala como respuesta al consumo.\n• La cuota de energía solar ha aumentado de un 1% a un 28% en su red eléctrica.\n• Sin embargo, este éxito ha generado tensiones en la infraestructura eléctrica nacional.\n• Están surgiendo problemas serios en la gestión de la red eléctrica en el país.\n• Las autoridades deben encontrar un balance entre la producción y la demanda de energía.\n• La revolución solar también plantea desafíos en regulación y mantenimiento.\n• El impacto en el medio ambiente y la economía local es objeto de análisis.\n• Se requieren inversiones para modernizar la infraestructura eléctrica de Pakistán.\n• La situación podría servir como lección para otras naciones en transición energética.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-28T03:21:41.000Z",
-      "teaser": "Lo clave en 20 segundos: Pakistán avanza en energía solar, pero su red eléctrica enfrenta serios problemas.",
+      "teaser": "Lo clave en 20 segundos: Éxito en energía solar en Pakistán, pero problemas serios en su red eléctrica.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7f9b/live/9d67ed20-e29e-11f1-8dda-8925a81c3da5.jpg",
       "description": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
       "featured": false
@@ -797,13 +810,13 @@
       "slug": "feria-del-ciemtec-reunio-36-proyectos-estudiantiles-en-el-40-aniversario-de-ingenieria-en-materiales",
       "title": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
       "category": "Costa Rica",
-      "bullets_20s": "• La feria del CIEMTEC presentó 36 proyectos en el marco del 40 aniversario de Ingeniería en Materiales.\n• Se expusieron innovaciones en salud, automatización y el manejo de residuos peligrosos.\n• Entre los proyectos, se diseñó una válvula para sistemas hidráulicos de agua, mejorando su eficiencia.\n• Dispositivos médicos como audífonos y sistemas de monitoreo fueron destacados en la presentación.\n• Los estudiantes usaron tecnología como impresión 3D y modelado CAD para sus prototipos.\n• La feria fomentó la colaboración entre estudiantes y empresas del sector tecnológico.\n• Prototipos basados en biomateriales ofrecieron soluciones para la salud y el bienestar.\n• Se discutió el aprovechamiento de residuos y sostenibilidad en la ingeniería de materiales.\n• La participación de estudiantes mostró el alto nivel de innovación en la educación superior.\n• Investigaciones en materiales avanzados fueron parte clave de la exhibición realizada.",
+      "bullets_20s": "• La feria se llevó a cabo en el 40 aniversario de la Escuela de Ciencia e Ingeniería.\n• Se presentaron 36 proyectos, destacando diversas áreas de la ingeniería en materiales.\n• Se mostraron prototipos para salud, industria y sostenibilidad, abordando retos actuales.\n• Participaron tres empresas del sector, impulsando vínculos con el estudiantado.\n• Proyectos incluyeron dispositivos innovadores como audífonos y sistemas de monitoreo.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/feria-ciemtec-reunio-36-proyectos-estudiantiles-40-aniversario-ingenieria-materiales",
       "publish_date": "2026-11-27T20:51:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Feria del CIEMTEC mostró 36 proyectos innovadores del 40 aniversario de Ingeniería en Materiales.",
+      "teaser": "Lo clave en 20 segundos: 36 proyectos innovadores se presentaron en la feria del CIEMTEC.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/dsc05621.JPG",
-      "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
+      "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales.",
       "featured": false
     },
     {
@@ -861,12 +874,12 @@
     {
       "slug": "tec-reunio-a-corea-y-america-latina-para-analizar-el-futuro-de-la-inteligencia-artificial-en-salud",
       "title": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica organizó un foro sobre IA y salud con representantes coreanos.\n• Universidades e instituciones firmaron un acuerdo para cooperación en inteligencia artificial.\n• Se discutieron los retos éticos y clínicos en el uso de IA en el sector salud.\n• El foro incluyó presentaciones sobre avances y aplicaciones de IA en atención médica.\n• Expertos enfatizaron la importancia de la formación del personal en tecnologías de IA.",
+      "category": "Ciencia",
+      "bullets_20s": "• Universidades e instituciones de América Latina firmaron un memorando de cooperación con Corea del Sur.\n• El foro analizó cómo la IA puede mejorar la atención en salud y sus retos éticos.\n• La actividad formó parte del 55 aniversario del TEC, celebrado en su edificio CETT.\n• Avances en la salud digital y la validación de herramientas de IA se discutieron durante el evento.\n• Expertos debatieron sobre el uso responsable de la IA en la atención médica y formación del personal.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-reunio-corea-america-latina-analizar-futuro-inteligencia-artificial-salud",
       "publish_date": "2026-11-27T20:06:42.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC se reunió con Corea para discutir inteligencia artificial en salud.",
+      "teaser": "Lo clave en 20 segundos: TEC y Corea del Sur unen esfuerzos para mejorar la inteligencia artificial en salud.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/colectiva-foro.jpg",
       "description": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
       "featured": false
@@ -2487,11 +2500,11 @@
       "slug": "editorial-tecnologica-invita-a-conocer-las-aplicaciones-de-la-inteligencia-artificial-en-la-ingenieria-industrial",
       "title": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "category": "Tecnología",
-      "bullets_20s": "• La inteligencia artificial transforma los procesos industriales, promoviendo la innovación en diversas áreas.\n• El webinar será dirigido por el Ing. Jorge Acuña, experto en Ingeniería Industrial y académico.\n• Se discutirán las oportunidades y desafíos de integrar IA en procesos organizacionales e industriales.\n• La participación está abierta a docentes, estudiantes y profesionales de la Ingeniería Industrial.\n• La inscripción al evento es gratuita y se realiza a través de la plataforma Zoom.",
+      "bullets_20s": "• La inteligencia artificial transforma procesos industriales y genera oportunidades de innovación significativa.\n• El webinar abordará la relación entre ingeniería industrial e inteligencia artificial de manera integral.\n• Se explorarán oportunidades y desafíos en la introducción de AI en procesos y organizaciones.\n• El Ing. Jorge Acuña compartirá detalles de sus obras publicadas y sus aportes al campo.\n• Inscripciones están abiertas y se realizarán a través de la plataforma Zoom para participar.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/editorial-tecnologica-invita-conocer-aplicaciones-inteligencia-artificial-ingenieria-industrial-0",
       "publish_date": "2026-11-25T20:07:20.000Z",
-      "teaser": "Lo clave en 20 segundos: La Editorial Tecnológica presentará un webinar sobre IA en Ingeniería Industrial.",
+      "teaser": "Lo clave en 20 segundos: ¡Descubre las innovaciones de la inteligencia artificial en ingeniería industrial!",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/charla-ia-1_0.jpg",
       "description": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "featured": false
@@ -2578,11 +2591,11 @@
       "slug": "tec-recibe-el-ix-encuentro-sobre-didactica-de-la-estadistica-la-probabilidad-y-el-analisis-de-datos-edepa-9",
       "title": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "category": "Costa Rica",
-      "bullets_20s": "• El IX Encuentro sobre Didáctica de la Estadística se llevará a cabo en Cartago del 7 al 11 de diciembre.\n• Está dirigido a docentes, estudiantes e investigadores interesados en la estadística y análisis de datos.\n• El evento incluye conferencias, ponencias y talleres prácticos para distintos niveles educativos.\n• Expositores de varios países participarán para compartir sus experiencias y conocimientos.\n• Las conferencias abordarán temas como probabilidad, modelos multivariados y visualización de datos.",
+      "bullets_20s": "• El Encuentro EDEPA 9 se realizará del 7 al 11 de diciembre en el Tecnológico de Costa Rica.\n• Conferencias y talleres dirigidos a docentes, estudiantes e investigadores en el área educativa.\n• Participan expertos de Costa Rica, México, Chile y otros países latinoamericanos y europeos.\n• Se enfocará en la estadística descriptiva, probabilidad y análisis de datos en la enseñanza.\n• Las inscripciones están abiertas, y se espera una gran participación de profesionales interesados.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-recibe-ix-encuentro-didactica-estadistica-probabilidad-analisis-datos-edepa-9",
       "publish_date": "2026-11-25T17:40:19.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC acogerá el IX Encuentro EDEPA de Didáctica Estadística del 7 al 11 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: EDEPA 9 reunirá expertos en estadística y didáctica del 7 al 11 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/edepa.jpeg",
       "description": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "featured": false
@@ -3436,11 +3449,11 @@
       "slug": "pequenos-grandes-oradores-el-tec-lleva-la-oratoria-a-las-aulas-rurales-de-cartago",
       "title": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Diecinueve docentes se capacitan en la enseñanza de la oratoria para sus alumnos en Cartago.\n• El proyecto busca fortalecer las habilidades comunicativas en estudiantes de escuelas rurales.\n• Las técnicas aprendidas ayudarán a los niños a expresarse con mayor confianza en público.\n• Las sesiones abarcan desde la teoría básica hasta prácticas de presentación final.\n• Expertos destacan la importancia de abordar el tema desde la educación primaria.",
+      "bullets_20s": "• Diecinueve docentes se capacitan en técnicas de oratoria para mejorar la expresión en sus aulas.\n• El proyecto busca atender la falta de habilidades comunicativas desde la escuela.\n• Talleres incluyen introducción a la oratoria y técnicas de comunicación eficaz.\n• Se fomenta la autoconfianza en los estudiantes para hablar frente a un público.\n• Los docentes podrán implementar lo aprendido en sus respectivas instituciones educativas.\n• La formación de los docentes es fundamental para el éxito del proyecto oratoria.\n• El TEC busca extender la iniciativa a más escuelas rurales en Costa Rica.\n• Los estudiantes que participan también contribuyen y aprenden habilidades de oratoria.\n• El proyecto aborda vacíos en la formación escolar sobre la comunicación oral.\n• La expresión oral se considera esencial para el crecimiento personal y académico.",
       "source_name": "m.molina",
       "source_url": "http://www.tec.ac.cr/pequenos-grandes-oradores-tec-lleva-oratoria-aulas-rurales-cartago",
       "publish_date": "2026-11-24T15:07:47.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC enseña oratoria a docentes para empoderar a estudiantes rurales.",
+      "teaser": "Lo clave en 20 segundos: el TEC imparte oratoria en escuelas rurales de Cartago para potenciar habilidades comunicativas.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/img_20251031_143128.jpg",
       "description": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "featured": false
@@ -144587,8 +144600,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-11-29T02:45:26.927Z",
-  "total": 11122,
+  "generated_at": "2026-11-29T03:45:26.995Z",
+  "total": 11123,
   "removed_soccer_news_count": 1720,
   "removed_soccer_news_titles": [
     "Ojo con Sporting, que también puede ser líder del Torneo de Apertura 2026",
