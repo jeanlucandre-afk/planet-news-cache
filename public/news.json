@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "en-vivo-sigue-con-bbc-mundo-el-analisis-de-los-resultados-de-las-elecciones-en-espana",
+      "title": "EN VIVO: sigue con BBC Mundo el análisis de los resultados de las elecciones en España",
+      "category": "Mundo",
+      "bullets_20s": "• Las elecciones generan gran interés en Europa y el mundo, marcando un momento clave en la política española.\n• Las decisiones de los votantes impactarán en la dirección futura de la economía y política en España.\n• BBC Mundo ofrece análisis en tiempo real y comentarios de expertos sobre los resultados electorales.\n• Las elecciones se habrán realizado en un contexto de creciente polarización política en el país.\n• El seguimiento de estas elecciones es fundamental para entender tendencias en otras naciones europeas.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-11-29T18:52:17.000Z",
+      "teaser": "Lo clave en 20 segundos: Análisis en vivo de las elecciones en España y su impacto en la política europea.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/091d/live/f38e8120-ec1f-11f1-99b6-a35a62fa4264.jpg",
+      "description": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España, que definirán quién gobernará el país durante la siguiente legislatura.",
+      "featured": false
+    },
+    {
+      "slug": "clave-fiscal-por-que-algunos-paises-cobran-impuestos-a-los-perros-los-robots-y-el-mani",
+      "title": "Clave Fiscal: ¿por qué algunos países cobran impuestos a los perros, los robots y el maní?",
+      "category": "Mundo",
+      "bullets_20s": "• Algunos países tienen impuestos peculiares que sorprenden a los ciudadanos y turistas por igual.\n• Los tributos a mascotas, como perros y gatos, son una tendencia en varias naciones del mundo.\n• Impuestos a robots han surgido en un intento de regular la automatización laboral.\n• El maní, un alimento popular, también es objeto de impuestos en ciertos países.\n• Estos impuestos pueden parecer inusuales pero tienen fundamentos económicos y sociales.\n• Comprender estos tributos nostálgicos ilustra la diversidad del sistema fiscal global.\n• La creatividad en la recaudación de impuestos muestra las realidades económicas de cada país.\n• Así, los países buscan recursos para financiar sus programas y servicios públicos.\n• La fiscalidad de artículos no convencionales pone de relieve diferencias culturales y económicas.\n• Este debate fiscal refleja la evolución de la economía y la sociedad contemporánea.",
+      "source_name": "Ricardo González",
+      "source_url": "https://www.nacion.com/economia/clave-fiscal-por-que-algunos-paises-cobran/ERXTDMUDLZALPHSHYC2LP4HB5Q/story/",
+      "publish_date": "2026-11-29T18:48:36.000Z",
+      "teaser": "Lo clave en 20 segundos: Impuestos peculiares de perros, robots y maní resaltan diversidad fiscal en el mundo.",
+      "image_url": "https://www.nacion.com/resizer/v2/VQT3IUBT65H6HHHY27DV7DSMTM.png?auth=3263f8add5343ff000bcb416620b5b5f351fe49e147d7b752b59ff2a519a5739&smart=true&width=963&height=663",
+      "description": "Impuestos a los perros, los robots, los cambios de nombre y hasta el maní figuran entre los tributos más curiosos que existen en distintos países del mundo.",
+      "featured": false
+    },
+    {
+      "slug": "ama-los-libros-pero-le-falta-con-quien-comentarlos-conozca-estos-clubes-de-lectura-gratis-en-costa-rica",
+      "title": "¿Ama los libros pero le falta con quién comentarlos? Conozca estos clubes de lectura gratis en Costa Rica",
+      "category": "Costa Rica",
+      "bullets_20s": "• Las comunidades de lectura en Costa Rica ofrecen un espacio para comentar libros en grupo.\n• Existen clubes enfocados en literatura costarricense y autores latinoamericanos destacados.\n• Los encuentros suelen incluir charlas sobre clásicos y novedades del mundo literario.\n• Se promueve la lectura silenciosa como una forma de disfrutar los libros individualmente.\n• Estos clubes son una opción gratuita para fomentar la cultura literaria en el país.",
+      "source_name": "Jorge Arturo Mora",
+      "source_url": "https://www.nacion.com/revista-dominical/ama-los-libros-pero-le-falta-con-quien-comentarlos/KFDMFJRWWFBMHNF6Q3NF7SHFOE/story/",
+      "publish_date": "2026-11-29T18:44:08.000Z",
+      "teaser": "Lo clave en 20 segundos: únete a clubes de lectura gratis en Costa Rica y comparte tu amor por los libros.",
+      "image_url": "https://www.nacion.com/resizer/v2/A4FJ75LO5VBF5ACC2RRZ4ZWYIQ.jpeg?auth=bffdec2a0831ac7a809fd5041ed4d5abdd03ff6b77b7227953045e8d384a4bf7&smart=true&width=1600&height=1531",
+      "description": "Literatura costarricense, autores latinoamericanos, clásicos, novedades y hasta encuentros de lectura silenciosa: conozca algunas de comunidades lectoras en Costa Rica",
+      "featured": false
+    },
+    {
       "slug": "desde-costa-rica-este-sello-reune-a-13-bandas-de-ocho-paises-latinoamericanos-en-un-disco",
       "title": "Desde Costa Rica, este sello reúne a 13 bandas de ocho países latinoamericanos en un disco",
       "category": "Costa Rica",
@@ -147,11 +186,11 @@
       "slug": "una-espana-dividida-acude-a-las-urnas-este-domingo-en-unas-elecciones-en-las-que-pedro-sanchez-busca-una-vez-mas-ser-el-",
       "title": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
       "category": "Mundo",
-      "bullets_20s": "• Las elecciones en España se llevan a cabo en un contexto político muy polarizado y tenso.\n• La figura de Pedro Sánchez se posiciona como un gran sobreviviente de crisis políticas.\n• La posibilidad de un partido de extrema derecha en el gobierno genera preocupación entre expertos.\n• Votantes deben considerar el futuro político del país y su estabilidad social.\n• La jornada electoral refleja no solo deseos individuales, sino también incertidumbres colectivas.",
+      "bullets_20s": "• Las elecciones en España reflejan un panorama político fragmentado y polarizado en los últimos años.\n• Pedro Sánchez busca reafirmar su liderazgo en medio de un sistema electoral desafiante y complejo.\n• Partidos de extrema derecha están ganando terreno en la política española, generando preocupación.\n• Las votaciones se llevarán a cabo en un contexto socioeconómico tenso en el país ibérico.\n• Se espera una alta participación electoral, reflejando el interés de la ciudadanía en el futuro.\n• Las decisiones tomadas en estas elecciones podrían influir en el futuro de Europa.\n• La atención internacional está centrada en cómo se desarrollará este proceso electoral.\n• Analistas predicen un impacto significativo en la política regional y nacional a largo plazo.\n• Los resultados podrían redefinir la estrategia política de los partidos tradicionales en España.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-29T14:05:05.000Z",
-      "teaser": "Lo clave en 20 segundos: España vota en un contexto polarizado, con desafíos políticos significativos.",
+      "teaser": "Lo clave en 20 segundos: Elecciones cruciales en España con un posible cambio en el gobierno.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/409a/live/a5ac9400-ebfd-11f1-9a9c-b783be4dd39d.jpg",
       "description": "Las elecciones del domingo podrían suponer la entrada de un partido de extrema derecha en el gobierno español por primera vez en democracia.",
       "featured": false
@@ -342,13 +381,13 @@
       "slug": "por-que-hugh-glass-el-cazador-que-fue-brutalmente-atacado-por-un-oso-e-inmortalizado-en-el-cine-por-dicaprio-fascina-a-l",
       "title": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
       "category": "Mundo",
-      "bullets_20s": "• Hugh Glass fue un legendario cazador en la frontera estadounidense del siglo XIX.\n• Sobrevivió a un ataque brutal de un oso en el desierto estadounidense.\n• La historia de Glass inspira a estudiosos por su resistencia y supervivencia.\n• Su experiencia se retrató en la película 'The Revenant', causando gran interés.\n• Historiadores estudian sus relatos y los de otros cazadores de la época.",
+      "bullets_20s": "• Hugh Glass es un cazador estadounidense conocido por su increíble historia de supervivencia.\n• Fue atacado por un oso y, a pesar de sus heridas, logró seguir adelante.\n• Su historia ha capturado la atención de historiadores por su valentía y tenacidad.\n• La narrativa de su vida ha influido en la cultura popular, incluyendo el cine.\n• La película 'The Revenant' ayudó a popularizar la figura de Hugh Glass en el mundo.\n• El relato sobre su vida muestra la brutalidad y desafíos del siglo XIX.\n• Los historiadores a menudo estudian su historia para entender la frontera estadounidense.\n• Glass es un símbolo de resistencia, lo que le ha generado un legado perdurable.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-29T11:03:53.000Z",
-      "teaser": "Lo clave en 20 segundos: La historia de Hugh Glass sigue fascinando a historiadores por su increíble supervivencia.",
+      "teaser": "Lo clave en 20 segundos: La increíble historia de Hugh Glass fascina a historiadores por su valentía y supervivencia.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/14ec/live/6b352580-e8f6-11f1-8808-1d4222955d7e.jpg",
-      "description": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película 'The Revenant', protagonizada por Leonardo DiCaprio, y sigue fascinando a los historiadores.",
+      "description": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y sigue fascinando a los historiadores.",
       "featured": false
     },
     {
@@ -433,13 +472,13 @@
       "slug": "muere-mike-love-cofundador-y-cantante-de-the-beach-boys-a-los-85-anos",
       "title": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
       "category": "Mundo",
-      "bullets_20s": "• Mike Love fue un ícono de la música, conocido por su estilo único y su voz poderosa.\n• The Beach Boys dejaron una huella imborrable en la cultura musical de Estados Unidos.\n• Entre sus éxitos se encuentran canciones que siguen resonando hasta la fecha.\n• Su legado musical perdura a través de nuevas generaciones de músicos y fans.\n• La muerte de Love representa una gran pérdida para la industria de la música clásica.",
+      "bullets_20s": "• Mike Love fue cofundador de una de las bandas más icónicas de la música estadounidense.\n• The Beach Boys marcaron la historia con sus armonías vocales y melodías pegajosas.\n• Canciones como 'Good Vibrations' dejaron un legado en el rock y pop global.\n• El fallecimiento se produce en un momento en que su música sigue vigente.\n• Su influencia perdura, inspirando a nuevas generaciones de músicos.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-11-29T07:31:01.000Z",
-      "teaser": "Lo clave en 20 segundos: Fallece Mike Love, cofundador de The Beach Boys, a los 85 años, dejando un importante legado musical.",
+      "teaser": "Lo clave en 20 segundos: Muere Mike Love, icónica figura de The Beach Boys a los 85 años.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ed2c/live/4f90e270-ebb1-11f1-9cb2-49372dc53c39.jpg",
-      "description": "Era conocido por los éxitos de la banda estadounidense, entre los que se incluyen 'California Girls', 'Good Vibrations' y 'I Get Around'.",
+      "description": "Era conocido por los éxitos de la banda estadounidense, entre los que se incluyen \"California Girls\", \"Good Vibrations\" y \"I Get Around\".",
       "featured": false
     },
     {
@@ -1304,11 +1343,11 @@
       "slug": "feria-del-ciemtec-reunio-36-proyectos-estudiantiles-en-el-40-aniversario-de-ingenieria-en-materiales",
       "title": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
       "category": "Costa Rica",
-      "bullets_20s": "• La feria del CIEMTEC exhibió 36 proyectos innovadores de estudiantes en ingeniería de materiales.\n• Los proyectos abarcaron áreas como salud, industria, recubrimientos y biomateriales, entre otros.\n• Estudiantes presentaron prototipos funcionales, como un audífono de conducción ósea para personas con discapacidades.\n• Investigaciones incluyeron la síntesis de hidroxiapatita a partir de cáscaras de huevo para aplicaciones médicas.\n• La feria fomentó el vínculo entre estudiantes y empresas del sector, presentando productos innovadores.",
+      "bullets_20s": "• La feria celebró cuatro décadas de la Escuela de Ciencia e Ingeniería de los Materiales del TEC.\n• Se presentaron 36 proyectos innovadores de estudiantes que abordan diversas áreas de investigación.\n• Prototipos fueron diseñados para la salud, como dispositivos de monitoreo y audífonos innovadores.\n• El evento incluyó la participación de empresas costarricenses en el sector de materiales.\n• Se llevaron a cabo investigaciones sobre biomateriales, recubrimientos y automatización industrial.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/feria-ciemtec-reunio-36-proyectos-estudiantiles-40-aniversario-ingenieria-materiales",
       "publish_date": "2026-11-27T20:51:50.000Z",
-      "teaser": "Lo clave en 20 segundos: proyectos innovadores en la feria del CIEMTEC celebrando 40 años de ingeniería.",
+      "teaser": "Lo clave en 20 segundos: Feria del CIEMTEC mostró 36 proyectos estudiantiles innovadores en ingeniería y salud.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/dsc05621.JPG",
       "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
       "featured": false
@@ -1369,11 +1408,11 @@
       "slug": "tec-reunio-a-corea-y-america-latina-para-analizar-el-futuro-de-la-inteligencia-artificial-en-salud",
       "title": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
       "category": "Costa Rica",
-      "bullets_20s": "• El foro destacó el uso de inteligencia artificial en la atención sanitaria en ambas regiones.\n• Se firmó un memorando de entendimiento para crear una plataforma colaborativa en IA.\n• Expertos discutieron sobre los retos éticos y clínicos de la IA en salud.\n• El TEC busca validar herramientas de IA para su aplicación en el cuidado de pacientes.\n• Las universidades de América Latina y Corea comparten conocimientos en tecnologías de salud.",
+      "bullets_20s": "• El TEC organizó un foro para discutir la aplicación de la inteligencia artificial en el área de salud.\n• Representantes de Corea del Sur y América Latina firmaron un acuerdo de cooperación en inteligencia artificial.\n• Expertos revisaron oportunidades y desafíos éticos en la implementación de IA en servicios de salud.\n• Se presentaron casos de éxito sobre el uso de IA en la atención primaria y salud digital en Costa Rica.\n• Las empresas coreanas mostraron proyectos piloto de dispositivos médicos basados en inteligencia artificial.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-reunio-corea-america-latina-analizar-futuro-inteligencia-artificial-salud",
       "publish_date": "2026-11-27T20:06:42.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC y Corea analizan IA en salud con universidades latinoamericanas.",
+      "teaser": "Lo clave en 20 segundos: TEC y Corea analizan la IA en salud y firman acuerdo de cooperación.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/colectiva-foro.jpg",
       "description": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
       "featured": false
@@ -2994,11 +3033,11 @@
       "slug": "editorial-tecnologica-invita-a-conocer-las-aplicaciones-de-la-inteligencia-artificial-en-la-ingenieria-industrial",
       "title": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "category": "Tecnología",
-      "bullets_20s": "• La inteligencia artificial transforma continuamente los procesos industriales con tecnología avanzada.\n• Se abordarán oportunidades y desafíos en la integración de IA en la Ingeniería Industrial.\n• El webinar contará con la participación del Ing. Jorge Acuña, experto en el área.\n• Se discutirán aplicaciones prácticas de IA en gestión de calidad y control estadístico.\n• La actividad será el 3 de diciembre, a las 5 p. m., por la plataforma Zoom.",
+      "bullets_20s": "• La inteligencia artificial está transformando los procesos industriales en diversas organizaciones del mundo.\n• El webinar abordará las oportunidades y desafíos de la inteligencia artificial en Ingeniería Industrial.\n• El Ing. Jorge Acuña compartirá detalles sobre su trayectoria y obras en este ámbito.\n• La actividad se llevará a cabo el 3 de diciembre a través de la plataforma Zoom.\n• Está dirigida a profesionales, docentes y estudiantes interesados en nuevas tendencias tecnológicas.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/editorial-tecnologica-invita-conocer-aplicaciones-inteligencia-artificial-ingenieria-industrial-0",
       "publish_date": "2026-11-25T20:07:20.000Z",
-      "teaser": "Lo clave en 20 segundos: Descubre cómo la inteligencia artificial transforma la Ingeniería Industrial.",
+      "teaser": "Lo clave en 20 segundos: Explora cómo la inteligencia artificial impacta la Ingeniería Industrial.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/charla-ia-1_0.jpg",
       "description": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "featured": false
@@ -3085,11 +3124,11 @@
       "slug": "tec-recibe-el-ix-encuentro-sobre-didactica-de-la-estadistica-la-probabilidad-y-el-analisis-de-datos-edepa-9",
       "title": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "category": "Costa Rica",
-      "bullets_20s": "• El IX Encuentro EDEPA 9 se realizará del 7 al 11 de diciembre en Cartago.\n• Está dirigido a docentes y estudiantes interesados en estadística y análisis de datos.\n• El evento incluirá conferencias y talleres prácticos para varios niveles educativos.\n• Participan expositores de diferentes países de América Latina y Europa.\n• Se abordarán temas como probabilidad aplicada y visualización de datos.",
+      "bullets_20s": "• El TEC organiza el IX Encuentro sobre Didáctica de la Estadística y Probabilidad del 7 al 11 de diciembre.\n• Este evento se enfoca en estrategias efectivas para enseñar estadística y análisis de datos.\n• Están invitados docentes de diferentes niveles educativos y profesionales interesados en esta temática.\n• Se ofrecerán conferencias y talleres prácticos sobre diversos temas en estadística y probabilidad.\n• Participan expositores de varios países de América Latina y Europa en busca de compartir conocimientos.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-recibe-ix-encuentro-didactica-estadistica-probabilidad-analisis-datos-edepa-9",
       "publish_date": "2026-11-25T17:40:19.000Z",
-      "teaser": "Lo clave en 20 segundos: EDEPA 9 reunirá a expertos en estadística desde el 7 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC acoge el IX Encuentro sobre Didáctica de la Estadística y Probabilidad en diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/edepa.jpeg",
       "description": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "featured": false
@@ -3943,11 +3982,11 @@
       "slug": "pequenos-grandes-oradores-el-tec-lleva-la-oratoria-a-las-aulas-rurales-de-cartago",
       "title": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacita a maestros de escuelas rurales en técnicas de oratoria para sus estudiantes.\n• Los talleres buscan mejorar la expresión oral y la confianza de los alumnos frente al público.\n• Diecinueve docentes de Cartago participan en este innovador proyecto educativo del TEC.\n• El enfoque incluye modalidades prácticas como lecturas tonales y presentaciones finales.\n• Se busca llenar un vacío en la formación escolar en habilidades de comunicación.",
+      "bullets_20s": "• El TEC capacita a docentes de Cartago en técnicas de oratoria para mejorar la comunicación oral en estudiantes.\n• Diecinueve maestros de áreas rurales participan en el proyecto para fortalecer habilidades de expresión oral.\n• Las sesiones incluyen teoría y práctica sobre presentación, voz y elementos de comunicación.\n• Este enfoque inicia en las escuelas para preparar a estudiantes antes de llegar a la universidad.\n• El taller busca cubrir la falta de estrategias curriculares en la formación de la expresión oral.",
       "source_name": "m.molina",
       "source_url": "http://www.tec.ac.cr/pequenos-grandes-oradores-tec-lleva-oratoria-aulas-rurales-cartago",
       "publish_date": "2026-11-24T15:07:47.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC enseña oratoria a docentes rurales en Cartago para fortalecer la comunicación.",
+      "teaser": "Lo clave en 20 segundos: El TEC enseña oratoria a docentes de Cartago para mejorar la expresión oral de estudiantes.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/img_20251031_143128.jpg",
       "description": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "featured": false
@@ -145107,10 +145146,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-11-29T18:45:27.082Z",
-  "total": 11162,
-  "removed_soccer_news_count": 1721,
+  "generated_at": "2026-11-29T19:45:26.096Z",
+  "total": 11165,
+  "removed_soccer_news_count": 1722,
   "removed_soccer_news_titles": [
+    "Palmeiras se da un baño de multitud para celebrar su cuarta Copa Libertadores",
     "¡Orgullo costarricense! David ‘Medallita’ Jiménez ahora es campeón mundial absoluto",
     "Ojo con Sporting, que también puede ser líder del Torneo de Apertura 2026",
     "Esto decidió Amarini Villatoro para el partido decisivo de Cartaginés por el liderato",
@@ -145159,7 +145199,6 @@
     "Inter de Milán deja ir la victoria en un partido de ocho goles en Italia",
     "Musiala sufrió un nuevo episodio de salud esta semana",
     "Leandro Paredes se desvaneció durante una entrevista después del título que ganó Boca Juniors (video)",
-    "Boca gana la Copa Sudamericana al vencer a Atlético Mineiro",
-    "Se acabó la temporada para Keylor Navas y los Pumas de México"
+    "Boca gana la Copa Sudamericana al vencer a Atlético Mineiro"
   ]
 }
