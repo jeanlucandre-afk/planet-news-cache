@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "ocho-personas-quedan-aisladas-por-desbordamiento-de-rio-en-sarapiqui",
+      "title": "Ocho personas quedan aisladas por desbordamiento de río en Sarapiquí",
+      "category": "Costa Rica",
+      "bullets_20s": "• El desbordamiento del río ha causado que ocho personas queden aisladas en Sarapiquí.\n• Fuertes lluvias en la región han provocado el desbordamiento del río local.\n• Cruz Roja ha iniciado esfuerzos de rescate para ayudar a las personas aisladas.\n• Las autoridades están monitoreando la situación para prevenir más incidentes.\n• Se recomienda a la población estar alerta ante posibles desastres naturales.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/sucesos/ocho-personas-quedan-aisladas-por-desbordamiento/BSI74VHJMFHJPKEM2HDCO23JZA/story/",
+      "publish_date": "2026-12-01T16:17:21.000Z",
+      "teaser": "Lo clave en 20 segundos: Ocho personas aisladas tras desbordamiento de río en Sarapiquí, Cruz Roja inicia rescate.",
+      "image_url": "https://www.nacion.com/resizer/v2/LUH7WE4VBRG4ZDGYE33LJXIAUY.jpg?auth=2b5ef854aa6953b5d14dbe49b5cfdf8bb24a1f9aa3d77f7221a7e849bce50fc5&smart=true&width=1280&height=720",
+      "description": "Ocho aislados por desbordamiento de río en Puerto Viejo de Sarapiquí tras fuertes lluvias; Cruz Roja inició rescate.",
+      "featured": false
+    },
+    {
+      "slug": "pagina-cero-el-podcast-en-que-dos-amigas-hacen-lo-que-sea-con-tal-de-promover-la-lectura",
+      "title": "Página Cero: el pódcast en que dos amigas hacen lo que sea con tal de promover la lectura",
+      "category": "Costa Rica",
+      "bullets_20s": "• El pódcast busca incentivar la lectura a través de conversaciones amenas y atractivas.\n• Ángela y Pamela abordan autores locales y sus obras con gran entusiasmo.\n• Ambas amigas comparten anécdotas que conectan con los oyentes sobre la literatura.\n• El formato del pódcast permite una interacción cercana con su audiencia.\n• Con cada episodio, se promueve una nueva obra o autor costarricense poco conocido.",
+      "source_name": "Jorge Arturo Mora",
+      "source_url": "https://www.nacion.com/revista-dominical/pagina-cero-el-podcast-en-que-dos-amigas-hacen-lo/L5NJ4IXNDNH33HLNVO7ZXENNFM/story/",
+      "publish_date": "2026-12-01T16:15:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Amigas impulsan la lectura a través de un pódcast emocionante y accesible.",
+      "image_url": "https://www.nacion.com/resizer/v2/5SOED2GECJFWBKCMVT3MLCTYLM.jpeg?smart=true&auth=0c92cc44fc5a7c3f65eaf48f91b837404233d0d5cd7abe91aa4d5a039e85c449&width=1440",
+      "description": "Ángela Arias y Pamela Jiménez crearon un podcast que hacen totalmente ad honorem para promover libros, especialmente autores costarricenses",
+      "featured": false
+    },
+    {
       "slug": "jornada-del-hartazgo-siga-el-desarrollo-de-la-marcha-y-el-planton-de-este-1-de-diciembre-en-san-jose",
       "title": "‘Jornada del Hartazgo’: siga el desarrollo de la marcha y el plantón de este 1.° de diciembre en San José",
       "category": "Costa Rica",
@@ -329,11 +355,11 @@
       "slug": "que-es-la-remigracion-la-polemica-propuesta-de-vox-en-espana-que-gana-terreno-en-europa-y-que-plantea-la-expulsion-de-mi",
       "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
       "category": "Mundo",
-      "bullets_20s": "• La remigración es un concepto reciente en la política europea vinculado a la extrema derecha.\n• Vox busca implementar esta propuesta para expulsar a inmigrantes considerados indeseables.\n• El concepto ha generado un intenso debate sobre derechos humanos y políticas migratorias.\n• En varios países europeos, la extrema derecha impulsa discursos similares sobre inmigración.\n• La situación en Europa con respecto a la inmigración es cada vez más controversial.",
+      "bullets_20s": "• La remigración es un concepto que incluye la expulsión de inmigrantes en Europa.\n• Se ha vuelto un tema controvertido entre partidos políticos y movimientos sociales.\n• Vox propuso esta idea como parte de su campaña electoral reciente en España.\n• Se observa un creciente apoyo a las ideas de extrema derecha en el continente.\n• El término remigración implica una política de retorno masivo de individuos.\n• Los críticos argumentan que esta propuesta alimenta la xenofobia y el racismo.\n• Otros países europeos están debatiendo sobre políticas similares de control migratorio.\n• Los impactos sociales y económicos de la remigración son tema de análisis.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-01T05:02:40.000Z",
-      "teaser": "Lo clave en 20 segundos: La remigración es un nuevo concepto propuesto por Vox en España, generando debate.",
+      "teaser": "Lo clave en 20 segundos: El concepto de remigración avanza en Europa y genera controversias en España.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/acc9/live/f0e21c30-ecd7-11f1-9bde-a990e3a760d4.jpg",
       "description": "Vox incorporó la 'remigración' a su programa electoral, un concepto que gana terreno entre los movimientos de extrema derecha europeos. ¿Qué significa?",
       "featured": false
@@ -2707,12 +2733,12 @@
     {
       "slug": "feria-del-ciemtec-reunio-36-proyectos-estudiantiles-en-el-40-aniversario-de-ingenieria-en-materiales",
       "title": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
-      "category": "Costa Rica",
-      "bullets_20s": "• La Feria del CIEMTEC mostró 36 proyectos de estudiantes en Ingeniería en Materiales en su 40 aniversario.\n• Los prototipos abarcaron salud, automatización industrial y procesos de recuperación de residuos.\n• Se presentaron innovaciones como dispositivos para la detección de cáncer y rehabilitación de tobillo.\n• Los estudiantes trabajaron con técnicas avanzadas como modelado CAD y simulación por elementos finitos.\n• La feria destacó la colaboración entre estudiantes y empresas del sector industrial costarricense.",
+      "category": "Ciencia",
+      "bullets_20s": "• La feria celebra el 40 aniversario de la carrera de Ingeniería en Materiales del TEC.\n• Presentan dispositivos innovadores para la salud y el bienestar de la población.\n• Prototipos van desde válvulas hidráulicas hasta sistemas de monitoreo fisiológico.\n• Impulsa el vínculo entre estudiantes y empresas del sector industrial y tecnológico.\n• Proyectos abarcan desde biomateriales hasta automatización y sostenibilidad industrial.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/feria-ciemtec-reunio-36-proyectos-estudiantiles-40-aniversario-ingenieria-materiales",
       "publish_date": "2026-11-27T20:51:50.000Z",
-      "teaser": "Lo clave en 20 segundos: La Feria del CIEMTEC presentó innovadores proyectos de estudiantes de Ingeniería en Materiales.",
+      "teaser": "Lo clave en 20 segundos: La feria del CIEMTEC presenta 36 proyectos estudiantiles innovadores en ingeniería de materiales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/dsc05621.JPG",
       "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
       "featured": false
@@ -2772,12 +2798,12 @@
     {
       "slug": "tec-reunio-a-corea-y-america-latina-para-analizar-el-futuro-de-la-inteligencia-artificial-en-salud",
       "title": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
-      "category": "Ciencia",
-      "bullets_20s": "• Un foro reunió a expertos de Corea y América Latina sobre la IA en salud eficiente y ética.\n• Se firmó un acuerdo de cooperación internacional entre diversas instituciones dedicadas a la IA.\n• Los participantes discutieron cómo la IA puede revolucionar la atención médica en diversas áreas.\n• Profesionales de salud destacaron cómo la IA puede mejorar el diagnóstico y prevención de enfermedades.\n• Se presentaron proyectos innovadores en tecnología médica para reducir desigualdades en el acceso a salud.",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC organizó un foro sobre inteligencia artificial en salud con participación de Corea y América Latina.\n• Se firmó un memorando para establecer una plataforma de cooperación en IA entre ambas regiones.\n• Expertos analizaron cómo la IA puede mejorar la atención en salud y sus retos éticos y clínicos.\n• Presentaciones incluyeron avances tecnológicos y proyectos piloto de dispositivos médicos con IA.\n• El foro concluyó con debates sobre el uso responsable de la IA y la educación en salud digital.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-reunio-corea-america-latina-analizar-futuro-inteligencia-artificial-salud",
       "publish_date": "2026-11-27T20:06:42.000Z",
-      "teaser": "Lo clave en 20 segundos: Expertos discuten el impacto de la IA en la salud en un foro internacional.",
+      "teaser": "Lo clave en 20 segundos: Foro del TEC sobre IA en salud une a Corea y América Latina.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/colectiva-foro.jpg",
       "description": "TEC reunió a Corea y América Latina para analizar el futuro de la inteligencia artificial en salud",
       "featured": false
@@ -4398,11 +4424,11 @@
       "slug": "editorial-tecnologica-invita-a-conocer-las-aplicaciones-de-la-inteligencia-artificial-en-la-ingenieria-industrial",
       "title": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "category": "Tecnología",
-      "bullets_20s": "• La inteligencia artificial transforma procesos industriales, ofreciendo nueva innovación y mejores decisiones.\n• El webinar sobre inteligencia artificial y ingeniería industrial se llevará a cabo el 3 de diciembre.\n• Ing. Jorge Acuña, PhD, será el ponente, conocido por su trabajo en ingeniería industrial.\n• Los temas abarcarán la relación entre inteligencia artificial y procesos productivos en organizaciones.\n• Se explorarán desafíos y oportunidades en la implementación de estas tecnologías en la industria.\n• Los participantes podrán conocer obras del autor, con aportes académicos relevantes en el área.\n• El evento es gratuito y dirigido a estudiantes, docentes y profesionales de la ingeniería.\n• Inscripción a través de un enlace en la página oficial de la actividad.\n• La inteligencia artificial promete optimizar la calidad y confiabilidad de procesos industriales.",
+      "bullets_20s": "• La inteligencia artificial transforma los procesos industriales, mejorando la eficiencia y reducción de costos en empresas.\n• El webinar sobre Ingeniería Industrial e Inteligencia Artificial se llevará a cabo el 3 de diciembre a las 5 p. m.\n• Dirigido a docentes, estudiantes y profesionales interesados en nuevas tendencias tecnológicas aplicadas a la ingeniería.\n• Se abordarán los desafíos y oportunidades de incorporar inteligencia artificial en procesos productivos organizacionales.\n• El Ing. Jorge Acuña Acuña, PhD, será el encargado de liderar esta importante actividad académica y reflexiva.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/editorial-tecnologica-invita-conocer-aplicaciones-inteligencia-artificial-ingenieria-industrial-0",
       "publish_date": "2026-11-25T20:07:20.000Z",
-      "teaser": "Lo clave en 20 segundos: Webinar sobre inteligencia artificial en Ingeniería Industrial, con Inscripción gratuita.",
+      "teaser": "Lo clave en 20 segundos: descúbrelo en el webinar sobre IA y su impacto en la Ingeniería Industrial.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/charla-ia-1_0.jpg",
       "description": "Editorial Tecnológica invita a conocer las aplicaciones de la inteligencia artificial en la Ingeniería Industrial",
       "featured": false
@@ -4489,11 +4515,11 @@
       "slug": "tec-recibe-el-ix-encuentro-sobre-didactica-de-la-estadistica-la-probabilidad-y-el-analisis-de-datos-edepa-9",
       "title": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC albergará el IX Encuentro sobre Didáctica de la Estadística del 7 al 11 de diciembre.\n• Este evento se enfocará en la enseñanza de la estadística y el análisis de datos.\n• Habrá conferencias, ponencias y talleres prácticos para educadores y estudiantes.\n• El encuentro contará con la participación de expositores internacionales expertos en estadística.\n• Se abordarán temas como probabilidad, inferencia estadística y visualización de datos.",
+      "bullets_20s": "• El TEC organiza el IX Encuentro sobre Didáctica de la Estadística y Análisis de Datos, EDEPA 9.\n• El evento se llevará a cabo del 7 al 11 de diciembre en el Campus Central de Cartago.\n• El encuentro incluirá conferencias y talleres de destacados expertos en estadística de varios países.\n• Se abordarán temas como la probabilidad aplicada y la visualización de datos en la educación.\n• Inscripción para participantes nacionales e internacionales está disponible en la página del TEC.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/tec-recibe-ix-encuentro-didactica-estadistica-probabilidad-analisis-datos-edepa-9",
       "publish_date": "2026-11-25T17:40:19.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC organiza un encuentro sobre estadística y análisis de datos.",
+      "teaser": "Lo clave en 20 segundos: EDEPA 9 explorará la enseñanza de la estadística del 7 al 11 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/edepa.jpeg",
       "description": "TEC recibe el IX Encuentro sobre Didáctica de la Estadística, la Probabilidad y el Análisis de Datos (EDEPA 9)",
       "featured": false
@@ -5347,11 +5373,11 @@
       "slug": "pequenos-grandes-oradores-el-tec-lleva-la-oratoria-a-las-aulas-rurales-de-cartago",
       "title": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Diecinueve docentes de Cartago participan en un taller de oratoria del TEC para enriquecer la enseñanza.\n• El proyecto busca mejorar la expresión oral de estudiantes en escuelas rurales de Costa Rica.\n• Se enseñan técnicas de comunicación efectiva que favorecen la expresión de los estudiantes.\n• Docentes resaltan la importancia de terminar con la dificultad de los alumnos para comunicarse.\n• El TEC implementa un programa que empezó a raíz de un diagnóstico sobre habilidades comunicativas.",
+      "bullets_20s": "• El programa busca mejorar la expresión oral de estudiantes en escuelas rurales de Cartago.\n• Diecinueve docentes recibieron capacitación en técnicas de oratoria para sus alumnos.\n• El enfoque del TEC es atender las necesidades de comunicación desde la escuela.\n• La metodología incluye sesiones prácticas sobre oratoria y comunicación efectiva.\n• Los estudiantes podrán enfrentar al público y expresar sus pensamientos con seguridad.",
       "source_name": "m.molina",
       "source_url": "http://www.tec.ac.cr/pequenos-grandes-oradores-tec-lleva-oratoria-aulas-rurales-cartago",
       "publish_date": "2026-11-24T15:07:47.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC enseña oratoria a docentes para fortalecer la comunicación en escuelas rurales.",
+      "teaser": "Lo clave en 20 segundos: El TEC enseña oratoria en escuelas rurales de Cartago para mejorar habilidades comunicativas.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/img_20251031_143128.jpg",
       "description": "Pequeños grandes oradores: el TEC lleva la oratoria a las aulas rurales de Cartago",
       "featured": false
@@ -146524,10 +146550,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-01T15:45:27.499Z",
-  "total": 11271,
-  "removed_soccer_news_count": 1732,
+  "generated_at": "2026-12-01T16:45:27.291Z",
+  "total": 11273,
+  "removed_soccer_news_count": 1733,
   "removed_soccer_news_titles": [
+    "Flick se sincera sobre Raphinha: ‘Nadie esperaba estas cifras’",
     "Día Mundial de la Respuesta al VIH: siete dudas que debe aclarar",
     "Raúl Vidal responde si hubo codazo contra Washington Ortega",
     "Estas son todas las fechas de diciembre para el fútbol de Costa Rica; se podría jugar antes y después de Navidad",
@@ -146576,7 +146603,6 @@
     "Defensor del Porto pide cambio después de un insólito autogol (video)",
     "Keylor Navas recordó cuando ‘tenía todo’, pero acepta que no era feliz",
     "¿Qué significa la imagen que usó FIFA para anunciar el Mundial 2031 en el que Costa Rica será sede?",
-    "Estos son los 21 convocados a la Selección de Costa Rica para el Mundial Sub-17 de Catar 2026",
-    "FIFA confirma una noticia histórica para el fútbol de Costa Rica"
+    "Estos son los 21 convocados a la Selección de Costa Rica para el Mundial Sub-17 de Catar 2026"
   ]
 }
