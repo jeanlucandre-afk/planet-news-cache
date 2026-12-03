@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "edmundo-gonzalez-regresa-a-venezuela-tras-dos-anos-en-el-exilio-y-a-11-meses-de-la-captura-de-nicolas-maduro",
+      "title": "Edmundo González regresa a Venezuela tras dos años en el exilio y a 11 meses de la captura de Nicolás Maduro",
+      "category": "Mundo",
+      "bullets_20s": "• Edmundo González regresa a Venezuela después de vivir en el exilio durante dos años.\n• Su regreso se produce tras la captura de Nicolás Maduro, un evento significativo.\n• González es un excandidato opositor que ha estado en el foco de la política venezolana.\n• La situación en Venezuela sigue siendo tensa y complicada para muchos ciudadanos.\n• La comunidad internacional observa de cerca los movimientos políticos en el país.\n• El exilio de González comenzó en un contexto de crisis sociopolítica en Venezuela.\n• Se espera que su regreso genere nuevas reacciones entre los opositores y seguidores.\n• Su historia es un reflejo de la lucha por la democracia en América Latina.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/edmundo-gonzalez-regresa-a-venezuela-tras-dos-anos/SEMSTRBYQJET3N4V375EKMC2ZU/story/",
+      "publish_date": "2026-12-03T20:23:06.000Z",
+      "teaser": "Lo clave en 20 segundos: Edmundo González vuelve a Venezuela tras dos años de exilio y la caída de Maduro.",
+      "image_url": "https://www.nacion.com/resizer/v2/SIQLBTX6DRERLDWVGXXLY3E334.jpg?auth=e334956d4d3666762488de5215ed5165b86e016a522d4a213aa134a4ed829a5b&smart=true&width=1200&height=731",
+      "description": "El excandidato opositor Edmundo González Urrutia regresa a Caracas tras dos años de exilio en Madrid y a 11 meses de la captura de Nicolás Maduro. Conozca más.",
+      "featured": false
+    },
+    {
+      "slug": "pln-cuestiona-silencio-de-jefe-del-ppso-en-conflicto-por-irrespeto-de-resoluciones-judiciales-en-presupuesto-nacional-20",
+      "title": "PLN cuestiona silencio de jefe del PPSO en conflicto por irrespeto de resoluciones judiciales en Presupuesto Nacional 2027: ‘¿Dónde está Nogui Acosta?’",
+      "category": "Costa Rica",
+      "bullets_20s": "• El PLN manifiesta preocupación por la falta de respuesta en temas judiciales del presupuesto nacional.\n• Álvaro Ramírez señala que se trata de un problema político que trasciende aspectos financieros.\n• El silencio de Nogui Acosta genera incertidumbre sobre la dirección del PPSO en situaciones críticas.\n• Se cuestiona la legitimidad de las acciones del partido de gobierno en este contexto judicial.\n• La implicación de la Sala IV agrega seriedad a la situación, buscando protección de derechos.\n• Análisis sobre la relación entre decisiones políticas y la ejecución del presupuesto nacional.\n• El debate gira en torno a cómo estos temas afectan la gobernanza y servidores públicos.\n• La expectativa está en cómo el gobierno reaccionará ante las críticas y presiones políticas.",
+      "source_name": "Aarón Sequeira",
+      "source_url": "https://www.nacion.com/politica/pln-cuestiona-silencio-de-jefe-del-ppso-en/T74RLSDJ6NBEFPIRK2BOAM7COI/story/",
+      "publish_date": "2026-12-03T20:02:27.000Z",
+      "teaser": "Lo clave en 20 segundos: PLN cuestiona a Nogui Acosta en conflicto por resoluciones judiciales del presupuesto 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/YSVIR742RBDM5OTJHYJ7Q5EYSM.JPG?auth=66bb63bd5ba3db62ca402957cf8e5c0abeb755ec61b5c26e8e4fa69595d6f811&smart=true&width=6000&height=4000",
+      "description": "Álvaro Ramírez aseguró que las maniobras del partido de gobierno ya no son un tema hacendario o financiero, sino que se volvió un tema político, un desafío a la Sala IV",
+      "featured": false
+    },
+    {
+      "slug": "equipo-de-primera-division-hace-limpieza-9-jugadores-salen-del-plantel",
+      "title": "Equipo de Primera División hace limpieza: 9 jugadores salen del plantel",
+      "category": "Costa Rica",
+      "bullets_20s": "• El equipo decidió realizar cambios significativos en su plantilla para mejorar su rendimiento.\n• Nueve jugadores fueron separados del plantel en una decisión estratégica del club.\n• La gerencia del club busca reorganizarse de cara a los próximos desafíos deportivos.\n• La comunicación fue clara sobre la necesidad de un nuevo enfoque en el equipo.\n• Las reacciones de los aficionados ante la limpieza son variadas y se están gestionando.",
+      "source_name": "Milton Montenegro",
+      "source_url": "https://www.nacion.com/puro-deporte/equipo-de-primera-division-hace-limpieza-9/MOH2SFDOWFGJJITOOYIVPYTWPQ/story/",
+      "publish_date": "2026-12-03T19:46:10.000Z",
+      "teaser": "Lo clave en 20 segundos: Nueve jugadores dejan el equipo para mejorar el rendimiento deportivo.",
+      "image_url": "https://www.nacion.com/resizer/v2/RXRDIMCGZ5A7DPDAOZC4N5OYXM.JPG?smart=true&auth=febe01d2b339ac3845850d20bc57ecd8d5aa542a63c258f1d37391c02dd57212&width=1440",
+      "description": "Presidente del equipo aseguró que buscan ordenarse en el aspecto deportivo.",
+      "featured": false
+    },
+    {
       "slug": "corte-de-luz-de-la-esph-impactara-heredia-centro-este-viernes-4-de-diciembre-conozca-la-zona-que-tendra-afectacion",
       "title": "Corte de luz de la ESPH impactará  Heredia centro este viernes 4 de diciembre: conozca la zona que tendrá afectación",
       "category": "Costa Rica",
@@ -277,13 +316,13 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC inició sus celebraciones navideñas con el encendido del árbol y el pesebre tradicional.\n• Familias y niños disfrutaron de un ambiente festivo y lleno de luz en el Campus Central.\n• La rectora del TEC, María Estrada, destacó la unión y esperanza en este cierre de año.\n• El concierto 'Hoy es Navidad' ofreció melodías festivas y atrajo a mucha comunidad.\n• Más de tres décadas de tradición artística marcaron el concierto a cargo de la agrupación Senderos.",
+      "bullets_20s": "• El TEC dio inicio a las celebraciones navideñas con un evento lleno de luces y música.\n• Familias de todas las edades se reunieron para disfrutar del tradicional encendido del árbol.\n• La rectora María Estrada Sánchez destacó la importancia de la unión y la paz en estas fiestas.\n• El concierto 'Hoy es Navidad' llenó el campus de villancicos y alegría navideña.\n• La actividad se ha convertido en una tradición para la comunidad costarricense en diciembre.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con un evento lleno de música y luz, uniendo a familias.",
+      "teaser": "Lo clave en 20 segundos: El TEC brilla con su encendido navideño y un mensaje de unión.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
-      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC.",
+      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
     },
     {
@@ -420,13 +459,13 @@
       "slug": "las-empresas-no-estan-preparadas-como-la-menopausia-lleva-a-mujeres-latinoamericanas-a-dejar-sus-empleos-en-la-cima-de-s",
       "title": "Las empresas no están preparadas: cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
       "category": "Mundo",
-      "bullets_20s": "• La menopausia se convierte en un factor importante para las mujeres en el trabajo.\n• Muchos lugares de trabajo no abordan el tema de la menopausia adecuadamente.\n• Las mujeres suelen dejar sus empleos en momentos clave de sus carreras profesionales.\n• Es necesario crear un ambiente laboral más comprensivo y abierto.\n• Las consecuencias económicas de ignorar la menopausia afectan a las empresas y a las trabajadoras.",
+      "bullets_20s": "• La menopausia afecta la carrera laboral de mujeres en América Latina significativamente.\n• Muchas trabajadoras sienten la presión de abandonar sus empleos debido a la menopausia.\n• Las empresas no están implementando políticas adecuadas sobre la menopausia.\n• Ignorar el impacto de la menopausia puede tener consecuencias económicas graves.\n• Es necesario crear conciencia sobre el tema en el entorno laboral.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm930n75gjgzo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-03T12:12:26.000Z",
-      "teaser": "Lo clave en 20 segundos: La menopausia impacta en la carrera de mujeres en Latinoamérica.",
+      "teaser": "Lo clave en 20 segundos: La menopausia impacta a mujeres, llevándolas a abandonar sus trabajos en pleno auge.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-      "description": "No es el embarazo sino la menopausia donde las mujeres dejan de trabajar. Ignorar la menopausia tiene un costo económico.",
+      "description": "No es el embarazo sino la menopausia donde las mujeres dejan de trabajar, y la realidad es que ignorar la menopausia tiene un costo económico.",
       "featured": false
     },
     {
@@ -758,11 +797,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC impartió talleres para incluir la perspectiva de género en proyectos sociales en Cartago.\n• Participaron funcionarios municipales y lideresas para fortalecer la formulación de proyectos inclusivos.\n• Los talleres enfatizaron la importancia de escuchar a diversas poblaciones en la planificación.\n• Se promovió un cambio en la mentalidad municipal hacia un enfoque más inclusivo y colaborativo.\n• Los resultados del proyecto se aplicarán en las municipalidades de El Guarco, Oreamuno y Turrialba.",
+      "bullets_20s": "• El TEC capacitó a funcionarios municipales sobre la formulación de proyectos sociales inclusivos.\n• Participaron diversas municipalidades de Cartago trabajando en perspectiva de género.\n• La vicealcaldesa de Paraíso destacó la importancia de la inclusión en la administración pública.\n• Los talleres promovieron un enfoque de trabajo en equipo para abordar problemas locales.\n• Se presentaron propuestas de proyecto basadas en las necesidades reales de cada cantón.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC impulsa la planificación social con perspectiva de género en Cartago.",
+      "teaser": "Lo clave en 20 segundos: TEC impulsa la inclusión de género en proyectos municipales de Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -4564,6 +4603,19 @@
       "featured": false
     },
     {
+      "slug": "feria-del-ciemtec-reunio-36-proyectos-estudiantiles-en-el-40-aniversario-de-ingenieria-en-materiales",
+      "title": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
+      "category": "Costa Rica",
+      "bullets_20s": "• El CIEMTEC celebró su 40 aniversario con una feria de proyectos estudiantiles innovadores en Cartago.\n• Se presentaron prototipos de salud y automatización, incluyendo dispositivos médicos y sistemas hidráulicos.\n• Los proyectos abarcaron áreas como biomateriales, ingeniería hidráulica y características de nuevos materiales.\n• Estudiantes destacaron propuestas como un audífono de conducción ósea y monitoreo fisiológico para pacientes.\n• Tres empresas del sector mostraron sus innovaciones y colaboraron con los estudiantes en la feria.",
+      "source_name": "sepacheco",
+      "source_url": "http://www.tec.ac.cr/feria-ciemtec-reunio-36-proyectos-estudiantiles-40-aniversario-ingenieria-materiales",
+      "publish_date": "2026-11-27T20:51:50.000Z",
+      "teaser": "Lo clave en 20 segundos: La feria del CIEMTEC presentó 36 proyectos innovadores de estudiantes en materiales.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/dsc05621.JPG",
+      "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
+      "featured": false
+    },
+    {
       "slug": "sitio-web-gratuito-permite-ver-fotografias-satelitales-de-cualquier-lugar-del-planeta-tomadas-en-los-ultimos-siete-dias",
       "title": "Sitio web gratuito permite ver fotografías satelitales de cualquier lugar del planeta tomadas en los últimos siete días",
       "category": "Tecnología",
@@ -5263,19 +5315,6 @@
       "teaser": "Lo clave en 20 segundos: UCR busca aclaraciones sobre la detención de relatora ONU en el país.",
       "image_url": "https://www.nacion.com/resizer/v2/P7EIWLAFVNADFMBCTEIPPO6U7U.jpg?smart=true&auth=d2cef70df3b61df20556cc7c4f9ebb546ab7c56afcc752e51e4b5079505030ee&width=1440",
       "description": "Rectoría solicitó a Migración y Cancillería informar sobre los fundamentos jurídicos de la decisión de detener en el aeropuerto a Francesca Albanese.",
-      "featured": false
-    },
-    {
-      "slug": "feria-del-ciemtec-reunio-36-proyectos-estudiantiles-en-el-40-aniversario-de-ingenieria-en-materiales",
-      "title": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
-      "category": "Ciencia",
-      "bullets_20s": "• Se presentó una variedad de 36 proyectos innovadores durante la feria en honor al 40 aniversario del CIEMTEC.\n• Los estudiantes mostraron prototipos que abarcaron áreas como salud, industria y sostenibilidad en materiales.\n• Aplicaciones de ingeniería en salud incluyeron dispositivos para la detección de cáncer y rehabilitación física.\n• Varios grupos trabajaron en soluciones de biomateriales, creando productos a partir de recursos naturales y reciclados.\n• La feria también incluyó participaciones de empresas locales que exhibieron sus muchas innovaciones en materiales.\n• Se exploraron tecnologías como la automatización y la impresión 3D para desarrollar soluciones eficientes.\n• Los proyectos presentados destacaron el impacto positivo de la ingeniería en la vida cotidiana de las personas.\n• La investigación en recubrimientos y aleaciones avanzadas fue uno de los enfoques más destacados de la jornada.\n• La interacción entre estudiantes y profesionales del sector impulsó conexiones clave para futuros proyectos.",
-      "source_name": "sepacheco",
-      "source_url": "http://www.tec.ac.cr/feria-ciemtec-reunio-36-proyectos-estudiantiles-40-aniversario-ingenieria-materiales",
-      "publish_date": "2026-11-27T00:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: La feria del CIEMTEC mostró 36 proyectos innovadores de estudiantes en ingeniería de materiales.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/dsc05621.JPG",
-      "description": "Feria del CIEMTEC reunió 36 proyectos estudiantiles en el 40 aniversario de Ingeniería en Materiales",
       "featured": false
     },
     {
@@ -148383,8 +148422,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-03T19:45:26.876Z",
-  "total": 11414,
+  "generated_at": "2026-12-03T20:45:28.531Z",
+  "total": 11417,
   "removed_soccer_news_count": 1745,
   "removed_soccer_news_titles": [
     "Dos equipos grandes de Brasil quedaron condenados al descenso",
