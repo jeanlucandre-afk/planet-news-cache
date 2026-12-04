@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "escuchar-musica-con-audifonos-a-todo-volumen-puede-causar-tinnitus",
+      "title": "Escuchar música con audífonos a todo volumen puede causar tinnitus",
+      "category": "Ciencia",
+      "bullets_20s": "• El uso excesivo de audífonos a todo volumen afecta la audición de manera irreversible.\n• El tinnitus se manifiesta como un zumbido persistente en los oídos o cabeza.\n• Jóvenes también son susceptibles a desarrollar problemas auditivos por ruido alto.\n• Existen tratamientos disponibles, pero la prevención es la clave para la salud auditiva.\n• Se recomienda bajar el volumen y tomar descansos frecuentes al usar audífonos.",
+      "source_name": "Yucsiany  Salazar Serrano",
+      "source_url": "https://www.nacion.com/mi-bienestar/escuchar-musica-con-audifonos-a-todo-volumen-puede/PY5KT3NNJBBAZNDQ6WTDTBKAGM/story/",
+      "publish_date": "2026-12-04T15:24:43.000Z",
+      "teaser": "Lo clave en 20 segundos: El volumen alto de audífonos puede causar tinnitus en usuarios jóvenes.",
+      "image_url": "https://www.nacion.com/resizer/v2/SM4NGLBSUVEGVKNLFCFT33LN5I.jpg?auth=135001813ea354d78ff17fca12c7ad23930d9851da1e3e1f664f6a6fe4274e06&smart=true&width=3840&height=2160",
+      "description": "Audífonos a volumen alto pueden causar tinnitus o zumbido en los oídos, incluso en jóvenes. Conozca causas, tratamientos y cinco consejos para prevenirlo.",
+      "featured": false
+    },
+    {
       "slug": "ocde-advierte-que-se-agotan-reservas-para-enfrentar-nuevas-crisis-economicas",
       "title": "OCDE advierte que se agotan reservas para enfrentar nuevas crisis económicas",
       "category": "Mundo",
@@ -224,12 +237,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca actualizar reglamentos en la Oficina de Planificación Institucional.\n• Se enfoca en reglamentos generales y específicos para mejorar procedimientos internos.\n• La creación y revisión de documentos se realizó entre mayo y septiembre de 2026.\n• Se espera que estas modificaciones sean implementadas en la próxima gestión.\n• Esta revisión es parte del esfuerzo continuo de mejora institucional y calidad.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica aborda reglamentos generales y específicos de diferentes áreas de trabajo.\n• Se enfoca en la creación y modificación de normativas institucionales necesarias.\n• Los procedimientos establecidos son vitales para la correcta administración interna.\n• La última revisión y modificación se aprobaron en septiembre de 2026.\n• Se busca mejorar la eficiencia en los procesos administrativos mediante manuales claros.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: esta revisión busca optimizar reglamentos en la institución.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos mejora eficiencia institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -550,11 +563,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC inauguró la Navidad con una significativa ceremonia en su Campus Central.\n• Familias y niños se reunieron para celebrar el encendido del árbol navideño del TEC.\n• El evento incluyó un concierto con villancicos a cargo de la agrupación Senderos.\n• La rectora del TEC, María Estrada, dirigió un emotivo mensaje sobre unidad y paz.\n• Esta tradición se ha convertido en un evento esperado por la comunidad cartaginesa.",
+      "bullets_20s": "• El Tecnológico de Costa Rica inauguró oficialmente la temporada navideña con eventos llenos de luz.\n• Familias de todas las edades disfrutaron del encendido del árbol de Navidad y el pesebre.\n• La ingeniera María Estrada Sánchez destacó la unión y los valores en su mensaje navideño.\n• El concierto 'Hoy es Navidad' entrelazó villancicos, creando un ambiente festivo y familiar.\n• Tradiciones navideñas como esta fiesta fortalecen la comunidad y vínculos en el TEC.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC dio la bienvenida a la Navidad con luz y espíritu festivo.",
+      "teaser": "Lo clave en 20 segundos: TEC celebra la Navidad con música y unión familiar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1018,11 +1031,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Municipalidades de Cartago implementan talleres sobre perspectiva de género en proyectos sociales.\n• Personal de varias municipalidades se capacitó para abordar las necesidades de diferentes grupos.\n• Se fomenta la inclusión de mujeres, adultos mayores y personas con discapacidad en la planificación.\n• Dra. Dyalá de la O lideró la iniciativa para cambiar la perspectiva en la administración pública.\n• Los talleres han generado un enfoque más colaborativo entre ingenieros y áreas sociales municipales.",
+      "bullets_20s": "• El TEC implementó talleres sobre perspectiva de género en municipalidades de Cartago para el desarrollo inclusivo.\n• Los talleres capacitaron a personal municipal sobre necesidades de diversos grupos en proyectos sociales.\n• Se ha notado un cambio en la planificación municipal, incorporando a todas las áreas sociales y de ingeniería.\n• La vicealcaldesa de Paraíso destaca la importancia de la inclusión en su administración y procesos.\n• Los participantes recibieron una guía didáctica para implementar proyectos con perspectiva de género.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades para integrar género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: El TEC promueve la inclusión de género en proyectos municipales en Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -148643,8 +148656,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-04T14:45:27.996Z",
-  "total": 11434,
+  "generated_at": "2026-12-04T15:45:27.666Z",
+  "total": 11435,
   "removed_soccer_news_count": 1748,
   "removed_soccer_news_titles": [
     "Kendall Waston le dedica un mensaje a su esposa, Priscila Robles, hablándole como cliente y admirador: vea todo lo que dijo",
