@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "detienen-a-canadienses-con-armas-dinero-y-drogas-en-jaco",
+      "title": "Detienen a canadienses con armas, dinero y drogas en Jacó",
+      "category": "Costa Rica",
+      "bullets_20s": "• La detención se realizó en la popular playa de Jacó, un lugar turístico de Costa Rica.\n• Los sospechosos llevaban consigo armas de fuego y sustancias ilegales en su poder.\n• Las autoridades están investigando el origen del dinero que portaban los detenidos.\n• Este caso resalta problemas de seguridad en áreas turísticas del país.\n• La policía intensificará las operaciones para combatir el narcotráfico en la región.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/detienen-a-canadienses-con-armas-dinero-y-drogas/MPA2XPGVC5BCTJWETDSCRPLLTY/story/",
+      "publish_date": "2026-12-05T16:52:48.000Z",
+      "teaser": "Lo clave en 20 segundos: Detienen a dos canadienses en Jacó con armas y drogas, en un caso que impacta al turismo local.",
+      "image_url": "https://www.nacion.com/resizer/v2/6NBZZFL2WVEBHCTWGDZZTDTW2M.png?auth=65865a4aa6458a8d97d0709c1c2c2ab5916f02f204a34441408f44400b6c4c62&smart=true&width=1038&height=1100",
+      "description": "Dos canadienses quedaron detenidos por transportar drogas, dos armas de fuego y dinero 'de dudosa procedencia'.",
+      "featured": false
+    },
+    {
       "slug": "iban-por-comida-hondureno-en-estado-critico-tras-recibir-disparo-de-agente-del-ice-en-texas",
-      "title": "Iban por comida’: hondureño en estado crítico tras recibir disparo de agente del ICE en Texas",
+      "title": "‘Iban por comida’: hondureño en estado crítico tras recibir disparo de agente del ICE en Texas",
       "category": "Mundo",
-      "bullets_20s": "• Agente del ICE disparó a un hondureño en Texas durante una persecución por la comida.\n• El estado del hondureño es crítico, generando preocupación en la comunidad migrante.\n• La situación expone las tensiones entre autoridades y migrantes en Estados Unidos.\n• El caso ha levantado debates sobre el uso de la fuerza en situaciones de persecución.\n• Organizaciones defensoras de derechos humanos observan el desarrollo del caso.",
-      "source_name": "Europa Press",
+      "bullets_20s": "• Un hondureño fue herido de gravedad en Texas mientras buscaba comida.\n• El disparo fue efectuado por un agente del ICE en medio de una persecución.\n• Los detalles sobre la situación del inmigrante aún son inciertos.\n• Este incidente plantea debates sobre la actuación de las autoridades migratorias.\n• Los derechos humanos de los inmigrantes están en el centro de la discusión.",
+      "source_name": "Europa Press, AFP",
       "source_url": "https://www.nacion.com/el-mundo/iban-por-comida-hondureno-en-estado-critico-tras/K2TW2MHMQBE4VO7KXT62FPITZQ/story/",
       "publish_date": "2026-12-05T16:26:23.000Z",
-      "teaser": "Lo clave en 20 segundos: un hondureño en estado crítico tras ser disparado por un agente del ICE.",
+      "teaser": "Lo clave en 20 segundos: Hondureño en estado crítico tras tiroteo con agentes de ICE en Texas.",
       "image_url": "https://www.nacion.com/resizer/v2/ZYTSYASPVVGTNKM6763FZN6YBA.jpg?auth=71cc21662b0a3dfe03f37d4026b4cc43f40792ee0c16b535dd37b7ac08b709fe&smart=true&width=5000&height=3335",
       "description": "Un hondureño permanece en condición crítica tras recibir un disparo de un agente de ICE durante una persecución en San Antonio, Texas.",
       "featured": false
@@ -342,12 +355,12 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Costa Rica",
-      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en la Universidad de Kioto durante su pasantía académica.\n• El proyecto busca entender el plasma, crucial para el desarrollo de la energía de fusión nuclear.\n• Utiliza técnicas computacionales para analizar oscilaciones del plasma que impactan la energía generada.\n• La investigación podría ser publicada en la revista científica Nuclear Fusion, una referencia mundial.\n• La pasantía se hizo posible gracias a la cooperación internacional entre el TEC y universidades japonesas.\n• Comprender el plasma permitirá avanzar hacia métodos de generación energética más sostenibles en el futuro.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó pasantía científica en la Universidad de Kioto, Japón.\n• Su trabajo se centra en la fusión nuclear, un desafío energético del siglo XXI.\n• Investiga el comportamiento del plasma, crucial para la fusión nuclear y su viabilidad.\n• La fusión nuclear presenta ventajas como bajas emisiones de carbono y menos residuos.\n• Su proyecto se basa en análisis computacionales de oscilaciones dentro del plasma.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiando del TEC investiga la fusión nuclear en Japón, prometedora para la energía del futuro.",
-      "image_url": "",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -692,12 +705,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Ciencia",
-      "bullets_20s": "• Se realizó la revisión técnica de reglamentos esenciales de la oficina de planificación institucional.\n• Esta revisión busca mejorar la claridad y aplicabilidad de los reglamentos actuales.\n• La creación y modificación de documentos es parte de un proceso continuo y obligatorio.\n• La revisión incluye manuales que rigen procedimientos administrativos y operativos.\n• Los reglamentos son cruciales para asegurar el cumplimiento de normativas dentro de la institución.",
+      "category": "Costa Rica",
+      "bullets_20s": "• La revisión técnica aborda los reglamentos generales y específicos de la Institución.\n• Los manuales y procedimientos están diseñados para mejorar la eficiencia operativa.\n• El proceso tiene como objetivo asegurar el cumplimiento de normativas vigentes.\n• La Oficina de Planificación Institucional lidera esta importante revisión reglamentaria.\n• Se han considerado recomendaciones para optimizar los procedimientos existentes.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos mejora claridad y aplicabilidad.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procedimientos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -1018,11 +1031,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• Familias se reunieron en el TEC para iniciar las celebraciones navideñas con alegría y luz.\n• El encendido del árbol y el pesebre marcó el inicio oficial de las festividades de fin de año.\n• La ingeniera María Estrada destacó la unión y buenos deseos para el cierre del año.\n• El evento incluyó un concierto navideño con villancicos, fomentando el espíritu festivo.\n• Esta tradición se ha convertido en un evento esperado por la comunidad y visitantes.",
+      "bullets_20s": "• El TEC celebró la llegada de la Navidad con un evento lleno de luz y alegría familiar.\n• La tradicional iluminación del árbol y el pesebre marcó el inicio de las festividades.\n• Familias de todas las edades participaron en el acto de encendido del árbol navideño.\n• El concierto 'Hoy es Navidad' llenó el campus de villancicos y melodías navideñas.\n• La rectora del TEC resaltó la importancia de la unión y el reconocimiento a generaciones pasadas.\n• La celebración se convirtió en una tradición en la comunidad cartaginesa y más allá.\n• El evento contó con la participación de la agrupación Senderos, con tres décadas de trayectoria.\n• La jornada promovió la convivencia y el espíritu festivo entre la comunidad universitaria.\n• Las instalaciones del TEC brillan cada año con decoraciones que simbolizan unión y esperanza.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con un emocionante encendido del árbol y un concierto.",
+      "teaser": "Lo clave en 20 segundos: TEC dio la bienvenida a la Navidad con música, luz y unión familiar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1486,11 +1499,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC implementó talleres para capacitar a personal municipal en perspectiva de género.\n• Funcionarios de cuatro municipalidades participaron en la formulación de proyectos sociales.\n• La inclusión de género se convierte en un eje clave para la planificación municipal.\n• La capacitación busca atender las necesidades de diversos grupos en la comunidad.\n• Herramientas didácticas se entregaron para promover la gestión inclusiva.\n• Los participantes formaron equipos multidisciplinarios para formular proyectos reales.\n• Se busca romper la inercia en la administración pública hacia un enfoque más inclusivo.\n• Los talleres incluyeron dinámicas grupales y estudios de caso prácticos.\n• Es importante trabajar en equipo para promover el desarrollo social efectivo.\n• Las municipalidades reflejan un cambio en su metodología de planificación.",
+      "bullets_20s": "• Personal municipal se capacitó para formular proyectos sociales con perspectiva de género en Cartago.\n• Talleres desarrollados por el TEC involucraron a diversas municipalidades en un proceso colaborativo.\n• La vicealcaldesa de Paraíso considera el enfoque inclusivo esencial para su administración.\n• La Dra. Dyalá de la O enfatiza que la perspectiva de género es una herramienta política clave.\n• Los talleres favorecieron la participación de mujeres y poblaciones diversas en proyectos sociales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC y municipalidades unen esfuerzos para incluir la perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago sobre perspectiva de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149111,8 +149124,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-05T16:45:27.480Z",
-  "total": 11470,
+  "generated_at": "2026-12-05T17:45:26.888Z",
+  "total": 11471,
   "removed_soccer_news_count": 1750,
   "removed_soccer_news_titles": [
     "Platini reclama a la FIFA más de 54 millones de dólares por perjuicios",
