@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "laura-fernandez-y-rodrigo-chaves-firman-y-publican-presupuesto-2027-con-normas-inconstitucionales",
+      "title": "Laura Fernández y Rodrigo Chaves firman y publican Presupuesto 2027 con normas inconstitucionales",
+      "category": "Costa Rica",
+      "bullets_20s": "• El nuevo presupuesto ha generado controversia en la política costarricense y el ámbito jurídico.\n• Las normas inconstitucionales afectan la distribución de recursos a varias instituciones importantes.\n• La Sala Constitucional ya se ha pronunciado sobre la validez de estas disposiciones presupuestarias.\n• Expertos advierten sobre las posibles repercusiones del presupuesto en la salud pública y educación.\n• El panorama fiscal del país se vuelve más incierto a raíz de estas decisiones gubernamentales.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/politica/laura-fernandez-y-rodrigo-chaves-firman/4CTLVHXPOZFBFA36NXGMG73ASY/story/",
+      "publish_date": "2026-12-05T02:12:09.000Z",
+      "teaser": "Lo clave en 20 segundos: Presupuesto 2027 firmado con normas inconstitucionales que afectan recursos del país.",
+      "image_url": "https://www.nacion.com/resizer/v2/UNIY5TGITBGANFATXLEY36JEEQ.png?auth=99d5b4da428bbe85776be371dac80025f234a3df12a0865223d819cfb94d0cc6&smart=true&width=757&height=789",
+      "description": "Laura Fernández y Rodrigo Chaves firmaron el Presupuesto Nacional 2027 con normas declaradas inconstitucionales por Sala Constitucional, relacionadas con recursos del Poder Judicial y el FEES.",
+      "featured": false
+    },
+    {
+      "slug": "puntarenas-anuncia-tres-salidas-de-cara-al-proximo-torneo",
+      "title": "Puntarenas anuncia tres salidas de cara al próximo torneo",
+      "category": "Costa Rica",
+      "bullets_20s": "• Puntarenas se prepara para el próximo torneo con cambios en su plantilla.\n• Tres jugadores dejarán el equipo antes del inicio del campeonato.\n• Las salidas buscan mejorar el rendimiento y la competitividad del equipo.\n• Los aficionados esperan que las decisiones incrementen las oportunidades en el campo.\n• El equipo trabaja en ajustar la estrategia para enfrentar el torneo.",
+      "source_name": "Alejandro Cerdas",
+      "source_url": "https://www.nacion.com/puro-deporte/puntarenas-anuncia-tres-salidas-de-cara-al-proximo/EQTT76GDF5EMBDHG5TP3KIRQQY/story/",
+      "publish_date": "2026-12-05T02:07:34.000Z",
+      "teaser": "Lo clave en 20 segundos: Puntarenas ajusta su equipo con tres salidas de jugadores.",
+      "image_url": "https://www.nacion.com/resizer/v2/2FR3ALAWIBGUVL5NUER6HFZ43Y.jpg?auth=6970ac4f9124123face09d5d0a94126c399c4cd514153d4309474f190f8573a8&smart=true&width=1280&height=1600",
+      "description": "Puntarenas cierra este viernes con tres salidas de jugadores.",
+      "featured": false
+    },
+    {
       "slug": "teatro-nacional-lleva-mas-de-un-ano-sin-sus-puertas-historicas-vea-cual-es-su-estado-actual",
       "title": "Teatro Nacional lleva más de un año sin sus puertas históricas: vea cuál es su estado actual",
       "category": "Costa Rica",
-      "bullets_20s": "• El Teatro Nacional de Costa Rica enfrenta un largo periodo sin sus puertas emblemáticas.\n• Las puertas han estado cerradas por más de un año y aún no hay solución a la vista.\n• El Ministerio de Cultura no ha comenzado el proceso de restauración de las puertas históricas.\n• Nuevas fotografías muestran el deterioro de las piezas de madera tallada del teatro nacional.\n• La comunidad cultural espera una pronta restauración y apertura de este importante ícono patrimonial.",
+      "bullets_20s": "• El Teatro Nacional es un ícono cultural en Costa Rica, representando la arquitectura y el arte nacional.\n• Las puertas talladas del teatro han estado cerradas por más de un año, generando preocupación entre los ciudadanos.\n• Fotografías recientes muestran el deterioro de las puertas históricas, evidenciando la falta de atención a su restauración.\n• El Ministerio de Cultura tiene la responsabilidad de restaurar estas piezas importantes del patrimonio cultural nacional.\n• La comunidad espera una respuesta clara y urgente sobre el futuro de las puertas del Teatro Nacional.",
       "source_name": "Sofía  Sánchez Ramírez",
       "source_url": "https://www.nacion.com/revista-dominical/teatro-nacional-lleva-mas-de-un-ano-sin-sus/SNZVL7RXWBARPMTN3GF6IL4FYU/story/",
       "publish_date": "2026-12-05T01:18:46.000Z",
-      "teaser": "Lo clave en 20 segundos: El Teatro Nacional sigue cerrado sin su icónico acceso tras más de un año.",
+      "teaser": "Lo clave en 20 segundos: El Teatro Nacional aún no reabre sus puertas, revelando un estado preocupante.",
       "image_url": "https://www.nacion.com/resizer/v2/37TVU6NAPNBC7AEUWFLKWBQ5IY.png?auth=7152d857deba7c224795c95fd1dfd4bb690550e12ce45afa67c79dd12d511775&smart=true&width=896&height=814",
       "description": "Ministerio de Cultura no ha retomado la restauración de las puertas centenarias; nuevas fotografías revelan el estado actual de las piezas de madera tallada.",
       "featured": false
@@ -147,12 +173,12 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga la fusión nuclear en Japón como parte de su trabajo final de graduación.\n• Realizó una pasantía en la Universidad de Kioto, trabajando con un dispositivo de fusión nuclear llamado Heliotron J.\n• Su estudio se centra en el análisis del comportamiento del plasma utilizado en experimentos de fusión nuclear.\n• Rishor utilizó herramientas computacionales para investigar oscilaciones magnetohidrodinámicas en el plasma.\n• Los resultados de su investigación pueden ser publicados en la revista Nuclear Fusion, de importancia internacional.",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en Kioto, Japón, como parte de su trabajo final en el TEC.\n• La fusión nuclear presenta menor riesgo y emisiones en comparación con la fisión nuclear actual en plantas.\n• Rishor analiza oscilaciones del plasma usando programación, crucial para el rendimiento energético de la fusión.\n• Su investigación podría contribuir a hacer viable la fusión como fuente de energía comercial en el futuro.\n• La colaboración internacional permitió a estudiantes experimentar en entornos científicos de prestigio mundial.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón y genera oportunidades científicas.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, un avance en energía limpia.",
+      "image_url": "",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -497,12 +523,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos es fundamental para asegurar la calidad en los procesos.\n• Manuales y procedimientos claros ayudan a una mejor gestión académica y administrativa.\n• Se realizaron revisiones en mayo y septiembre del año 2026.\n• La Oficina de Planificación Institucional (OPI) promueve la transparencia en la normativa.\n• Los reglamentos específicos apoyan el desarrollo institucional y su mejora continua.",
+      "category": "Tecnología",
+      "bullets_20s": "• Se revisan los reglamentos generales y específicos de la institución para asegurar su adecuada aplicación.\n• La revisión técnica busca mejorar los manuales y procedimientos administrativos existentes en la oficina.\n• Se contempla una última modificación de reglamentos en septiembre del 2026 para su actualización.\n• Los documentos son gestionados por la Oficina de Planificación Institucional para este proceso.\n• La creación del reglamento fue en mayo del 2026, buscando eficiencia en la administración institucional.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos mejora procesos institucionales clave.",
+      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para optimizar procedimientos administrativos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -823,11 +849,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC inauguró la Navidad con el encendido del árbol en su Campus Central.\n• Familias y comunidades se reunieron para celebrar la llegada de la Navidad.\n• El evento incluyó un concierto navideño con villancicos y melodías tradicionales.\n• La rectoría destacó la importancia de la unión y la esperanza en la Navidad.\n• La celebración fomenta la convivencia y alegría entre generaciones y familias.",
+      "bullets_20s": "• El TEC llevó a cabo el encendido del árbol de Navidad en su campus central.\n• Familias y niños disfrutaron de una emocionante tarde de con música y luces.\n• La rectora destacó el valor de la unión y la esperanza para el próximo año.\n• La celebración incluyó un concierto navideño con villancicos de la agrupación Senderos.\n• Este evento simboliza el inicio oficial de las festividades en el TEC.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebra la Navidad con música y esperanza en su Campus Central.",
+      "teaser": "Lo clave en 20 segundos: El TEC inauguró la Navidad con una mágica celebración llena de luz y música.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1291,11 +1317,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC realiza talleres para integrar la perspectiva de género en proyectos municipales en Cartago.\n• Las municipalidades de Paraíso, El Guarco y Turrialba participan activamente en el programa.\n• La capacitación busca incluir a todos los grupos sociales en la planificación de proyectos.\n• La vicealcaldesa de Paraíso destaca la importancia de la inclusión desde las fases iniciales.\n• Los talleres fomentan una colaboración multidisciplinaria entre ingenieros y personal social.",
+      "bullets_20s": "• Los ingenieros ahora trabajan junto al área social en los gobiernos locales de Cartago.\n• La capacitación busca integrar la perspectiva de género en proyectos sociales municipales.\n• Los talleres se realizaron en varias municipalidades, con buena participación local.\n• Se busca identificar necesidades de diversos grupos, incluyendo mujeres y personas con discapacidad.\n• La experiencia fortalece el trabajo colaborativo entre diferentes áreas municipales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC capacita municipalidades de Cartago en perspectiva de género para proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC promueve la inclusión de género en proyectos sociales en Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -148916,10 +148942,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-05T01:45:26.710Z",
-  "total": 11455,
-  "removed_soccer_news_count": 1749,
+  "generated_at": "2026-12-05T02:45:27.419Z",
+  "total": 11457,
+  "removed_soccer_news_count": 1750,
   "removed_soccer_news_titles": [
+    "Platini reclama a la FIFA más de 54 millones de dólares por perjuicios",
     "Marvin Obando, sobre Bryan Ruiz en la Selección de Costa Rica: ‘Siento que lo llevan muy rápido’",
     "Kendall Waston le dedica un mensaje a su esposa, Priscila Robles, hablándole como cliente y admirador: vea todo lo que dijo",
     "Equipo de Primera División recibe un duro golpe: pierde juicio y deberá pagar ¢234 millones",
@@ -148968,7 +148995,6 @@
     "La hora de la verdad para la Selección Femenina de Costa Rica: ‘Es el partido de nuestras vidas’",
     "Fútbol europeo: duelos en zona alta de la Premier y Bayern Múnich con el ataque diezmado",
     "Jamaica vs. Costa Rica: A qué hora y cómo ver el partido por el boleto directo al Mundial de Brasil 2027",
-    "Dos futbolistas presos en Brasil por caso de tráfico de drogas y armas",
-    "Pumas mueve sus fichas y Keylor Navas tiene una fecha marcada en el calendario"
+    "Dos futbolistas presos en Brasil por caso de tráfico de drogas y armas"
   ]
 }
