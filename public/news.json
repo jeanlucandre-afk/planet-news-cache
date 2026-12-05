@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "congreso-de-estados-unidos-publica-transcripcion-de-la-declaracion-a-puerta-cerrada-del-director-ejecutivo-de-nvidia",
+      "title": "Congreso de Estados Unidos publica transcripción de la declaración a puerta cerrada del director ejecutivo de Nvidia",
+      "category": "Mundo",
+      "bullets_20s": "• El Congreso investiga la relación de Nvidia con Alice Huang, sospechosa de espionaje relacionado con tecnología.\n• Jensen Huang, CEO de Nvidia, brindó su declaración a puerta cerrada ante legisladores de Estados Unidos.\n• La investigación se enfoca en cómo Megaspeed utiliza chips de inteligencia artificial producidos por Nvidia.\n• Nvidia ha estado en el centro de atención por su papel en el desarrollo de la inteligencia artificial.\n• Las audiencias se agravan en un contexto de creciente tensión entre Estados Unidos y China.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/congreso-de-estados-unidos-publica-transcripcion/C5O62JAK4BHCBCF2YCCRHY3LMA/story/",
+      "publish_date": "2026-12-05T17:37:24.000Z",
+      "teaser": "Lo clave en 20 segundos: El CEO de Nvidia compareció ante el Congreso en medio de acusaciones e investigaciones.",
+      "image_url": "https://www.nacion.com/resizer/v2/Q7USHB2FXFCDTIWEHCVPOQNEXA.jpg?auth=fcfc5d005f255a62d871514059df41dae9270c580f85b8a3bf8155598811689b&smart=true&width=5074&height=3512",
+      "description": "Jensen Huang, director ejecutivo de Nvidia, declaró ante el Congreso de Estados Unidos sobre su relación con Alice Huang, sospechosa de espionaje, y la investigación a la empresa Megaspeed por el uso de chips de inteligencia artificial en China.",
+      "featured": false
+    },
+    {
       "slug": "detienen-a-canadienses-con-armas-dinero-y-drogas-en-jaco",
       "title": "Detienen a canadienses con armas, dinero y drogas en Jacó",
       "category": "Costa Rica",
@@ -24,6 +37,19 @@
       "teaser": "Lo clave en 20 segundos: Hondureño en estado crítico tras tiroteo con agentes de ICE en Texas.",
       "image_url": "https://www.nacion.com/resizer/v2/ZYTSYASPVVGTNKM6763FZN6YBA.jpg?auth=71cc21662b0a3dfe03f37d4026b4cc43f40792ee0c16b535dd37b7ac08b709fe&smart=true&width=5000&height=3335",
       "description": "Un hondureño permanece en condición crítica tras recibir un disparo de un agente de ICE durante una persecución en San Antonio, Texas.",
+      "featured": false
+    },
+    {
+      "slug": "el-respaldo-total-de-trump-al-jefe-de-nvidia-conlleva-un-riesgo-politico-considerable",
+      "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+      "category": "Mundo",
+      "bullets_20s": "• El respaldo de Trump a Jensen Huang genera tensiones dentro del Partido Republicano.\n• Los miembros del partido cuestionan las implicaciones políticas de este apoyo.\n• Nvidia se ha convertido en un jugador clave en el sector tecnológico mundial.\n• Las decisiones de Trump son observadas por inversores y analistas políticos.\n• El futuro político de Trump puede verse afectado por sus elecciones estratégicas.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-05T16:18:06.000Z",
+      "teaser": "Lo clave en 20 segundos: Trump apoya a Jensen Huang, lo que aumenta las tensiones en su partido.",
+      "image_url": "",
+      "description": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
       "featured": false
     },
     {
@@ -354,12 +380,12 @@
     {
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Costa Rica",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó pasantía científica en la Universidad de Kioto, Japón.\n• Su trabajo se centra en la fusión nuclear, un desafío energético del siglo XXI.\n• Investiga el comportamiento del plasma, crucial para la fusión nuclear y su viabilidad.\n• La fusión nuclear presenta ventajas como bajas emisiones de carbono y menos residuos.\n• Su proyecto se basa en análisis computacionales de oscilaciones dentro del plasma.",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos trabajó en Japón sobre la fusión nuclear como parte de su trabajo final de graduación.\n• La fusión nuclear es considerada una de las grandes apuestas energéticas del futuro por su potencial ecológico.\n• Rishor empleó herramientas computacionales para estudiar oscilaciones en el plasma del dispositivo Heliotron J.\n• La investigación se centra en comprender el comportamiento del plasma para mejorar la fusión nuclear.\n• La experiencia en Japón evidencia la importancia de la cooperación internacional en el ámbito científico.\n• La investigación busca contribuir a futuros sistemas de energía a partir de la fusión nuclear sostenible.\n• Los resultados de su trabajo podrían ser publicados en una prestigiosa revista internacional especializada.\n• La pasantía fue posible gracias a colaboraciones académicas entre instituciones educativas de alto nivel.\n• El TEC se encuentra vinculado a varios laureados con el Premio Nobel en campos científicos como la Física.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear para futuras energías sostenibles.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -706,11 +732,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica aborda los reglamentos generales y específicos de la Institución.\n• Los manuales y procedimientos están diseñados para mejorar la eficiencia operativa.\n• El proceso tiene como objetivo asegurar el cumplimiento de normativas vigentes.\n• La Oficina de Planificación Institucional lidera esta importante revisión reglamentaria.\n• Se han considerado recomendaciones para optimizar los procedimientos existentes.",
+      "bullets_20s": "• La Oficina de Planificación Institucional está revisando reglamentos importantes para su actualización.\n• Se busca garantizar que los procedimientos se mantengan al día y sean funcionales.\n• Esta revisión es parte de un esfuerzo institucional más amplio en el país.\n• Los manuales de procedimiento son esenciales para la operatividad de la institución.\n• Se espera que los cambios mejoren la transparencia y eficiencia en procesos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procedimientos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos en Costa Rica busca mejorar procedimientos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -1031,11 +1057,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebró la llegada de la Navidad con un evento lleno de luz y alegría familiar.\n• La tradicional iluminación del árbol y el pesebre marcó el inicio de las festividades.\n• Familias de todas las edades participaron en el acto de encendido del árbol navideño.\n• El concierto 'Hoy es Navidad' llenó el campus de villancicos y melodías navideñas.\n• La rectora del TEC resaltó la importancia de la unión y el reconocimiento a generaciones pasadas.\n• La celebración se convirtió en una tradición en la comunidad cartaginesa y más allá.\n• El evento contó con la participación de la agrupación Senderos, con tres décadas de trayectoria.\n• La jornada promovió la convivencia y el espíritu festivo entre la comunidad universitaria.\n• Las instalaciones del TEC brillan cada año con decoraciones que simbolizan unión y esperanza.",
+      "bullets_20s": "• El TEC inició sus celebraciones navideñas con el encendido del árbol y pesebre tradicional.\n• Familias y niños disfrutaron de un ambiente festivo lleno de música y alegría comunitaria.\n• La ingeniera María Estrada Sánchez destacó la importancia de la unión entre generaciones.\n• Más de 35 años de tradición con el grupo musical Senderos llenaron el evento de villancicos.\n• La comunidad universitaria compartió valores de paz y esperanza para el nuevo año que se aproxima.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC dio la bienvenida a la Navidad con música, luz y unión familiar.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con unión familiar y música en su Campus Central.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1499,11 +1525,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Personal municipal se capacitó para formular proyectos sociales con perspectiva de género en Cartago.\n• Talleres desarrollados por el TEC involucraron a diversas municipalidades en un proceso colaborativo.\n• La vicealcaldesa de Paraíso considera el enfoque inclusivo esencial para su administración.\n• La Dra. Dyalá de la O enfatiza que la perspectiva de género es una herramienta política clave.\n• Los talleres favorecieron la participación de mujeres y poblaciones diversas en proyectos sociales.",
+      "bullets_20s": "• El Tecnológico de Costa Rica capacitó a varias municipalidades para integrar la perspectiva de género en sus proyectos.\n• Se llevaron a cabo cinco talleres en diferentes cantones, con alta participación de las comunidades dañadas.\n• El enfoque busca no favorecer a un grupo, sino integrar necesidades de diversos sectores de la población.\n• Las municipalidades implementan nuevas formas de trabajo interinstitucional en sus proyectos sociales.\n• La inclusión de áreas sociales es clave en la evaluación de obras para comunidades diversas y vulnerables.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago sobre perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita municipalidades en perspectiva de género para mejorar proyectos sociales en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149124,8 +149150,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-05T17:45:26.888Z",
-  "total": 11471,
+  "generated_at": "2026-12-05T18:45:26.442Z",
+  "total": 11473,
   "removed_soccer_news_count": 1750,
   "removed_soccer_news_titles": [
     "Platini reclama a la FIFA más de 54 millones de dólares por perjuicios",
