@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "iban-por-comida-hondureno-en-estado-critico-tras-recibir-disparo-de-agente-del-ice-en-texas",
+      "title": "Iban por comida’: hondureño en estado crítico tras recibir disparo de agente del ICE en Texas",
+      "category": "Mundo",
+      "bullets_20s": "• Agente del ICE disparó a un hondureño en Texas durante una persecución por la comida.\n• El estado del hondureño es crítico, generando preocupación en la comunidad migrante.\n• La situación expone las tensiones entre autoridades y migrantes en Estados Unidos.\n• El caso ha levantado debates sobre el uso de la fuerza en situaciones de persecución.\n• Organizaciones defensoras de derechos humanos observan el desarrollo del caso.",
+      "source_name": "Europa Press",
+      "source_url": "https://www.nacion.com/el-mundo/iban-por-comida-hondureno-en-estado-critico-tras/K2TW2MHMQBE4VO7KXT62FPITZQ/story/",
+      "publish_date": "2026-12-05T16:26:23.000Z",
+      "teaser": "Lo clave en 20 segundos: un hondureño en estado crítico tras ser disparado por un agente del ICE.",
+      "image_url": "https://www.nacion.com/resizer/v2/ZYTSYASPVVGTNKM6763FZN6YBA.jpg?auth=71cc21662b0a3dfe03f37d4026b4cc43f40792ee0c16b535dd37b7ac08b709fe&smart=true&width=5000&height=3335",
+      "description": "Un hondureño permanece en condición crítica tras recibir un disparo de un agente de ICE durante una persecución en San Antonio, Texas.",
+      "featured": false
+    },
+    {
+      "slug": "volcan-turrialba-reabre-al-turismo-este-domingo-6-de-diciembre",
+      "title": "Volcán Turrialba reabre al turismo este domingo 6 de diciembre",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Volcán Turrialba, uno de los más activos, reabre sus puertas al turismo a partir de este domingo.\n• Este atractivo natural forma parte de una importante estrategia de reactivación turística en la región.\n• Las caminatas guiadas serán ofrecidas por la Asociación de Desarrollo Integral de Calle Vargas y Las Virtudes.\n• Se espera que la reapertura genere un impacto positivo en la economía local y en el sector turístico.\n• Visitar el volcán ofrece una oportunidad única para explorar la belleza natural de Costa Rica.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/economia/volcan-turrialba-reabre-al-turismo-este-domingo-6/US7UA5WGXFGYRL4AUSCKBZRRCY/story/",
+      "publish_date": "2026-12-05T16:10:19.000Z",
+      "teaser": "Lo clave en 20 segundos: Volcán Turrialba reabre al turismo con caminatas guiadas este domingo.",
+      "image_url": "https://www.nacion.com/resizer/v2/G4PMGAUMAFHQ3H5Q46LNOLLBMA.jpg?auth=0d2a6a6693281b973bcc76c8e9ba32d09e46e83f3394a2a7d11deee16a70d192&smart=true&width=8000&height=5760",
+      "description": "La Asociación de Desarrollo Integral de Calle Vargas y Las Virtudes ofrecerá servicio de caminatas guiadas",
+      "featured": false
+    },
+    {
       "slug": "metal-plastico-o-vidrio-la-ciencia-revela-cual-botella-de-agua-conviene-mas-para-el-uso-diario",
       "title": "¿Metal, plástico o vidrio? La ciencia revela cuál botella de agua conviene más para el uso diario",
       "category": "Ciencia",
@@ -315,13 +341,13 @@
     {
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga la fusión nuclear como parte de su trabajo final de graduación en Japón.\n• La fusión nuclear promete ser una fuente de energía limpia con bajas emisiones de carbono y menos residuos.\n• Kevin trabajó en el Heliotron J, un dispositivo experimental que estudia el comportamiento del plasma.\n• Su investigación se centra en oscilaciones magnetohidrodinámicas utilizando programación y análisis computacional.\n• La colaboración entre el TEC y la Universidad de Kioto permite que estudiantes costarricenses accedan a tecnología avanzada.",
+      "category": "Costa Rica",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en la Universidad de Kioto durante su pasantía académica.\n• El proyecto busca entender el plasma, crucial para el desarrollo de la energía de fusión nuclear.\n• Utiliza técnicas computacionales para analizar oscilaciones del plasma que impactan la energía generada.\n• La investigación podría ser publicada en la revista científica Nuclear Fusion, una referencia mundial.\n• La pasantía se hizo posible gracias a la cooperación internacional entre el TEC y universidades japonesas.\n• Comprender el plasma permitirá avanzar hacia métodos de generación energética más sostenibles en el futuro.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, un gran reto energético para el futuro.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "teaser": "Lo clave en 20 segundos: Un estudiando del TEC investiga la fusión nuclear en Japón, prometedora para la energía del futuro.",
+      "image_url": "",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -666,12 +692,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos busca mejorar la normativa existente en la institución.\n• Se realizan cambios basados en la retroalimentación de diversas oficinas y expertos.\n• La Oficina de Planificación Institucional coordina el desarrollo de estas revisiones.\n• La fecha de creación del manual es en mayo de 2026, evidenciando un proceso reciente.\n• Las últimas modificaciones fueron realizadas en septiembre de 2026, actualizando los reglamentos.",
+      "category": "Ciencia",
+      "bullets_20s": "• Se realizó la revisión técnica de reglamentos esenciales de la oficina de planificación institucional.\n• Esta revisión busca mejorar la claridad y aplicabilidad de los reglamentos actuales.\n• La creación y modificación de documentos es parte de un proceso continuo y obligatorio.\n• La revisión incluye manuales que rigen procedimientos administrativos y operativos.\n• Los reglamentos son cruciales para asegurar el cumplimiento de normativas dentro de la institución.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: se revisan reglamentos para mejorar la normativa institucional.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos mejora claridad y aplicabilidad.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -992,11 +1018,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica inauguró la Navidad con el tradicional encendido de su árbol en el campus.\n• Familias y niños se reunieron para disfrutar del espíritu navideño y la música en el TEC.\n• La rectora del TEC destacó la importancia de la unión y la esperanza en esta época especial.\n• El concierto 'Hoy es Navidad' llenó el campus de melodías festivas y alegría.\n• La actividad promovió la convivencia entre la comunidad universitaria y los visitantes.",
+      "bullets_20s": "• Familias se reunieron en el TEC para iniciar las celebraciones navideñas con alegría y luz.\n• El encendido del árbol y el pesebre marcó el inicio oficial de las festividades de fin de año.\n• La ingeniera María Estrada destacó la unión y buenos deseos para el cierre del año.\n• El evento incluyó un concierto navideño con villancicos, fomentando el espíritu festivo.\n• Esta tradición se ha convertido en un evento esperado por la comunidad y visitantes.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC celebró la Navidad con una iluminación que unió a la comunidad.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con un emocionante encendido del árbol y un concierto.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1460,11 +1486,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacita a municipalidades para incorporar la perspectiva de género en proyectos sociales y de infraestructura.\n• Los talleres lograron la participación de personal municipal, lideresas y actores comunales de la provincia de Cartago.\n• La vicealcaldesa de Paraíso destaca la importancia de involucrar a todas las áreas en la planificación de proyectos.\n• Se presentó una guía didáctica para mejorar la gestión de proyectos con enfoque de género en las municipalidades.\n• El enfoque busca reconocer y responder a las necesidades de diversos grupos en la comunidad, no solo de hombres o mujeres.",
+      "bullets_20s": "• El TEC implementó talleres para capacitar a personal municipal en perspectiva de género.\n• Funcionarios de cuatro municipalidades participaron en la formulación de proyectos sociales.\n• La inclusión de género se convierte en un eje clave para la planificación municipal.\n• La capacitación busca atender las necesidades de diversos grupos en la comunidad.\n• Herramientas didácticas se entregaron para promover la gestión inclusiva.\n• Los participantes formaron equipos multidisciplinarios para formular proyectos reales.\n• Se busca romper la inercia en la administración pública hacia un enfoque más inclusivo.\n• Los talleres incluyeron dinámicas grupales y estudios de caso prácticos.\n• Es importante trabajar en equipo para promover el desarrollo social efectivo.\n• Las municipalidades reflejan un cambio en su metodología de planificación.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades para integrar la perspectiva de género en sus proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC y municipalidades unen esfuerzos para incluir la perspectiva de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149085,8 +149111,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-05T15:45:27.264Z",
-  "total": 11468,
+  "generated_at": "2026-12-05T16:45:27.480Z",
+  "total": 11470,
   "removed_soccer_news_count": 1750,
   "removed_soccer_news_titles": [
     "Platini reclama a la FIFA más de 54 millones de dólares por perjuicios",
