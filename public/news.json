@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "abogados-apelan-sentencia-contra-extesorero-condenado-por-millonario-desfalco-en-boveda-del-banco-nacional",
+      "title": "Abogados apelan sentencia contra extesorero condenado por millonario desfalco en bóveda del Banco Nacional",
+      "category": "Costa Rica",
+      "bullets_20s": "• El extesorero del Banco Nacional enfrenta un largo proceso judicial tras el desfalco.\n• La apelación busca reducir la pena impuesta por la corte en un caso destacado.\n• Se cuestiona la sentencia de 30 años de prisión tras una condena inicial de 330 años.\n• Este caso ha levantado gran interés en los medios y la opinión pública costarricense.\n• El abogado del extesorero argumenta irregularidades en el proceso judicial.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/abogados-apelan-sentencia-contra-extesorero/5U4D52HPS5G3VIYYVWORID7AJU/story/",
+      "publish_date": "2026-12-06T08:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Apelación del extesorero busca revisar condena millonaria por desfalco en el Banco Nacional.",
+      "image_url": "https://www.nacion.com/resizer/v2/42TIQL7JHFC5ZGT6HMTRRCWCNI.jpg?auth=0629084891997d727822466713b866fca429ce30e2ffceb0a8b971084a477bb7&smart=true&width=4160&height=2774",
+      "description": "La defensa del extesorero del Banco Nacional, Ricardo Olivas Valle, presentó un recurso de apelación contra la sentencia que le impuso 330 años de prisión, readecuados a 30 años.",
+      "featured": false
+    },
+    {
       "slug": "uber-y-didi-advierten-de-que-servicio-peligra-por-proyecto-del-gobierno",
       "title": "Uber y Didi advierten de que servicio peligra por proyecto del gobierno",
       "category": "Costa Rica",
-      "bullets_20s": "• Las plataformas de transporte están preocupadas por una nueva regulación que podría afectar su operación.\n• Ambas empresas han expresado que el proyecto del gobierno aumentará los costos para los usuarios.\n• Se estima que el cambio afectará a más de 100,000 transportistas que dependen de estas aplicaciones.\n• Uber y Didi piden una revisión exhaustiva del proyecto para proteger sus servicios en el país.\n• La regulación podría reducir significativamente la demanda de viajes en Costa Rica.\n• Los transportistas afiliados a estas plataformas enfrentan un impacto directo en sus ingresos.",
+      "bullets_20s": "• Uber y Didi expresan su preocupación por un nuevo proyecto del gobierno costarricense.\n• El proyecto podría aumentar las tarifas de servicio de estas plataformas digitales.\n• Las empresas advierten que la demanda de viajes podría verse seriamente afectada.\n• Más de 100.000 transportistas podrían ver sus ingresos golpeados gravemente.\n• Las implicaciones del proyecto generan un debate en la comunidad de transporte.",
       "source_name": "Patricia Recio",
       "source_url": "https://www.nacion.com/el-pais/uber-y-didi-advierten-que-servicio-peligra-por/BXTXH46KBFGGFBMPO427T6WUJM/story/",
       "publish_date": "2026-12-06T07:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Uber y Didi alertan sobre riesgos de un nuevo proyecto gubernamental.",
+      "teaser": "Lo clave en 20 segundos: Uber y Didi advierten sobre un proyecto gubernamental que amenaza su servicio.",
       "image_url": "https://www.nacion.com/resizer/v2/HQICRC4I2ZENLHZPKOCPTMSMIM.JPG?auth=edebe32ccd311bf97f8df977b3fb20cf951ca53fd3dc157c85ce99167b402060&smart=true&width=3648&height=2432",
       "description": "Empresas afirman que iniciativa encarecería tarifas, reduciría demanda de viajes y golpearía ingresos de más de 100.000 transportistas afiliados a plataformas digitales.",
       "featured": false
@@ -521,19 +534,6 @@
       "featured": false
     },
     {
-      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
-      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos participó en investigaciones sobre fusión nuclear en la Universidad de Kioto, Japón.\n• El estudiante realizó su pasantía como parte de su trabajo final de graduación en Ingeniería Física.\n• Trabajó con el Heliotron J, un dispositivo especializado en confinar plasma a altas temperaturas.\n• La fusión nuclear presenta un potencial energético con bajas emisiones y menos residuos peligrosos.\n• Su proyecto se centra en estudiar oscilaciones de plasma con herramientas computacionales avanzadas.",
-      "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
-      "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, un avance energético crucial.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "featured": false
-    },
-    {
       "slug": "esta-fue-la-noche-en-que-cartago-fue-tomado-la-policia-se-retiro-y-se-dieron-inenarrables-escenas-de-salvajismo",
       "title": "Esta fue la noche en que Cartago fue tomado, la policía se retiró y se dieron ‘inenarrables escenas de salvajismo’",
       "category": "Costa Rica",
@@ -807,6 +807,19 @@
       "featured": false
     },
     {
+      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
+      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón, enfocándose en la fusión nuclear.\n• Su investigación se centra en comprender y controlar el comportamiento del plasma, fundamental para la fusión nuclear.\n• El dispositivo Heliotron J utiliza campos magnéticos para confinar plasma a altas temperaturas en la investigación científica.\n• La fusión nuclear tiene el potencial de generar energía con bajas emisiones y menos residuos radiactivos.\n• Rishor Villalobos utiliza análisis computacionales para estudiar oscilaciones del plasma en su proyecto de graduación.",
+      "source_name": "igrajales",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "publish_date": "2026-12-04T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC avanza en la fusión nuclear desde Japón con un proyecto innovador.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "featured": false
+    },
+    {
       "slug": "defensa-de-sospechoso-de-apunalar-a-primo-dormido-pide-excluir-testimonios-de-testigos-clave-del-doble-homicidio",
       "title": "Defensa de sospechoso de apuñalar a primo dormido pide excluir testimonios de testigos clave del doble homicidio",
       "category": "Costa Rica",
@@ -875,13 +888,13 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca mejorar la claridad en los reglamentos administrativos.\n• Se realizó una creación reciente de manuales para procedimientos necesarios.\n• La Oficina de Planificación Institucional se encarga de este proceso.\n• La revisión incluye aportes de diversas áreas dentro de la institución.\n• Se espera que la actualización facilite un mejor flujo de trabajo.\n• La documentación revisada fue creada en mayo de 2026.\n• La última revisión se llevó a cabo en septiembre de 2026.",
+      "bullets_20s": "• La revisión técnica busca mejorar la aplicación de los reglamentos existentes en la institución.\n• Se han actualizado manuales y procedimientos para reflejar cambios recientes en la normativa.\n• La Oficina de Planificación Institucional lidera estos procesos de revisión continua.\n• El objetivo es asegurar el cumplimiento de estándares de calidad y eficiencia institucional.\n• Se prevé que estas modificaciones impacten positivamente en la gestión administrativa.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para mejorar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Actualización de reglamentos técnicos institucionales en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
-      "description": "Revisión técnica de reglamentos para mejorar procesos institucionales y procedimientos administrativos.",
+      "description": "Revisión de reglamentos técnicos en el ámbito institucional, incluyendo procedimientos y normas generales.",
       "featured": false
     },
     {
@@ -1200,11 +1213,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• Familias y personas de todas las edades disfrutaron de la celebración navideña en el TEC.\n• La actividad incluyó el tradicional encendido del árbol y un concierto festivo navideño.\n• La rectora del TEC destacó la importancia de la unión y la esperanza para el nuevo año.\n• Durante la jornada, la comunidad universitaria vivió un ambiente de alegría y convivencia.\n• Más de 35 años de tradición musical caracterizan al grupo Senderos en sus presentaciones.",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebró el inicio de la Navidad con una actividad especial.\n• Familias y niños se reunieron en el Campus para disfrutar de la iluminación del árbol.\n• El evento incluyó un concierto navideño con villancicos y melodías tradicionales.\n• La rectora del TEC destacó la unión y esperanza en su mensaje a la comunidad.\n• Senderos, la agrupación musical, tiene más de 35 años de trayectoria artística.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: La comunidad del TEC celebró la Navidad con música y tradición.",
+      "teaser": "Lo clave en 20 segundos: El TEC dio la bienvenida a la Navidad con luces y música en el Campus Central.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -1668,11 +1681,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacitó a personal municipal de Cartago en perspectiva de género en proyectos sociales.\n• Talleres incluyeron a diversas municipalidades como El Guarco y Turrialba.\n• Los ingenieros ahora colaboran con áreas sociales para evaluar necesidades comunitarias.\n• Un enfoque inclusivo busca atender diferentes grupos en la planificación de obras.\n• Merlyn Rojas destaca el cambio en la práctica diaria de la administración pública.\n• Se realizó un diagnóstico previo para identificar necesidades antes de implementar capacitaciones.\n• El proyecto alinea sus objetivos con los ODS, en particular el ODS 5 sobre igualdad de género.\n• Se propone un foro permanente para compartir experiencias entre municipalidades.\n• Las capacitaciones incluyeron participación de personal de salud y Fuerza Pública.\n• Se busca una gestión más inclusiva en cada canton de la provincia de Cartago.",
+      "bullets_20s": "• El TEC implementó capacitaciones para integrar la perspectiva de género en proyectos municipales en Cartago.\n• Municipalidades participantes incluyen El Guarco, Oreamuno, Paraíso y Turrialba, fomentando la inclusión social.\n• El taller más concurrido estuvo en Paraíso, registrando 32 participantes de diversas áreas municipales.\n• Se busca que el trabajo interdisciplinario mejore la planificación de proyectos sociales en la región.\n• La iniciativa cuenta con el apoyo de la Dra. Dyalá de la O, experta en gestión pública y género.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC transforma la planificación municipal incorporando la perspectiva de género.",
+      "teaser": "Lo clave en 20 segundos: El TEC capacita a municipalidades de Cartago en perspectiva de género para proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149293,8 +149306,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-06T07:45:27.702Z",
-  "total": 11484,
+  "generated_at": "2026-12-06T08:45:26.475Z",
+  "total": 11485,
   "removed_soccer_news_count": 1752,
   "removed_soccer_news_titles": [
     "¿Cómo el ejército de Estados Unidos ejecutó su primer fusilamiento desde la Segunda Guerra Mundial?",
