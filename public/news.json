@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "red506-traza-la-ruta-comercial-para-2027-un-consumidor-maduro-e-ia-con-retorno",
+      "title": "RED506 traza la ruta comercial para 2027: un consumidor maduro e IA con retorno",
+      "category": "Mundo",
+      "bullets_20s": "• La inteligencia artificial se convierte en una herramienta clave para el comercio del futuro.\n• Los consumidores de 2027 tendrán expectativas más maduras y definidas sobre los productos.\n• Las empresas deben adaptar sus sistemas internos para la implementación efectiva de IA.\n• Medir proyectos será esencial para asegurar resultados exitosos en el comercio.\n• La conexión entre tecnología y consumidor marcará la diferencia en el mercado.",
+      "source_name": "Alejandro Monge",
+      "source_url": "https://www.nacion.com/brandvoice/contenido-a-la-medida/red506-traza-la-ruta-comercial-para-2027-un/VJ4WIFDLMJGZZOPR2QI6LRRU6I/story/",
+      "publish_date": "2026-12-07T14:21:46.000Z",
+      "teaser": "Lo clave en 20 segundos: La IA y un consumidor maduro transformarán el comercio para 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/ESRA3EX2EZD6BA6LUHVCR7YILM.JPG?auth=6cba277bc73596bfdf670b6ed04d74927e4977067a11a550eb6a507dc2c5c61d",
+      "description": "Especialistas y líderes empresariales coincidieron en que el desafío ahora radica en conectar las herramientas de inteligencia artificial con los sistemas internos y medir cada proyecto.",
+      "featured": false
+    },
+    {
+      "slug": "vuelos-a-estados-unidos-podrian-entrar-en-una-nueva-era-que-significa-para-los-costarricenses",
+      "title": "Vuelos a Estados Unidos podrían entrar en una nueva era: ¿qué significa para los costarricenses?",
+      "category": "Costa Rica",
+      "bullets_20s": "• Los vuelos a Estados Unidos están a punto de experimentar un cambio significativo y poco habitual.\n• El proceso de abordar y pasar por seguridad podría ser más ágil y eficiente para los viajeros.\n• Se discutirán las nuevas políticas de viajes que afectarán a los costarricenses en 2027.\n• Es esencial prepararse adecuadamente para las nuevas normativas de entrada a Estados Unidos.\n• Los detalles y requisitos de los vuelos serán diferentes, aumentando la seguridad para todos.",
+      "source_name": "Jairo Villegas S.",
+      "source_url": "https://www.nacion.com/blogs/de-viaje-con-jairo/vuelos-a-estados-unidos-podrian-entrar-en-una/2DCTCFRB45D2BDJ4RSMM26Q4RA/story/",
+      "publish_date": "2026-12-07T14:07:36.000Z",
+      "teaser": "Lo clave en 20 segundos: Cambios importantes en vuelos a EE.UU. benefician a costarricenses en 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/VJEQUZMILFEZBFIIV244TAHNVU.JPG?auth=1b8ed1f0cc921e70e1863184474736f06b9cb2b5e9beffc1f3d6a4a054c3698d&smart=true&width=3304&height=2111",
+      "description": "Así debe prepararse en caso de que desee visitar Estados Unidos en 2027.",
+      "featured": false
+    },
+    {
       "slug": "ministra-de-ambiente-abre-via-para-cortar-arboles-en-papagayo-si-se-trata-de-proyectos-no-hoteleros",
       "title": "Ministra de Ambiente abre vía para cortar árboles en Papagayo si se trata de proyectos no hoteleros",
       "category": "Costa Rica",
@@ -50,6 +76,19 @@
       "teaser": "Lo clave en 20 segundos: Nueva novela de Valeria Luiselli sobre el viaje y la memoria familiar.",
       "image_url": "https://www.nacion.com/resizer/v2/SJOQXCWQCFD7DGVXKDGCG6PWYQ.png?auth=673b294826db7a5d9c8727a9a3959ba3807402fdd0b069e4ab45be44f04d7691&smart=true&width=483&height=762",
       "description": "En Principio, medio, fin, Valeria Luiselli narra el viaje de una escritora y su hija a Sicilia para reconstruir la memoria familiar. Conozca esta obra.",
+      "featured": false
+    },
+    {
+      "slug": "como-afectara-la-deuda-de-242-del-pib-reconocida-por-el-chavismo-a-la-recuperacion-de-la-economia-de-venezuela",
+      "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+      "category": "Mundo",
+      "bullets_20s": "• El chavismo ha reconocido una deuda del 242% del PIB, impactando la economía venezolana.\n• Este informe es el primero en casi diez años sobre la situación fiscal del país.\n• La deuda externa de Venezuela se considera la más alta a nivel mundial actualmente.\n• Expertos sugieren que la deuda puede dificultar la recuperación económica a corto plazo.\n• La falta de transparencia en las cuentas públicas ha limitado el análisis económico detallado.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-07T11:57:14.000Z",
+      "teaser": "Lo clave en 20 segundos: Venezuela enfrenta retos económicos tras reconocer su alta deuda pública.",
+      "image_url": "",
+      "description": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
       "featured": false
     },
     {
@@ -1005,11 +1044,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga oportunidades en fusión nuclear mientras realiza su pasantía en Japón.\n• El estudiante de Ingeniería Física trabaja en el Heliotron J, un dispositivo experimental para fusión.\n• La fusión nuclear promete energía limpia y con menos residuos comparada con la fisión nuclear.\n• Rishor Villalobos utiliza programación para analizar oscilaciones del plasma en su investigación.\n• Los resultados de su investigación podrían publicarse en la revista Nuclear Fusion, reconocida internacionalmente.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto relacionada con fusión nuclear.\n• El estudiante trabajó en Heliotron J, un dispositivo que estudia fenómenos de fusión nuclear.\n• La fusión nuclear tiene el potencial de generar energía con menos residuos radiactivos y emisiones.\n• Su investigación se centra en el comportamiento del plasma, crucial para la fusión nuclear funcional.\n• El trabajo de Rishor podría ser publicado en una revista científica de renombre internacional.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón y busca llevar su trabajo a publicación.",
+      "teaser": "Lo clave en 20 segundos: un estudiante investiga la fusión nuclear en Japón y busca contribuir a la energía limpia.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1355,14 +1394,14 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• Revisión de reglamentos técnicos es clave para asegurar cumplimiento en diversas áreas.\n• Actualización de procedimientos administrativos es fundamental en instituciones educativas.\n• La Oficina de Planificación Institucional promueve estándares de calidad en la práctica.\n• Se espera mejorar la eficacia organizacional a través de estas revisiones.\n• Implementación de reglamentos revisados beneficiará a estudiantes y personal docente.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica de reglamentos busca mejorar la claridad de procedimientos establecidos.\n• Se ha trabajado en la creación de manuales actualizados para guiar a los usuarios.\n• El proceso de modificación se realizó en septiembre de 2026 por la OPI.\n• Esta iniciativa busca garantizar la coherencia en la aplicación de reglamentos.\n• El manual PG-OPI-03 es fundamental para la correcta implementación de normativas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos es esencial para mejorar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos para mejorar procedimientos en instituciones.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
-      "description": "evsolano",
+      "description": "evsolano\nJue, 03/12/2026 - 15:20\n\nManuales y Procedimientos\n\nPG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "featured": false
     },
     {
@@ -1681,11 +1720,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica dio inicio a las celebraciones navideñas con un evento familiar.\n• El encendido del árbol y el pesebre fue el momento culminante del evento navideño en el TEC.\n• Familias y estudiantes de diversas edades se unieron para dar la bienvenida a la Navidad.\n• El evento incluyó un concierto navideño con la agrupación Senderos, llenando el campus de alegría.\n• La rectora del TEC destacó la importancia de la unión y los buenos deseos para el nuevo año.",
+      "bullets_20s": "• La comunidad del TEC se reunió para celebrar el encendido del árbol y pesebre navideño.\n• Familias y niños disfrutaron de un concierto navideño lleno de villancicos y alegría.\n• La rectora destacó la importancia de la unión y los buenos deseos para el nuevo año.\n• El evento busca acercar a la niñez a las tradiciones navideñas en un ambiente familiar.\n• Senderos, la agrupación musical, llenó el campus de espíritu festivo con su repertorio.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebra la Navidad con un evento comunitario lleno de música y luz.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebra la Navidad con música, luces y unión familiar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2149,11 +2188,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacitó a varios municipios de Cartago sobre la perspectiva de género en proyectos sociales.\n• El taller en Paraíso tuvo una muy alta participación de funcionarios municipales llegados a 32 personas.\n• La inclusión de género ahora es un eje transversal en la intervención de proyectos de infraestructura.\n• Se busca que las necesidades de diversos grupos sean incorporadas en la planificación municipal.\n• Facilitadores promueven el uso equitativo de los espacios públicos construidos por las municipalidades.",
+      "bullets_20s": "• La capacitación busca integrar la perspectiva de género en proyectos sociales municipales y potenciar la inclusión.\n• Personal de cuatro municipalidades se capacitó para responder mejor a las necesidades de diversas poblaciones.\n• La vicealcaldesa de Paraíso destaca el cambio en la dinámica de trabajo mediante la inclusión de todos los actores.\n• El proyecto ha implicado cinco talleres donde se han abordado situaciones concretas de cada comunidad y su contexto.\n• El TEC ha desarrollado materiales informativos claros para la aplicación de la perspectiva de género en la gestión pública.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago en perspectiva de género para proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC promueve integración de género en proyectos municipales en Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149774,8 +149813,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-07T13:45:28.394Z",
-  "total": 11521,
+  "generated_at": "2026-12-07T14:45:27.866Z",
+  "total": 11524,
   "removed_soccer_news_count": 1755,
   "removed_soccer_news_titles": [
     "Amarini Villatoro habla del golpe que recibió Cartaginés: ‘Me toca levantarlo en tres días’",
