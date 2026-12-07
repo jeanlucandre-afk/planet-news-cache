@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "guia-de-veterinarios-en-costa-rica-para-proteger-a-su-mascota-del-panico-por-la-polvora",
+      "title": "Guía de veterinarios en Costa Rica para proteger a su mascota del pánico por la pólvora",
+      "category": "Costa Rica",
+      "bullets_20s": "• Conozca las mejores prácticas para cuidar a su mascota durante las celebraciones ruidosas del año.\n• Los veterinarios recomiendan técnicas para reducir el estrés por el ruido a los animales de compañía.\n• La guía incluye pasos esenciales para ayudar a la fauna silvestre en caso de lesiones.\n• Importancia de la preparación anticipada para el bienestar de sus mascotas en fiestas ruidosas.\n• Recomendaciones del Colegio de Biólogos sobre cómo manejar la fauna silvestre herida.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/guia-de-veterinarios-en-costa-rica-para-proteger-a/GL4LMSNYJVFHRFY2LQW7FUQNCI/story/",
+      "publish_date": "2026-12-07T16:14:22.000Z",
+      "teaser": "Lo clave en 20 segundos: consejos veterinarios para proteger a su mascota del pánico por pólvora.",
+      "image_url": "https://www.nacion.com/resizer/v2/EJSE5VKDXVEQFKMVPBYRP4CPZI.png?auth=de7d877b611e3751c68d6df67adf49fb6734d20f0aeb9a4af95a4b2386af4e83&smart=true&width=1536&height=1024",
+      "description": "Descubra las recomendaciones del Colegio de Profesionales en Medicina Veterinaria y el Colegio de Biólogos para proteger a perros y gatos del ruido de la pólvora en las celebraciones de fin y principio de año, así como los pasos para reportar fauna silvestre herida.",
+      "featured": false
+    },
+    {
+      "slug": "quemar-polvora-es-decision-suya-pero-los-animales-no-tienen-como-defenderse-del-sufrimiento-el-llamado-urgente-de-expert",
+      "title": "Quemar pólvora es decisión suya, pero los animales no tienen cómo defenderse del sufrimiento: el llamado urgente de expertos",
+      "category": "Costa Rica",
+      "bullets_20s": "• La pirotecnia sonora afecta significativamente la salud de las mascotas y fauna silvestre.\n• Expertos llaman a la reflexión sobre el uso de pólvora en fiestas tradicionales.\n• Los animales no pueden expresar su sufrimiento ante los estruendos de la pirotecnia.\n• Se proponen alternativas más seguras para celebrar sin comprometer la fauna.\n• Las fiestas de fin de año son un momento crítico para el bienestar animal.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/quemar-polvora-es-decision-suya-pero-los-animales/C74C3VE52RHE7CCXENPCGOMI3U/story/",
+      "publish_date": "2026-12-07T16:10:26.000Z",
+      "teaser": "Lo clave en 20 segundos: expertos advierten del sufrimiento animal por el uso de pirotecnia en fiestas.",
+      "image_url": "https://www.nacion.com/resizer/v2/VJOLG2YEKREBRHWCYGWOIDQ6IQ.png?auth=7763f5a512fbbde4404428914074978408f24156d3df0917e3f7d6b41ca8b424&smart=true&width=1672&height=941",
+      "description": "El Colegio de Biólogos y el Colegio de Profesionales en Medicina Veterinaria piden reducir la pirotecnia sonora en fiestas de fin de año y advierten sobre sus efectos en mascotas, fauna silvestre y el ambiente.",
+      "featured": false
+    },
+    {
       "slug": "crece-poblacion-femenina-fuera-del-mercado-laboral-en-costa-rica",
       "title": "Crece población femenina fuera del mercado laboral en Costa Rica",
       "category": "Costa Rica",
@@ -1044,13 +1070,13 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga sobre fusión nuclear en la Universidad de Kioto, Japón.\n• El joven busca entender el comportamiento del plasma en el dispositivo Heliotron J.\n• La fusión nuclear tiene el potencial de ser una alternativa energética más limpia y segura.\n• Su investigación se centra en las oscilaciones magnetohidrodinámicas utilizando programación Python.\n• Los hallazgos podrían contribuir al desarrollo de energía nuclear más eficiente y controlada.",
+      "bullets_20s": "• Kevin Rishor realizó una pasantía científica en la Universidad de Kioto, enfocada en fusión nuclear.\n• La investigación se centra en el comportamiento del plasma, esencial para el éxito de la fusión nuclear.\n• Rishor analizó datos magnéticos con el objetivo de mejorar el rendimiento del plasma en experimentos.\n• Participó en el Heliotron J, un dispositivo que utiliza campos magnéticos para estudiar la fusión.\n• Su trabajo podría ser publicado en Nuclear Fusion, una revista de referencia internacional en este campo.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga la fusión nuclear en Japón.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, destacando la importancia del plasma.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear.",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
     {
@@ -1395,11 +1421,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• Revisión técnica del reglamento es parte del proceso de mejora continua en la educación superior.\n• La Oficina de Planificación Institucional se encarga de esta importante revisión.\n• Los reglamentos generales aseguran un marco claro para la gestión institucional.\n• Las modificaciones se han actualizado hasta septiembre de 2026.\n• Esta revisión incluye manuales que guían el proceso académico y administrativo.",
+      "bullets_20s": "• La revisión técnica de reglamentos es esencial para la actualización normativa en instituciones educativas.\n• Los manuales y procedimientos deben estar alineados con las necesidades actuales de la educación.\n• Oficina de Planificación Institucional lidera el proceso de revisión y modificación de reglamentos.\n• La revisión se realizó en múltiples fases, comenzando en mayo y finalizando en septiembre de 2026.\n• La creación y modificación de reglamentos es un proceso vital para la mejora continua institucional.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos busca mejorar gestión educativa.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos es fundamental para la educación en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -1720,11 +1746,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Campus Central del TEC se iluminó con el encendido tradicional del árbol navideño.\n• Familias y niños disfrutaron de una tarde especial llena de música y alegría festiva.\n• La celebración del TEC marcó el inicio de la temporada navideña en la institución.\n• La rectora del TEC destacó la unión generacional y el espíritu de agradecimiento.\n• El concierto 'Hoy es Navidad' ofreció villancicos a la comunidad universitaria y visitantes.",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebró la Navidad con un evento especial en su Campus Central.\n• Familias y estudiantes se reunieron para disfrutar de música y alegría en esta festividad.\n• La iluminación del árbol y pesebre marcó el inicio de las celebraciones navideñas en el TEC.\n• Conciertos navideños y villancicos llenaron el ambiente de espíritu festivo y unión familiar.\n• La rectora del TEC destacó la importancia de la convivencia y los buenos deseos para el nuevo año.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: La Navidad llegó al TEC con música, luz y un fuerte espíritu comunitario.",
+      "teaser": "Lo clave en 20 segundos: Celebraciones navideñas llenan de luz y unión el TEC en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2188,11 +2214,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica capacita a municipalidades para incorporar la perspectiva de género en sus proyectos.\n• Las capacitaciones buscan incluir las necesidades de diversos grupos, como mujeres y personas con discapacidad.\n• El taller en Paraíso tuvo gran participación con más de 30 funcionarios municipales asistiendo.\n• El enfoque busca romper la inercia en la administración pública hacia un trabajo más colaborativo.\n• Se elaboró una guía didáctica para aplicar decisiones inclusivas en la gestión municipal.\n• Equipos multidisciplinarios formularon proyectos tras identificar problemas en sus comunidades.\n• Las municipalidades participantes incluyen El Guarco, Oreamuno, Turrialba y Paraíso.\n• Se utiliza una metodología activa con dinámicas y casos que involucran a los asistentes.\n• La capacitación es parte de un esfuerzo por cumplir con los Objetivos de Desarrollo Sostenible.\n• El proyecto promueve la igualdad de género como eje clave en gestión pública local.",
+      "bullets_20s": "• Personal municipal de Cartago se capacitó para formular proyectos sociales inclusivos y atender diversas necesidades.\n• Los talleres incluyen participación de áreas de género, discapacidad y promoción social en la planificación municipal.\n• El TEC lideró la capacitación para aplicar la perspectiva de género en proyectos sociales municipales.\n• Se busca incluir a todos los grupos poblacionales en el diseño de infraestructuras y proyectos comunitarios.\n• La vicealcaldesa de Paraíso destaca el cambio en la administración pública hacia la inclusión y el trabajo en equipo.\n• Las capacitaciones permitieron formular soluciones colaborativas para el uso de espacios públicos en la comunidad.\n• Se elaboró una guía didáctica para ayudar en la toma de decisiones inclusivas en los gobiernos locales.\n• El proyecto fomenta el cumplimiento de los Objetivos de Desarrollo Sostenible en el ámbito municipal.\n• Las municipalidades involucradas también aprendieron a identificar necesidades reales de sus comunidades.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita municipalidades de Cartago en perspectiva de género para proyectos sociales inclusivos.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago para incorporar la perspectiva de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149813,8 +149839,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-07T15:45:27.593Z",
-  "total": 11524,
+  "generated_at": "2026-12-07T16:45:27.918Z",
+  "total": 11526,
   "removed_soccer_news_count": 1755,
   "removed_soccer_news_titles": [
     "Amarini Villatoro habla del golpe que recibió Cartaginés: ‘Me toca levantarlo en tres días’",
