@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "municipalidad-de-santa-ana-recluta-personal-con-salarios-globales-desde-589316-estos-son-los-requisitos-para-aplicar",
+      "title": "Municipalidad de Santa Ana recluta personal con salarios globales desde ¢589.316: estos son los requisitos para aplicar",
+      "category": "Costa Rica",
+      "bullets_20s": "• La Municipalidad de Santa Ana busca incrementar su personal para diferentes puestos laborales en el 2027.\n• Los salarios ofrecen una gama desde ¢589.316, acorde a las necesidades del Gobierno Local.\n• Los puestos disponibles incluyen oficial de seguridad, operador de monitoreo y cocinero.\n• Este proceso de reclutamiento tiene como meta ampliar la base de datos de oferentes.\n• Los interesados pueden averiguar más sobre los requisitos específicos para aplicar a cada puesto.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/economia/municipalidad-de-santa-ana-recluta-personal-con/DB7M336VZRHUPPTVFSJUBBA4K4/story/",
+      "publish_date": "2026-12-07T17:27:01.000Z",
+      "teaser": "Lo clave en 20 segundos: Santa Ana busca personal con salarios atractivos para el próximo año.",
+      "image_url": "https://www.nacion.com/resizer/v2/GDIOL36ZC5D2ROZ6NUWY3Q4EPY.jpg?auth=dd206a3cccf8d06186d0b6e7e3ce6932240408ff2aaecf868530be5fd15f6937&smart=true&width=6144&height=3456",
+      "description": "El Gobierno Local de Santa Ana abrió un proceso de reclutamiento para ampliar su base de datos de oferentes para el 2027 en los puestos de oficial de seguridad, operador de monitoreo y cocinero, con salarios globales desde ¢589.316 hasta ¢703.746.",
+      "featured": false
+    },
+    {
+      "slug": "costa-rica-tendra-dos-vuelos-semanales-directos-a-punta-cana-con-arajet",
+      "title": "Costa Rica tendrá dos vuelos semanales directos a Punta Cana con Arajet",
+      "category": "Costa Rica",
+      "bullets_20s": "• Arajet ofrecerá vuelos directos a Punta Cana, beneficiando el turismo en Costa Rica.\n• La nueva ruta comenzará el 30 de abril de 2027, mejorando la conectividad aérea.\n• Este servicio contará con dos vuelos semanales para facilitar el acceso a Punta Cana.\n• Los viajeros podrán conectar a seis ciudades en Sudamérica y Canadá desde la isla.\n• Esta apertura refleja la creciente importancia del turismo en la economía costarricense.",
+      "source_name": "Gustavo Ortega Campos",
+      "source_url": "https://www.nacion.com/economia/costa-rica-tendra-dos-vuelos-semanales-directos-a/CUCRS2VTWZGLZKXQX42YWBTLBQ/story/",
+      "publish_date": "2026-12-07T17:02:06.000Z",
+      "teaser": "Lo clave en 20 segundos: Arajet conectará Costa Rica con Punta Cana a partir de abril de 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/AFW6IYAQRRHHFCPACJ5BJFRBNU.jpeg?auth=40bd478003c3dab04bfd5b75b310a88022d5e3883b626607754a9500cd373de8&smart=true&width=1280&height=853",
+      "description": "Arajet conectará Costa Rica con Punta Cana desde el 30 de abril de 2027. La ruta tendrá dos vuelos semanales y permitirá conexiones con seis ciudades de Sudamérica y Canadá.",
+      "featured": false
+    },
+    {
+      "slug": "detienen-con-armas-modificadas-a-hermano-de-alias-oso-durante-operativos-en-jaco",
+      "title": "Detienen con armas modificadas a hermano de alias Oso durante operativos en Jacó",
+      "category": "Costa Rica",
+      "bullets_20s": "• La policía realizó operativos en Garabito con el objetivo de desarticular bandas criminales locales.\n• El hermano de alias Oso, conocido por su comportamiento delictivo, fue capturado durante estas acciones.\n• Se incautaron armas modificadas, lo que aumenta la preocupación sobre la violencia en la región.\n• Las autoridades intensifican esfuerzos para mantener la seguridad en áreas afectadas por el crimen.\n• Jacó ha sido un punto crítico para actividades delictivas en los últimos años.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/detienen-con-armas-modificadas-a-hermano-de-alias/SCXPX7SKI5B4ZFX4LGMJPL2Q5I/story/",
+      "publish_date": "2026-12-07T16:40:24.000Z",
+      "teaser": "Lo clave en 20 segundos: detienen a un famoso criminal en operativo que busca frenar el crimen en Jacó.",
+      "image_url": "https://www.nacion.com/resizer/v2/T3SUM65LHBFQPJLDLBEZMZW2BI.png?auth=588f2287f212f8e323a0d548376ddacd7d6ee424967ac10e82dd7cdbf3457e72&smart=true&width=1414&height=1148",
+      "description": "Durante seis operativos policiales ejecutados en el cantón de Garabito, Puntarenas, quedó detenido este lunes el hermano de Ronny Danilo López González, alias Oso, un reconocido cabecilla de una organización criminal afincada en esa zona.",
+      "featured": false
+    },
+    {
       "slug": "guia-de-veterinarios-en-costa-rica-para-proteger-a-su-mascota-del-panico-por-la-polvora",
       "title": "Guía de veterinarios en Costa Rica para proteger a su mascota del pánico por la pólvora",
       "category": "Costa Rica",
@@ -1070,11 +1109,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor realizó una pasantía científica en la Universidad de Kioto, enfocada en fusión nuclear.\n• La investigación se centra en el comportamiento del plasma, esencial para el éxito de la fusión nuclear.\n• Rishor analizó datos magnéticos con el objetivo de mejorar el rendimiento del plasma en experimentos.\n• Participó en el Heliotron J, un dispositivo que utiliza campos magnéticos para estudiar la fusión.\n• Su trabajo podría ser publicado en Nuclear Fusion, una revista de referencia internacional en este campo.",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en Japón para su trabajo final de graduación del TEC.\n• La fusión nuclear busca replicar el proceso energético del Sol mediante tecnologías avanzadas.\n• Su investigación incluye el uso de dispositivos como el Heliotron J en la Universidad de Kioto.\n• Las oscilaciones en el plasma pueden afectar la eficiencia de la fusión nuclear y su estabilidad.\n• Enviar los resultados a una revista especializada es un paso hacia el reconocimiento internacional.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, destacando la importancia del plasma.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, una energía del futuro.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1421,13 +1460,13 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos es esencial para la actualización normativa en instituciones educativas.\n• Los manuales y procedimientos deben estar alineados con las necesidades actuales de la educación.\n• Oficina de Planificación Institucional lidera el proceso de revisión y modificación de reglamentos.\n• La revisión se realizó en múltiples fases, comenzando en mayo y finalizando en septiembre de 2026.\n• La creación y modificación de reglamentos es un proceso vital para la mejora continua institucional.",
+      "bullets_20s": "• La revisión técnica busca mejorar los reglamentos y procedimientos institucionales en educación.\n• Se enfoca en reglamentos generales y específicos para asegurar su eficacia y claridad.\n• La Oficina de Planificación Institucional está a cargo de esta revisión de reglamentos.\n• Se realizaron modificaciones en septiembre de 2026 para actualizar y optimizar procedimientos.\n• Este proceso es crucial para una adecuada planificación y gestión educativa en Costa Rica.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos es fundamental para la educación en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos está en marcha para mejorar procedimientos educativos en el país.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
-      "description": "evsolano",
+      "description": "Evsolano proporciona información sobre la revisión técnica de reglamentos en Costa Rica.",
       "featured": false
     },
     {
@@ -1740,19 +1779,6 @@
       "teaser": "Lo clave en 20 segundos: Nuevo vuelo directo de Toronto a Costa Rica conecta dos importantes destinos.",
       "image_url": "https://www.nacion.com/resizer/v2/JARLBLVLJFESJHXSQ3BNK5RPO4.jpeg?smart=true&auth=a5e4b5f2deb20cb583f9a8333c010280f969bfe7ca33bdd86385c8cc81dcc0de&width=1440",
       "description": "Vuelo inaugural aterrizó la noche del miércoles con 120 pasajeros. Porter Airlines ofrecerá cuatro frecuencias semanales desde Toronto hasta abril del 2027",
-      "featured": false
-    },
-    {
-      "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
-      "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebró la Navidad con un evento especial en su Campus Central.\n• Familias y estudiantes se reunieron para disfrutar de música y alegría en esta festividad.\n• La iluminación del árbol y pesebre marcó el inicio de las celebraciones navideñas en el TEC.\n• Conciertos navideños y villancicos llenaron el ambiente de espíritu festivo y unión familiar.\n• La rectora del TEC destacó la importancia de la convivencia y los buenos deseos para el nuevo año.",
-      "source_name": "tkguzman",
-      "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
-      "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebraciones navideñas llenan de luz y unión el TEC en Costa Rica.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
-      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
     },
     {
@@ -2120,6 +2146,19 @@
       "featured": false
     },
     {
+      "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
+      "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebra la Navidad con un encendido de árbol en su Campus Central.\n• Familias disfrutan de un concierto navideño en el evento inaugural del TEC.\n• La rectora destaca la unidad y los buenos deseos para el nuevo año.\n• La actividad fomenta la convivencia familiar y comunitaria en la región.\n• Más de 35 años de tradición musical con la agrupación Senderos presente.",
+      "source_name": "tkguzman",
+      "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
+      "publish_date": "2026-12-03T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: El TEC da la bienvenida a la Navidad con un evento comunitario lleno de alegría.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
+      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
+      "featured": false
+    },
+    {
       "slug": "inter-san-carlos-no-pierde-tiempo-y-ya-tiene-avanzado-a-su-nuevo-dt",
       "title": "Inter San Carlos no pierde tiempo y ya tiene avanzado a su nuevo DT",
       "category": "Costa Rica",
@@ -2214,11 +2253,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Personal municipal de Cartago se capacitó para formular proyectos sociales inclusivos y atender diversas necesidades.\n• Los talleres incluyen participación de áreas de género, discapacidad y promoción social en la planificación municipal.\n• El TEC lideró la capacitación para aplicar la perspectiva de género en proyectos sociales municipales.\n• Se busca incluir a todos los grupos poblacionales en el diseño de infraestructuras y proyectos comunitarios.\n• La vicealcaldesa de Paraíso destaca el cambio en la administración pública hacia la inclusión y el trabajo en equipo.\n• Las capacitaciones permitieron formular soluciones colaborativas para el uso de espacios públicos en la comunidad.\n• Se elaboró una guía didáctica para ayudar en la toma de decisiones inclusivas en los gobiernos locales.\n• El proyecto fomenta el cumplimiento de los Objetivos de Desarrollo Sostenible en el ámbito municipal.\n• Las municipalidades involucradas también aprendieron a identificar necesidades reales de sus comunidades.",
+      "bullets_20s": "• El Tecnológico de Costa Rica capacitó a personal municipal de diversas localidades en proyectos sociales inclusivos.\n• Los talleres incluyeron a representantes de género, adultos mayores, y personas con discapacidad para la planificación.\n• La vicealcaldesa de Paraíso destacó la importancia de la inclusión en la administración pública desde el inicio.\n• Una guía didáctica fue entregada a los participantes para aplicar la perspectiva de género en sus decisiones.\n• Las municipalidades participantes formaron equipos multidisciplinarios para abordar las necesidades comunales de manera integral.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago para incorporar la perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC promueve una administración inclusiva en municipalidades de Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149839,10 +149878,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-07T16:45:27.918Z",
-  "total": 11526,
-  "removed_soccer_news_count": 1755,
+  "generated_at": "2026-12-07T17:45:27.254Z",
+  "total": 11529,
+  "removed_soccer_news_count": 1756,
   "removed_soccer_news_titles": [
+    "Jugador de Cartaginés se enoja y responde a comentario que no le gustó en redes sociales",
     "Amarini Villatoro habla del golpe que recibió Cartaginés: ‘Me toca levantarlo en tres días’",
     "La FIFA necesita un cambio, según Zidane",
     "Mundial de natación cierra en Pekín con 32 récords batidos",
@@ -149891,7 +149931,6 @@
     "Jamaica vs. Costa Rica: La ‘Sele’ Femenina busca hoy la clasificación al Mundial; recuerde hora y canal",
     "David ‘Medallita’ Jiménez lanza promesa en Japón: ‘Este campeonato mundial tiene que ir de vuelta a Costa Rica’",
     "Randall Azofeifa, tras eliminación de Costa Rica en el Mundial Sub-17: ‘Necesitamos más partidos de preparación’",
-    "Solo 6 universidades de Centroamérica figuran en prestigioso ranking mundial de sostenibilidad para el 2027",
-    "Nueva eliminación de la Selección de Costa Rica: Sub-17 fuera en fase de grupos del Mundial"
+    "Solo 6 universidades de Centroamérica figuran en prestigioso ranking mundial de sostenibilidad para el 2027"
   ]
 }
