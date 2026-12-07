@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "ina-abrira-inscripcion-para-cursos-gratuitos-en-san-jose-conozca-los-detalles",
+      "title": "INA abrirá inscripción para cursos gratuitos en San José: conozca los detalles",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Instituto Nacional de Aprendizaje busca fortalecer habilidades laborales en la población costarricense.\n• Los cursos serán ofrecidos de forma gratuita y abarcarán diversas áreas de conocimiento.\n• La inscripción estará abierta tanto en línea como de manera presencial para mayor comodidad.\n• Se brindarán detalles sobre requisitos específicos de cada curso antes de la inscripción.\n• Los interesados deben estar atentos a las fechas de inicio y cierre de matrícula.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/ina-abrira-inscripcion-para-cursos-gratuitos-en/LGOAEWLJ6JBZVIMU3EMTARM6DY/story/",
+      "publish_date": "2026-12-07T22:24:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Cursos gratuitos del INA en San José comenzarán pronto, ¡entérate de cómo inscribirte!",
+      "image_url": "https://www.nacion.com/resizer/v2/JRT6B3W2TBEZNJGUNTWHFDQJ7Y.jpg?auth=70a4c15e63efc5d2a90521359a9f9469ab425181ba57353bf14905de7462b9fc&smart=true&width=6000&height=4000",
+      "description": "Conozca los requisitos, horarios y fechas de matrícula en línea y presencial para los cursos del Instituto Nacional de Aprendizaje (INA).",
+      "featured": false
+    },
+    {
+      "slug": "corte-de-luz-de-jasec-afectara-zona-de-cartago-este-miercoles-9-de-noviembre",
+      "title": "Corte de luz de Jasec afectará zona de Cartago este miércoles 9 de noviembre",
+      "category": "Costa Rica",
+      "bullets_20s": "• El corte de luz afectará a una sección de Cartago desde la mañana hasta la tarde.\n• Se espera que el suministro se reanude en horas de la tarde según Jasec.\n• Los usuarios deben tomar precauciones con sus aparatos eléctricos durante el corte.\n• La comunicación se ha realizado a través de medios oficiales anunciando este corte.\n• Es importante estar atentos a nuevas actualizaciones sobre el servicio eléctrico.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/corte-de-luz-de-jasec-afectara-zona-de-cartago/ZYJ2Y4XX3ND4LPC3GLVH6HRG3E/story/",
+      "publish_date": "2026-12-07T21:35:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Corte programado de luz en Cartago, zona afectada y horarios.",
+      "image_url": "https://www.nacion.com/resizer/v2/2HLJQH6YOVDDTIKXQTI6CHTY74.jpg?auth=14d3266c423547522db89801ca98204e6de93605c53f3cca2b54ee8baba9da9f&smart=true&width=3000&height=2000",
+      "description": "La Junta Administrativa del Servicio Eléctrico de Cartago (Jasec) programó una suspensión del servicio eléctrico para este miércoles 9 de diciembre.",
+      "featured": false
+    },
+    {
       "slug": "conozca-la-fecha-limite-para-el-pago-del-aguinaldo-por-pension-alimentaria-en-el-2026",
       "title": "Conozca la fecha límite para el pago del aguinaldo por pensión alimentaria en el 2026",
       "category": "Costa Rica",
@@ -1200,13 +1226,13 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, Japón, enfocándose en fusión nuclear.\n• Su investigación aborda el comportamiento del plasma en un dispositivo llamado Heliotron J utilizando campos magnéticos.\n• La fusión nuclear promete energía limpia con menos residuos radiactivos en comparación con la fisión nuclear convencional.\n• Rishor realizó análisis computacionales para estudiar oscilaciones en el plasma con herramientas de programación y Python.\n• Los resultados de su investigación serán publicados en una revista científica de renombre en el ámbito de la fusión.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, Japón, sobre fusión nuclear.\n• El propósito fue comprender el comportamiento del plasma, esencial para la fusión nuclear.\n• La fusión nuclear podría ofrecer energía con menos emisiones de carbono y residuos.\n• Rishor utilizó programación y análisis para estudiar oscilaciones en un dispositivo llamado Heliotron J.\n• La investigación es un paso hacia la generación eléctrica comercial mediante la fusión nuclear.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga fusión nuclear en Japón, abriendo nuevas fronteras energéticas.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón para un futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear.",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
     {
@@ -1550,12 +1576,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• El PG-OPI-03 se centra en la revisión técnica de reglamentos institucionales.\n• Se busca mejorar y actualizar los procesos de manuales y procedimientos.\n• Esta revisión es parte de un esfuerzo continuo para optimizar la gestión.\n• La Oficina de Planificación Institucional lidera este proceso de revisión.\n• La última modificación se realizó en septiembre de 2026, asegurando modernización.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica es una actividad crucial para asegurar el cumplimiento normativo.\n• Los reglamentos específicos guían las operaciones de distintos procesos institucionales.\n• La Oficina de Planificación Institucional se encarga de esta revisión fundamental.\n• Esta labor se actualiza constantemente para responder a nuevas necesidades.\n• Se busca optimizar los procedimientos mediante la revisión de manuales antiguos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos mejora procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: La revisión técnica de reglamentos asegura el cumplimiento normativo.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -1876,11 +1902,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC realizó la tradicional iluminación del árbol y pesebre, iniciando así las celebraciones navideñas.\n• Familias y personas de todas las edades se reunieron para disfrutar de la magia navideña en el campus.\n• La rectora del TEC destacó la unión generacional y los buenos deseos para el cierre de año.\n• El evento incluyó un emotivo concierto de villancicos a cargo de la agrupación Senderos.\n• Se promovió un ambiente familiar y de convivencia entre la comunidad universitaria y la sociedad.",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebró la Navidad con alegría el 2 de diciembre en su campus.\n• La actividad incluyó un encendido tradicional del árbol de Navidad y un pesebre iluminado.\n• Familias y niños se reunieron para disfrutar de música, luces y espíritu festivo.\n• Un concierto de villancicos dio inicio a las celebraciones, creando un ambiente especial.\n• La rectora del TEC destacó la importancia de la unión y los valores en esta época.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC iluminó su campus, celebrando la llegada de la Navidad con música y alegría.",
+      "teaser": "Lo clave en 20 segundos: Celebración de Navidad en el TEC, unión y alegría en la comunidad.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2344,11 +2370,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC ha capacitado a municipalidades en incorporar la perspectiva de género en proyectos sociales.\n• Las capacitaciones buscan romper con la inercia histórica de proyectos masculinizados en el área pública.\n• El taller en Paraíso tuvo una destacada participación, promoviendo el trabajo en equipo interdepartamental.\n• Las funcionarias de oficinas de género ahora tienen un papel protagónico al planificar obras municipales.\n• La capacitación incluyó la formulación de proyectos sociales adaptados a diversas necesidades de la comunidad.",
+      "bullets_20s": "• El TEC ha capacitado a personal municipal en Cartago para proyectos sociales inclusivos.\n• La inclusión de la perspectiva de género busca un enfoque equitativo en las obras municipales.\n• Se llevaron a cabo cinco talleres con la participación activa de gobiernos locales.\n• Se realizó un diagnóstico de necesidades para formular proyectos ajustados a diversas comunidades.\n• Los talleres incluyeron metodologías de aprendizaje activo y dinámicas grupales para fortalecer habilidades.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades en proyectos sociales con enfoque de género.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago en proyectos sociales inclusivos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149969,8 +149995,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-07T21:45:26.448Z",
-  "total": 11536,
+  "generated_at": "2026-12-07T22:45:26.687Z",
+  "total": 11538,
   "removed_soccer_news_count": 1756,
   "removed_soccer_news_titles": [
     "Jugador de Cartaginés se enoja y responde a comentario que no le gustó en redes sociales",
