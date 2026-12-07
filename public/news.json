@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "atencion-empresarios-camara-costarricense-de-pymes-ofrecera-dos-dias-de-capacitaciones-gratuitas-sobre-ia-y-licitaciones",
+      "title": "Atención empresarios: Cámara Costarricense de Pymes ofrecerá dos días de capacitaciones gratuitas sobre IA y licitaciones",
+      "category": "Costa Rica",
+      "bullets_20s": "• La Cámara Costarricense de Pymes se dedica al apoyo de pequeños y medianos empresarios en el país.\n• Las capacitaciones incluirán temas de inteligencia artificial y su aplicación en el comercio.\n• Se espera que más de cien empresarios participen en estas sesiones formativas sobre licitaciones.\n• Dicha iniciativa busca mejorar la competitividad de las pymes en el entorno económico actual.\n• Los cursos son gratuitos y abiertos a empresarios de diversas industrias en Costa Rica.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/economia/atencion-empresarios-camara-costarricense-de-pymes/DH5RSSAKYFH35GXSQH2EA7AE54/story/",
+      "publish_date": "2026-12-07T17:56:27.000Z",
+      "teaser": "Lo clave en 20 segundos: capacitaciones gratuitas para pymes sobre IA y licitaciones en Costa Rica.",
+      "image_url": "https://www.nacion.com/resizer/v2/BI664JBAHVC7XBOKJGT4QPZXKY.jpg?auth=a3ec68653d128127f593fe9f53bf9e63e40cc205bcfe4c25a620c30f0f644daa&smart=true&width=7008&height=4672",
+      "description": "La Cámara Costarricense de Pymes impartirá dos días de capacitaciones gratuitas sobre inteligencia artificial, licitaciones y comercio electrónico para empresarios de todo el país. Conozca los detalles del foro.",
+      "featured": false
+    },
+    {
+      "slug": "poder-judicial-aclara-compra-de-nueve-vehiculos-no-seran-para-magistrados",
+      "title": "Poder Judicial aclara compra de nueve vehículos; no serán para magistrados",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Poder Judicial está realizando la compra de vehículos mediante un concurso público el día de hoy.\n• Estos vehículos no serán utilizados por magistrados, aclarando los rumores en torno a su uso.\n• La presidenta de la Corte, Patricia Vargas, habló sobre el tema en la sesión de Corte Plena.\n• La aclaración se da en medio de preocupaciones sobre el uso de recursos públicos en el país.\n• Los vehículos serán destinados a labores administrativas y no a uso personal de magistrados.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/poder-judicial-aclara-compra-de-nueve-vehiculos-no/Y6WEI2EKZ5E5BCDZ2ZEQF2AOUQ/story/",
+      "publish_date": "2026-12-07T17:50:44.000Z",
+      "teaser": "Lo clave en 20 segundos: El Poder Judicial confirma que los vehículos son para fines administrativos.",
+      "image_url": "https://www.nacion.com/resizer/v2/72ITLC5UIND4XA7VPYJ3WDPFAQ.jpg?auth=6fd0f1309ad4e446430a51810d5f5521fe1aa5f21b294d8bf1fb34a41f3d2e16&smart=true&width=4286&height=2857",
+      "description": "La presidenta de la Corte Suprema de Justicia, Patricia Vargas, explicó este lunes, durante la sesión de Corte Plena, que nueve vehículos que está comprando el Poder Judicial mediante concurso público serán utilizados para labores administrativas.",
+      "featured": false
+    },
+    {
       "slug": "municipalidad-de-santa-ana-recluta-personal-con-salarios-globales-desde-589316-estos-son-los-requisitos-para-aplicar",
       "title": "Municipalidad de Santa Ana recluta personal con salarios globales desde ¢589.316: estos son los requisitos para aplicar",
       "category": "Costa Rica",
@@ -1109,11 +1135,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en Japón para su trabajo final de graduación del TEC.\n• La fusión nuclear busca replicar el proceso energético del Sol mediante tecnologías avanzadas.\n• Su investigación incluye el uso de dispositivos como el Heliotron J en la Universidad de Kioto.\n• Las oscilaciones en el plasma pueden afectar la eficiencia de la fusión nuclear y su estabilidad.\n• Enviar los resultados a una revista especializada es un paso hacia el reconocimiento internacional.",
+      "bullets_20s": "• Kevin Rishor Villalobos, estudiante del TEC, investiga la fusión nuclear en la Universidad de Kioto, Japón.\n• Su trabajo se centra en el comportamiento del plasma, fundamental para el desarrollo de la fusión nuclear.\n• El estudiante realizó análisis computacionales para estudiar oscilaciones del plasma con equipos especializados.\n• La investigación podría contribuir al desarrollo de centros de energía basados en la fusión nuclear.\n• Colaboraciones internacionales permiten a estudiantes costarricenses acceder a experiencias científicas de alto nivel.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, una energía del futuro.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, un paso hacia el futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1460,13 +1486,13 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca mejorar los reglamentos y procedimientos institucionales en educación.\n• Se enfoca en reglamentos generales y específicos para asegurar su eficacia y claridad.\n• La Oficina de Planificación Institucional está a cargo de esta revisión de reglamentos.\n• Se realizaron modificaciones en septiembre de 2026 para actualizar y optimizar procedimientos.\n• Este proceso es crucial para una adecuada planificación y gestión educativa en Costa Rica.",
+      "bullets_20s": "• La Oficina de Planificación Institucional está revisando reglamentos académicos y administrativos.\n• Las revisiones incluyen mejoras en los procedimientos establecidos desde mayo del 2026.\n• Cambio de fechas de revisión y modificación resalta la atención en calidad y efectividad.\n• Se busca alinear los reglamentos con las mejores prácticas del sector educativo.\n• Mejorar la transparencia y claridad de los reglamentos es clave en este proceso.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos está en marcha para mejorar procedimientos educativos en el país.",
+      "teaser": "Lo clave en 20 segundos: Proceso de revisión de reglamentos para mejorar procedimientos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
-      "description": "Evsolano proporciona información sobre la revisión técnica de reglamentos en Costa Rica.",
+      "description": "evsolano Jue, 03/12/2026 - 15:20 Manuales y Procedimientos PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "featured": false
     },
     {
@@ -1779,6 +1805,19 @@
       "teaser": "Lo clave en 20 segundos: Nuevo vuelo directo de Toronto a Costa Rica conecta dos importantes destinos.",
       "image_url": "https://www.nacion.com/resizer/v2/JARLBLVLJFESJHXSQ3BNK5RPO4.jpeg?smart=true&auth=a5e4b5f2deb20cb583f9a8333c010280f969bfe7ca33bdd86385c8cc81dcc0de&width=1440",
       "description": "Vuelo inaugural aterrizó la noche del miércoles con 120 pasajeros. Porter Airlines ofrecerá cuatro frecuencias semanales desde Toronto hasta abril del 2027",
+      "featured": false
+    },
+    {
+      "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
+      "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El encendido tradicional del árbol marcó el inicio de las celebraciones navideñas en el TEC.\n• Familias y niños se reunieron para disfrutar de un ambiente festivo en el campus.\n• La rectora del TEC destacó la importancia de la unidad y los buenos deseos de fin de año.\n• El concierto 'Hoy es Navidad' llenó el espacio de música y alegría navideña.\n• El evento fomenta el sentido de comunidad entre los asistentes y sus familias.",
+      "source_name": "tkguzman",
+      "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
+      "publish_date": "2026-12-03T14:08:50.000Z",
+      "teaser": "Lo clave en 20 segundos: La Navidad llegó al TEC con luces y música.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
+      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
     },
     {
@@ -2146,19 +2185,6 @@
       "featured": false
     },
     {
-      "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
-      "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebra la Navidad con un encendido de árbol en su Campus Central.\n• Familias disfrutan de un concierto navideño en el evento inaugural del TEC.\n• La rectora destaca la unidad y los buenos deseos para el nuevo año.\n• La actividad fomenta la convivencia familiar y comunitaria en la región.\n• Más de 35 años de tradición musical con la agrupación Senderos presente.",
-      "source_name": "tkguzman",
-      "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
-      "publish_date": "2026-12-03T00:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC da la bienvenida a la Navidad con un evento comunitario lleno de alegría.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
-      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
-      "featured": false
-    },
-    {
       "slug": "inter-san-carlos-no-pierde-tiempo-y-ya-tiene-avanzado-a-su-nuevo-dt",
       "title": "Inter San Carlos no pierde tiempo y ya tiene avanzado a su nuevo DT",
       "category": "Costa Rica",
@@ -2253,11 +2279,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica capacitó a personal municipal de diversas localidades en proyectos sociales inclusivos.\n• Los talleres incluyeron a representantes de género, adultos mayores, y personas con discapacidad para la planificación.\n• La vicealcaldesa de Paraíso destacó la importancia de la inclusión en la administración pública desde el inicio.\n• Una guía didáctica fue entregada a los participantes para aplicar la perspectiva de género en sus decisiones.\n• Las municipalidades participantes formaron equipos multidisciplinarios para abordar las necesidades comunales de manera integral.",
+      "bullets_20s": "• Personal municipal se capacitó para formular proyectos que aborden necesidades diversas de la comunidad.\n• Talleres promovieron la participación equitativa de hombres y mujeres en la planificación de proyectos.\n• Iniciativa del TEC resalta importancia de incorporar la perspectiva de género en la gestión pública.\n• Vicealcaldesa de Paraíso destaca cambio en el enfoque de intervención en infraestructura pública.\n• Se elaboró una guía didáctica para facilitar la adopción de la perspectiva de género en decisiones municipales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC promueve una administración inclusiva en municipalidades de Cartago.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades para integrar la perspectiva de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -149878,8 +149904,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-07T17:45:27.254Z",
-  "total": 11529,
+  "generated_at": "2026-12-07T18:45:25.936Z",
+  "total": 11531,
   "removed_soccer_news_count": 1756,
   "removed_soccer_news_titles": [
     "Jugador de Cartaginés se enoja y responde a comentario que no le gustó en redes sociales",
