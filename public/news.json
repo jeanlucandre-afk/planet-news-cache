@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "medicos-sin-fronteras-88-de-las-infraestructuras-de-agua-fueron-danadas-o-destruidas-tras-ofensiva-de-israel-en-gaza",
+      "title": "Médicos Sin Fronteras: 88% de las infraestructuras de agua fueron dañadas o destruidas tras ofensiva de Israel en Gaza",
+      "category": "Mundo",
+      "bullets_20s": "• Médicos Sin Fronteras alerta sobre la grave crisis del agua en Gaza tras la ofensiva militar de Israel.\n• El 88% de la infraestructura de agua ha sido severamente dañada o destruida en el conflicto.\n• Las severas restricciones de Israel han empeorado la situación humanitaria en la región.\n• La capacidad de Gaza para producir y distribuir agua ha sido casi completamente aniquilada.\n• Organizaciones internacionales hacen un llamado a la comunidad global para ayudar a Gaza.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/medicos-sin-fronteras-88-de-las-infraestructuras/XEWQECW3FVGDBP5PUHDX4PGJDQ/story/",
+      "publish_date": "2026-12-08T16:21:59.000Z",
+      "teaser": "Lo clave en 20 segundos: crisis del agua en Gaza tras ofensiva israelí evidenciada por Médicos Sin Fronteras.",
+      "image_url": "https://www.nacion.com/resizer/v2/SVBYDTTH4JFM5M6R4MNVYYHPKA.jpg?auth=6235c0af0e94c9d4d468ea6ac373c28664d4da1f39681c4cf09704abca71ed05&smart=true&width=1200&height=800",
+      "description": "La destrucción masiva y las severas restricciones impuestas por Israel dejaron a Gaza sin capacidad para producir y distribuir agua, denunció este martes Médicos Sin Fronteras.",
+      "featured": false
+    },
+    {
+      "slug": "inflacion-en-costa-rica-registra-en-noviembre-el-tercer-mes-consecutivo-con-variacion-interanual-positiva",
+      "title": "Inflación en Costa Rica registra en noviembre el tercer mes consecutivo con variación interanual positiva",
+      "category": "Costa Rica",
+      "bullets_20s": "• La inflación interanual ha mostrado un comportamiento positivo al cerrar noviembre.\n• El INEC ha sido el encargado de informar sobre las estadísticas de inflación.\n• Durante tres meses consecutivos se ha registrado variación interanual positiva.\n• Este aumento en inflación podría afectar la economía local de diversas maneras.\n• Los indicadores económicos son cruciales para las decisiones de los consumidores.\n• La inflación puede influir en los costos de vida de los costarricenses.\n• Es importante monitorear la evolución de estos índices en el futuro cercano.\n• Se espera que el gobierno implemente medidas para controlar la inflación.\n• Los expertos recomendarán analizar el impacto de la inflación positiva.\n• La situación económica mundial también podría influir en nuestra inflación.",
+      "source_name": "Arianna  Villalobos Solís",
+      "source_url": "https://www.nacion.com/economia/inflacion-en-costa-rica-registra-en-noviembre-el/4WMYSQCPVZDRFKRX2BUB2LVPUA/story/",
+      "publish_date": "2026-12-08T16:15:24.000Z",
+      "teaser": "Lo clave en 20 segundos: inflación en Costa Rica se mantiene positiva por tercer mes consecutivo.",
+      "image_url": "",
+      "description": "La inflación interanual se ubicó en 0,78% al cierre de noviembre, según informó este martes el Instituto Nacional de Estadística y Censos (INEC)",
+      "featured": false
+    },
+    {
+      "slug": "nvidia-microsoft-notion-y-openai-se-alian-para-que-sus-agentes-de-ia-compartan-datos-y-sean-mas-utiles",
+      "title": "Nvidia, Microsoft, Notion y OpenAI se alían para que sus agentes de IA compartan datos y sean más útiles",
+      "category": "Tecnología",
+      "bullets_20s": "• Cuatro grandes empresas tecnológicas se unen para mejorar la interoperabilidad de la inteligencia artificial.\n• La alianza busca que los agentes de IA compartan datos de forma más eficiente y efectiva.\n• Estándares abiertos permitirán a los usuarios beneficiarse de tecnologías más cohesivas y útiles.\n• Esta colaboración podría redefinir el futuro de las aplicaciones de inteligencia artificial en diversas industrias.\n• Las empresas esperan que la interoperabilidad impulse innovaciones en la manera de trabajar con IA.",
+      "source_name": "Europa Press",
+      "source_url": "https://www.nacion.com/economia/nvidia-microsoft-notion-y-openai-se-alian-para-que/XGXK7UGN5ZBAZJMGTWVFZ6G7NY/story/",
+      "publish_date": "2026-12-08T16:12:36.000Z",
+      "teaser": "Lo clave en 20 segundos: Cuatro gigantes tecnológicos unen fuerzas para optimizar la inteligencia artificial.",
+      "image_url": "https://www.nacion.com/resizer/v2/YFWQXZNR7RFLFCJ6NC6A4YRJBM.jpg?auth=0747dd103ddf762dc6ec7c20f052734c592dbdf4b577a000fc27aff0af93a025&smart=true&width=6000&height=4000",
+      "description": "Nvidia, Microsoft, OpenAI y Notion crean la alianza 'Contexto interoperable' para que sus agentes de IA compartan datos y habilidades con estándares abiertos",
+      "featured": false
+    },
+    {
       "slug": "investigacion-de-la-bbc-cuestiona-la-seguridad-de-la-ia-chatbots-explican-como-construir-y-detonar-una-bomba",
       "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
       "category": "Mundo",
@@ -1382,11 +1421,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga fusión nuclear en Japón como parte de su trabajo final de graduación.\n• La investigación se realiza en la Universidad de Kioto, centrada en el Heliotron J y plasma.\n• El estudiante analiza oscilaciones magnetohidrodinámicas del plasma para mejorar la fusión nuclear.\n• La pasantía fue posible gracias a una colaboración internacional con el TEC y la universidad japonesa.\n• El proyecto se enfocó en mejorar el confinamiento del plasma para generación de energía saludable.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó pasantía en la Universidad de Kioto, enfocándose en energía de fusión.\n• La investigación se centra en utilizar plasma, el cuarto estado de la materia, para generar energía.\n• Su proyecto analiza oscilaciones magnetohidrodinámicas usando Python, crucial para el estudio del plasma.\n• El estudiante presenta su trabajo final, que puede ser publicado en revista internacional de fusión nuclear.\n• Este avance contribuiría a alternativas energéticas más sostenibles y con baja emisión de carbono.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, resaltando su potencial energético.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón para el futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1732,12 +1771,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos es crucial para asegurar la calidad de los procedimientos administrativos.\n• Manuales actualizados ayudan en la correcta aplicación de normas en instituciones educativas.\n• La Oficina de Planificación Institucional se encarga de la revisión y actualización de estos documentos.\n• El cumplimiento de reglamentos modernos favorece la transparencia y eficiencia en la gestión.\n• La última modificación de reglamentos se realizó en septiembre de 2026, según la OPI.",
+      "category": "Tecnología",
+      "bullets_20s": "• La revisión técnica busca actualizar reglamentos para mejorar procedimientos internos en la institución.\n• La Oficina de Planificación Institucional se encarga de la creación y modificación de los documentos.\n• La última modificación fue realizada en septiembre de 2026 según los estándares requeridos.\n• Los manuales proporcionan directrices claras para la implementación de procesos específicos.\n• Este tipo de revisión garantiza la eficiencia y transparencia en procedimientos administrativos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: La revisión técnica de reglamentos es vital para la administración institucional.",
+      "teaser": "Lo clave en 20 segundos: actualización de reglamentos para mejorar procesos internos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2058,11 +2097,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• Familias y niños se reunieron para celebrar el inicio de las festividades navideñas en el TEC.\n• Se realizó el encendido del árbol y el pesebre con un concierto lleno de villancicos.\n• El TEC promueve la unión familiar y la reflexión durante la temporada navideña.\n• La rectora del TEC compartió un mensaje de esperanza y reconocimiento a las generaciones.\n• La celebración se ha convertido en tradición para muchos costarricenses que asisten cada año.",
+      "bullets_20s": "• El Tecnológico de Costa Rica inició sus celebraciones navideñas con un evento especial para la comunidad.\n• Familias y niños se reunieron para el encendido del árbol en un ambiente festivo y cálido.\n• La rectora del TEC enfatizó la importancia de la unión y reflexión en estas fechas especiales.\n• El concierto 'Hoy es Navidad' llenó el campus de música y alegría, invitando a todos a disfrutar.\n• El evento tuvo una gran participación de la comunidad, convirtiéndose en una hermosa tradición decembrina.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebración navideña en el TEC ilumina el campus y une a la comunidad.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebra la Navidad con un evento lleno de luz y música en su campus.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2526,13 +2565,13 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacitó a personal municipal en Cartago para incorporar la perspectiva de género en proyectos sociales.\n• Asistieron funcionarios de las oficinas de género, salud y promoción social durante los talleres ofrecidos.\n• Se realizaron cinco talleres, con el objetivo de promover la participación de toda la comunidad en decisiones.\n• La inclusión de mujeres y grupos vulnerables se formaliza en la planificación de proyectos de infraestructura.\n• Las municipalidades de El Guarco, Oreamuno y Turrialba también recibieron formación y compartieron experiencias.",
+      "bullets_20s": "• El Tecnológico de Costa Rica capacitó a funcionarios de diversas municipalidades en temas de género.\n• Se realizaron talleres para promover la participación equitativa en proyectos sociales locales.\n• La capacitación incluyó prácticas para conocer y analizar necesidades comunitarias diversas.\n• Las municipalidades participantes incluyen El Guarco, Oreamuno, Paraíso y Turrialba.\n• La vicealcaldesa de Paraíso destacó la importancia de trabajar en equipo en proyectos.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades para incorporar la perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades en perspectiva de género para proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
-      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
+      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago.",
       "featured": false
     },
     {
@@ -150151,10 +150190,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-08T15:45:27.698Z",
-  "total": 11550,
-  "removed_soccer_news_count": 1759,
+  "generated_at": "2026-12-08T16:45:26.792Z",
+  "total": 11553,
+  "removed_soccer_news_count": 1760,
   "removed_soccer_news_titles": [
+    "Legionario de Costa Rica y seleccionado nacional sorprende a su club con solicitud de salida",
     "Cartaginés improvisa portero por un día tras golpe durísimo",
     "¿Qué pasaría si no existiera el VAR en el fútbol de Costa Rica? Vea los porcentajes de errores",
     "Dos empresas de inteligencia artificial entran por primera vez al ranking mundial de los 100 mayores fabricantes de armas",
@@ -150203,7 +150243,6 @@
     "Palmeiras-Estudiantes disputan este sábado la Copa Libertadores: hora y canal para ver la final",
     "El Inter Miami de Messi cayó eliminado en la primera ronda de playoffs de la MLS",
     "Lindsay Camila confiesa lo que más le duele y qué la reconforta tras caída de la Selección de Costa Rica",
-    "¿Qué dijo Iker Casillas sobre su excompañero Keylor Navas?",
-    "Jamaica vs. Costa Rica: La ‘Sele’ Femenina busca hoy la clasificación al Mundial; recuerde hora y canal"
+    "¿Qué dijo Iker Casillas sobre su excompañero Keylor Navas?"
   ]
 }
