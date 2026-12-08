@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "estados-unidos-acusa-a-tres-personas-de-contrabando-de-chips-de-nvidia-a-china",
+      "title": "Estados Unidos acusa a tres personas de contrabando de chips de Nvidia a China",
+      "category": "Mundo",
+      "bullets_20s": "• El contrabando de tecnología sensible es un problema creciente a nivel mundial en la actualidad.\n• Nvidia es un líder en la producción de chips utilizados para inteligencia artificial y videojuegos.\n• Las autoridades resaltan la importancia de controlar la exportación de tecnología avanzada.\n• Un ciudadano chino está vinculado directamente con el envío ilegal de estos chips avanzados.\n• Este caso resalta las tensiones comerciales entre Estados Unidos y China en tecnología.\n• Las consecuencias legales para los acusados podrían ser severas según las leyes estadounidenses.\n• Las acusaciones son parte de una estrategia más amplia para proteger la tecnología nacional.\n• Investigaciones previas han identificado rutas de contrabando de tecnología hacia China.\n• Expertos advierten sobre el impacto de esta problemática en la seguridad nacional.\n• El caso podría influir en futuras políticas comerciales entre Estados Unidos y China.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/estados-unidos-acusa-a-tres-personas-de/5SI67CHXANHWDDKBDFEON6UU2A/story/",
+      "publish_date": "2026-12-08T17:16:55.000Z",
+      "teaser": "Lo clave en 20 segundos: Estados Unidos acusa a tres por contrabando de chips a China.",
+      "image_url": "",
+      "description": "El Departamento de Justicia de Estados Unidos anunció el martes cargos contra un ciudadano chino acusado de coordinar el envío de chips de Nvidia a China.",
+      "featured": false
+    },
+    {
       "slug": "medicos-sin-fronteras-88-de-las-infraestructuras-de-agua-fueron-danadas-o-destruidas-tras-ofensiva-de-israel-en-gaza",
       "title": "Médicos Sin Fronteras: 88% de las infraestructuras de agua fueron dañadas o destruidas tras ofensiva de Israel en Gaza",
       "category": "Mundo",
@@ -1421,11 +1434,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó pasantía en la Universidad de Kioto, enfocándose en energía de fusión.\n• La investigación se centra en utilizar plasma, el cuarto estado de la materia, para generar energía.\n• Su proyecto analiza oscilaciones magnetohidrodinámicas usando Python, crucial para el estudio del plasma.\n• El estudiante presenta su trabajo final, que puede ser publicado en revista internacional de fusión nuclear.\n• Este avance contribuiría a alternativas energéticas más sostenibles y con baja emisión de carbono.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón.\n• Su investigación se centra en la fusión nuclear, una energía limpia y sostenible.\n• Utilizó el Heliotron J, un dispositivo para el estudio de plasma a altas temperaturas.\n• La fusión nuclear puede generar energía con baja producción de residuos radiactivos.\n• Su trabajo incluye análisis computacionales para entender oscilaciones en el plasma.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón para el futuro energético.",
+      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga la fusión nuclear en Japón.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1771,12 +1784,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• La revisión técnica busca actualizar reglamentos para mejorar procedimientos internos en la institución.\n• La Oficina de Planificación Institucional se encarga de la creación y modificación de los documentos.\n• La última modificación fue realizada en septiembre de 2026 según los estándares requeridos.\n• Los manuales proporcionan directrices claras para la implementación de procesos específicos.\n• Este tipo de revisión garantiza la eficiencia y transparencia en procedimientos administrativos.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica busca actualizar los reglamentos existentes en la institución.\n• Se espera que los nuevos reglamentos mejoren la eficiencia en los procedimientos.\n• El proceso involucra a varias oficinas dentro de la institución.\n• La Oficina de Planificación Institucional lidera este esfuerzo importante.\n• Se incorporarán mejores prácticas y normativas actualizadas en los reglamentos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: actualización de reglamentos para mejorar procesos internos.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos para mejorar procedimientos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2097,11 +2110,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica inició sus celebraciones navideñas con un evento especial para la comunidad.\n• Familias y niños se reunieron para el encendido del árbol en un ambiente festivo y cálido.\n• La rectora del TEC enfatizó la importancia de la unión y reflexión en estas fechas especiales.\n• El concierto 'Hoy es Navidad' llenó el campus de música y alegría, invitando a todos a disfrutar.\n• El evento tuvo una gran participación de la comunidad, convirtiéndose en una hermosa tradición decembrina.",
+      "bullets_20s": "• El TEC encendió su árbol de Navidad y el pesebre como parte de sus celebraciones.\n• Familias y niños disfrutaron de un evento festivo lleno de música y alegría.\n• La rectora del TEC destacó la importancia de la unión y esperanza en diciembre.\n• El concierto 'Hoy es Navidad' amenizó la jornada con villancicos tradicionales.\n• El evento se ha convertido en una tradición para muchas familias costarricenses.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebra la Navidad con un evento lleno de luz y música en su campus.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con un evento familiar lleno de luces y música.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2565,13 +2578,13 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica capacitó a funcionarios de diversas municipalidades en temas de género.\n• Se realizaron talleres para promover la participación equitativa en proyectos sociales locales.\n• La capacitación incluyó prácticas para conocer y analizar necesidades comunitarias diversas.\n• Las municipalidades participantes incluyen El Guarco, Oreamuno, Paraíso y Turrialba.\n• La vicealcaldesa de Paraíso destacó la importancia de trabajar en equipo en proyectos.",
+      "bullets_20s": "• El Tecnológico de Costa Rica imparte capacitación sobre perspectiva de género a municipalidades de Cartago.\n• Participan funcionarios de áreas sociales y de ingeniería en la formulación de proyectos locales inclusivos.\n• Se realizaron cinco talleres con alta participación de representantes de diferentes municipalidades.\n• El enfoque busca romper la inercia de la intervención pública centrada en lo masculino.\n• Los talleres incluyeron dinámicas grupales y análisis de experiencias del personal municipal.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades en perspectiva de género para proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita municipalidades de Cartago en proyectos sociales con enfoque de género.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
-      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago.",
+      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
     },
     {
@@ -150190,8 +150203,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-08T16:45:26.792Z",
-  "total": 11553,
+  "generated_at": "2026-12-08T17:45:27.096Z",
+  "total": 11554,
   "removed_soccer_news_count": 1760,
   "removed_soccer_news_titles": [
     "Legionario de Costa Rica y seleccionado nacional sorprende a su club con solicitud de salida",
