@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "fed-comienza-su-ultima-reunion-de-politica-monetaria-del-ano-y-el-mercado-espera-subida-de-tasas",
+      "title": "Fed comienza su última reunión de política monetaria del año y el mercado espera subida de tasas",
+      "category": "Mundo",
+      "bullets_20s": "• La Reserva Federal comienza su reunión final del año para discutir política monetaria.\n• El mercado anticipa un aumento de tasas de interés para controlar la inflación.\n• Este aumento de tasas impactará en varios sectores económicos del país.\n• Las decisiones de la Fed son seguidas de cerca por los inversores globales.\n• Las presiones políticas podrían influir en la estrategia de la Reserva Federal.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/economia/fed-comienza-su-ultima-reunion-de-politica/DIHSDLXNBBG3VP63UCP753DRBQ/story/",
+      "publish_date": "2026-12-08T22:02:45.000Z",
+      "teaser": "Lo clave en 20 segundos: La Fed se reúne para discutir aumento de tasas en un contexto inflacionario.",
+      "image_url": "https://www.nacion.com/resizer/v2/RZHZ6FN6OJEDFDI7YON2UU4TWM.jpg?auth=9082bce4019e4aef55510298d95dcce31df7e5c07cd4b499470d4ab88fd73528&smart=true&width=6000&height=4000",
+      "description": "La Reserva Federal inicia su última reunión del año y se prevé una subida de tasas al 4,25% para frenar la inflación, pese a las presiones de Trump.",
+      "featured": false
+    },
+    {
+      "slug": "caso-mika-sospechosos-de-contrabando-adulteraban-bebidas-con-acido-fosforico-detalla-expediente",
+      "title": "Caso Mika: Sospechosos de contrabando adulteraban bebidas con ácido fosfórico, detalla expediente",
+      "category": "Costa Rica",
+      "bullets_20s": "• Los sospechosos están implicados en un caso de contrabando de licores en Costa Rica.\n• El expediente judicial revela el uso de ácido fosfórico en las bebidas adulteradas.\n• Este químico es altamente peligroso para la salud humana y puede causar graves daños.\n• Las autoridades están investigando las implicaciones más amplias de este contrabando.\n• El contrabando de bebidas adulteradas representa un serio riesgo para los consumidores.",
+      "source_name": "Christian  Montero",
+      "source_url": "https://www.nacion.com/sucesos/caso-mika-sospechosos-de-contrabando-adulteraban/XP37SJ3XLBDCPL2WIQHDPH7ZTU/story/",
+      "publish_date": "2026-12-08T21:58:47.000Z",
+      "teaser": "Lo clave en 20 segundos: El Caso Mika involucra contrabando de licores adulterados con un químico peligroso.",
+      "image_url": "https://www.nacion.com/resizer/v2/E7UZ66YSSZBQ3GNYTCBR6L3ZLY.JPG?auth=aa08ba4c40102090261234f43969825dcfe420709921cc2f74df41524aac62fe&smart=true&width=3000&height=1688",
+      "description": "Los sospechosos de contrabando de licores investigados en el Caso Mika habría adulterado una de las bebidas que distribuían con un químico muy peligroso, según se detalla en el expediente judicial.",
+      "featured": false
+    },
+    {
       "slug": "cortes-de-luz-de-la-cnfl-impactaran-alajuela-y-san-jose-este-jueves-revise-si-su-comunidad-sera-afectada",
       "title": "Cortes de luz de la CNFL impactarán Alajuela y San José este jueves: revise si su comunidad será afectada",
       "category": "Costa Rica",
@@ -1512,12 +1538,12 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realiza investigación sobre fusión nuclear en la Universidad de Kioto, Japón.\n• Utiliza herramientas de programación para analizar oscilaciones del plasma en el Heliotron J.\n• La fusión nuclear promete ser una fuente de energía limpia y sostenible en el futuro.\n• El proyecto busca comprender el comportamiento del plasma, esencial para la fusión efectiva.\n• La investigación puede ser publicada en una revista científica de renombre, Nuclear Fusion.\n• El TEC fomenta la cooperación internacional para conectar a estudiantes con oportunidades científicas.\n• Rishor destaca la relevancia de analizar datos para mejorar el confinamiento del plasma.\n• La fusión nuclear podría responder a la creciente demanda energética mundial en el futuro.\n• Colaboraciones académicas enriquecen la formación y experiencias de los estudiantes costarricenses.\n• El trabajo de Rishor refuerza el potencial de Costa Rica en ciencia y tecnología nuclear.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó su pasantía en la Universidad de Kioto, Japón, durante su trabajo final.\n• El estudiante investiga la fusión nuclear, buscando aprovechar la energía del Sol en la Tierra.\n• Estudió el dispositivo Heliotron J, que utiliza campos magnéticos para confinar plasma a altas temperaturas.\n• La fusión nuclear podría generar energía con bajas emisiones de carbono y menos residuos radiactivos.\n• Rishor analiza datos del plasma usando programación y herramientas computacionales para su investigación.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, un futuro energético prometedor.",
-      "image_url": "",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear durante pasantía en Japón.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -1862,12 +1888,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos se enfoca en la mejora de los documentos institucionales.\n• Los manuales y procedimientos son esenciales para una adecuada gestión administrativa.\n• Esta revisión busca optimizar procesos y alinearlos con las mejores prácticas.\n• La Oficina de Planificación Institucional lidera este proceso de revisión meticulosa.\n• Se han establecido fechas clave para la creación y modificación de los reglamentos.",
+      "category": "Ciencia",
+      "bullets_20s": "• Revisión técnica de regulaciones puede mejorar la gestión institucional y su eficacia en la enseñanza.\n• La Oficina de Planificación Institucional lleva a cabo esta revisión de manera sistemática.\n• Los reglamentos son fundamentales para guiar el funcionamiento de las instituciones educativas.\n• La actualización de manuales asegura que procesos se alineen con las mejores prácticas actuales.\n• Mayo de 2026 marca el inicio de este proceso de revisión sistemática en la institución.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión de reglamentos mejora gestión en instituciones.",
+      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para optimizar gestión educativa.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2188,11 +2214,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC inauguró oficialmente la temporada navideña con el tradicional encendido del árbol.\n• Familias se reunieron para disfrutar de un ambiente navideño lleno de música y alegría.\n• La rectora del TEC, María Estrada, destacó la unión y esperanza en su mensaje.\n• Senderos, una agrupación musical, presentó un concierto de villancicos en la celebración.\n• La actividad busca fortalecer la convivencia entre la comunidad universitaria y la sociedad.",
+      "bullets_20s": "• La comunidad del TEC celebró la Navidad con una tradicional iluminación del árbol y el pesebre.\n• El evento incluyó un emotivo concierto de villancicos a cargo de la agrupación Senderos.\n• Familias, niños y personas de todas las edades participaron en la festividad con alegría y música.\n• La rectora del TEC compartió un mensaje sobre la unión y la esperanza en el cierre de año.\n• El evento marcó el inicio de las celebraciones navideñas en este importante campus educativo.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC da la bienvenida a la Navidad con luces y música festiva.",
+      "teaser": "Lo clave en 20 segundos: Celebraciones navideñas iluminan el campus del TEC con alegría y unidad.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2656,11 +2682,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• Personal municipal se capacitó para formular proyectos sociales en Cartago, respondiendo a necesidades diversas.\n• Los talleres del TEC incorporaron perspectivas de género en la planificación de proyectos de infraestructura local.\n• La participación activa de mujeres y adultos mayores se volvió clave en proyectos municipales de intervención.\n• La inclusión de diversas áreas ha transformado la forma de trabajo dentro de las municipalidades participantes.\n• Se elaboró una guía didáctica para implementar la perspectiva de género en la gestión pública local.",
+      "bullets_20s": "• El TEC capacita a personal municipal en Cartago sobre perspectiva de género en proyectos sociales.\n• Cinco talleres se realizaron, con 88 participaciones en total para fomentar la inclusión.\n• Se busca romper con la inercia de planes que excluyen las necesidades de diferentes grupos.\n• La participación de ingenieros y áreas sociales se ha vuelto fundamental en nuevas iniciativas.\n• Las autoridades ahora trabajan en conjunto, considerando necesidades de mujeres y adultos mayores.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC impulsa la inclusión de género en proyectos municipales en Cartago.",
+      "teaser": "Lo clave en 20 segundos: TEC promueve la perspectiva de género en municipalidades de Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150281,8 +150307,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-08T21:45:28.971Z",
-  "total": 11560,
+  "generated_at": "2026-12-08T22:45:26.142Z",
+  "total": 11562,
   "removed_soccer_news_count": 1760,
   "removed_soccer_news_titles": [
     "Legionario de Costa Rica y seleccionado nacional sorprende a su club con solicitud de salida",
