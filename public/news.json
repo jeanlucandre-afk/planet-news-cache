@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "san-jose-guarda-tesoros-entre-sus-antiguedades-asi-es-recorrer-estas-tiendas",
+      "title": "San José guarda tesoros entre sus antigüedades: así es recorrer estas tiendas",
+      "category": "Costa Rica",
+      "bullets_20s": "• Las tiendas de antigüedades ofrecen una variedad de piezas únicas y con historia.\n• Antique Boutique, un lugar destacado, atrae a coleccionistas y curiosos por igual.\n• Los visitantes se fascinan con muebles que han pasado de generación en generación.\n• Los objetos en estas tiendas cuentan historias de épocas pasadas y tradiciones.\n• Recorrer estas tiendas es un viaje al pasado en el corazón de San José.",
+      "source_name": "Jorge Arturo Mora",
+      "source_url": "https://www.nacion.com/revista-dominical/san-jose-guarda-tesoros-entre-sus-antiguedades-asi/VRMZAI4UDFBP5GDC73UEICLBZQ/story/",
+      "publish_date": "2026-12-08T10:05:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Descubre las antigüedades que San José tiene para ofrecer.",
+      "image_url": "https://www.nacion.com/resizer/v2/JLFCGWJLU5EY7LNMZW3IMMEQG4.jpg?auth=0e96dbe03011aaf943bb7908eac9281625e592a646a70c0bed31fec1faef4bea&smart=true&width=4686&height=7022",
+      "description": "Antique Boutique, cerca del Barrio Chino; y Lisa y John, al costado este de la CCSS, invitan a recorrer vitrinas, muebles y objetos de otras épocas",
+      "featured": false
+    },
+    {
+      "slug": "amnistia-internacional-premia-a-francesca-albanese-y-otros-criticos-de-la-guerra-israeli-en-gaza",
+      "title": "Amnistía Internacional premia a Francesca Albanese y otros críticos de la guerra israelí en Gaza",
+      "category": "Mundo",
+      "bullets_20s": "• Amnistía Internacional reconoce a críticos de la guerra en Gaza por su valentía y compromiso.\n• El galardón destaca la importancia de la defensa de los derechos humanos en conflictos bélicos.\n• Francesca Albanese se convierte en un símbolo de resistencia ante la violencia en Gaza.\n• La ceremonia del premio atrajo la atención mundial sobre la situación en la región.\n• Las reacciones de Israel ante la premiación reflejan las tensiones actuales en el conflicto.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/amnistia-internacional-premia-a-francesca-albanese/UTW3FIHIOJH2ROGY3RJ3RZKSQ4/story/",
+      "publish_date": "2026-12-08T09:37:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Amnistía Internacional premia a críticos de la guerra en Gaza, generando reacciones intensas.",
+      "image_url": "",
+      "description": "Amnistía Internacional entregó su máximo galardón de 2026 a Javier Bardem y Francesca Albanese por sus denuncias sobre Gaza. Conozca la reacción de Israel.",
+      "featured": false
+    },
+    {
       "slug": "diputados-de-ppso-ratifican-a-cinthya-zapata-en-coprocom-pese-a-cuestionamientos-sobre-su-experiencia-profesional",
       "title": "Diputados de PPSO ratifican a Cinthya Zapata en Coprocom pese a cuestionamientos sobre su experiencia profesional",
       "category": "Costa Rica",
@@ -76,6 +102,19 @@
       "teaser": "Lo clave en 20 segundos: Cursos gratuitos del INA en San José comenzarán pronto, ¡entérate de cómo inscribirte!",
       "image_url": "https://www.nacion.com/resizer/v2/JRT6B3W2TBEZNJGUNTWHFDQJ7Y.jpg?auth=70a4c15e63efc5d2a90521359a9f9469ab425181ba57353bf14905de7462b9fc&smart=true&width=6000&height=4000",
       "description": "Conozca los requisitos, horarios y fechas de matrícula en línea y presencial para los cursos del Instituto Nacional de Aprendizaje (INA).",
+      "featured": false
+    },
+    {
+      "slug": "por-que-se-reinicio-la-busqueda-del-vuelo-mh370-mas-de-una-decada-despues-de-que-desapareciera",
+      "title": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
+      "category": "Mundo",
+      "bullets_20s": "• La búsqueda del vuelo MH370 ha capturado la atención mundial desde su misteriosa desaparición.\n• Años después, los esfuerzos de búsqueda se reavivan con nuevas tecnologías y enfoques innovadores.\n• El misterio alrededor del vuelo ha generado múltiples teorías y especulaciones entre los expertos.\n• La cooperación internacional es clave en la búsqueda de evidencias sobre el paradero del avión.\n• El interés sobre el vuelo MH370 refleja las preocupaciones sobre la seguridad aérea moderna.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-07T22:15:50.000Z",
+      "teaser": "Lo clave en 20 segundos: se reanuda la búsqueda del vuelo desaparecido por nuevas tecnologías.",
+      "image_url": "",
+      "description": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación.",
       "featured": false
     },
     {
@@ -1291,11 +1330,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en Japón, investigando la fusión nuclear como fuente de energía del futuro.\n• La fusión nuclear es un proceso que une núcleos ligeros, liberando energía de manera más limpia que la fisión.\n• El estudiante utilizó programación para analizar datos de plasma, crucial para entender su comportamiento en el confinamiento.\n• Su trabajo podría contribuir al desarrollo de tecnologías de energía de fusión más eficientes y menos contaminantes.\n• La experiencia en la Universidad de Kioto evidencia la importancia de la cooperación internacional en ciencia y tecnología.",
+      "bullets_20s": "• Kevin Rishor realizó una pasantía científica en la Universidad de Kioto, Japón, para su trabajo de graduación.\n• Investigó sobre el comportamiento del plasma, fundamental para el desarrollo de la fusión nuclear como energía futura.\n• El Heliotron J, donde trabajó, estudia el confinamiento del plasma a altas temperaturas mediante campos magnéticos.\n• La fusión nuclear podría generar energía con menos emisiones y residuos en comparación con la fisión nuclear actual.\n• Su investigación busca contribuir al desarrollo de centrales que usen la fusión nuclear como fuente de energía.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón, apuntando hacia el futuro energético.",
+      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga fusión nuclear en Japón para desarrollar energía limpia.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1642,11 +1681,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos es fundamental para asegurar su validez y aplicación.\n• Se realiza una evaluación exhaustiva de los procedimientos y manuales existentes.\n• Los reglamentos deben estar actualizados de acuerdo a las últimas normativas vigentes.\n• El proceso involucra a la Oficina de Planificación Institucional para su revisión.\n• Esta revisión busca mejorar la eficiencia administrativa y la claridad normativa.",
+      "bullets_20s": "• La revisión técnica se enfoca en reglamentos específicos de distintas áreas de la institución educativa.\n• Se busca actualizar y mejorar los manuales que rigen procedimientos en la Oficina de Planificación Institucional.\n• Este trabajo se coordina entre varios departamentos para asegurar una revisión exhaustiva y adecuada.\n• La creación y modificación de estos reglamentos se registran para mantener un historial claro.\n• Las fechas de creación y revisión son importantes para la transparencia en los procesos institucionales.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión técnica realzada para reglamentos y procedimientos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos en la Oficina de Planificación Institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -1967,11 +2006,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC dio inicio a sus celebraciones navideñas con un evento lleno de música y luz.\n• Familias y niños disfrutaron de la iluminación del árbol y el pesebre en la ceremonia.\n• La rectora del TEC destacó la importancia de la unión y generosidad en diciembre.\n• El concierto 'Hoy es Navidad' llenó el ambiente de espíritu festivo con villancicos.\n• La celebración incluyó la participación de la comunidad y fomenta la convivencia familiar.",
+      "bullets_20s": "• El Tecnológico de Costa Rica inauguró sus celebraciones navideñas con un emotivo acto en su campus.\n• Familias y niños disfrutaron de una tarde llena de luz, música y un fuerte espíritu festivo.\n• La ingeniera María Estrada, rectora del TEC, destacó la importancia de la unión y la esperanza.\n• El concierto 'Hoy es Navidad' ofreció villancicos y melodías que llenaron de alegría el ambiente.\n• La actividad es una tradición que fomenta el acercamiento entre la comunidad universitaria y la sociedad.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: La Navidad llegó al TEC con música, luces y un mensaje de unión.",
+      "teaser": "Lo clave en 20 segundos: El TEC iluminó su campus para dar inicio a la temporada navideña.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2435,11 +2474,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacitó a personal municipal en Cartago para abordar proyectos con perspectiva de género inclusiva.\n• Las municipalidades de El Guarco, Paraíso, Turrialba, entre otras, participaron en talleres de formación.\n• El enfoque busca integrar diferentes necesidades de hombres, mujeres y personas con discapacidad en proyectos municipales.\n• Los talleres impulsaron la colaboración entre diversas áreas sociales y técnicas en la planificación de proyectos.\n• Se expuso la importancia de considerar las diferentes poblaciones al momento de crear espacios públicos.\n• La vicealcaldesa de Paraíso destaca el cambio hacia la inclusión de todos en el desarrollo de infraestructura.\n• Se elaboró una guía didáctica para facilitar la gestión inclusiva en las municipalidades costarricenses.\n• Los ejercicios realizados durante los talleres promovieron la propuesta de soluciones por parte del personal municipal.\n• La iniciativa se alinea con los Objetivos de Desarrollo Sostenible y promueve la igualdad de género.\n• Los resultados reflejan un avance significativo en la interacción de áreas sociales y técnicas en la gestión pública.",
+      "bullets_20s": "• Municipalidades de Cartago capacitan personal en perspectiva de género para formulación de proyectos sociales.\n• Los talleres incluyeron participación de funcionarias y funcionarios de diversas áreas municipales.\n• Se busca romper con la inercia en la administración pública para incluir diversas necesidades.\n• El enfoque de género no es solo beneficio para mujeres, sino para todas las poblaciones.\n• Los municipios participan activamente en la planificación e implementación de proyectos sociales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago en proyectos con perspectiva de género.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita para integrar perspectiva de género en proyectos de municipalidades en Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150060,8 +150099,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-08T09:45:26.987Z",
-  "total": 11543,
+  "generated_at": "2026-12-08T10:45:28.529Z",
+  "total": 11546,
   "removed_soccer_news_count": 1759,
   "removed_soccer_news_titles": [
     "Cartaginés improvisa portero por un día tras golpe durísimo",
