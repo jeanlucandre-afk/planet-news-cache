@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "ucr-impartira-carrera-de-ciencia-de-datos-en-cartago-conozca-los-detalles",
+      "title": "UCR impartirá carrera de Ciencia de Datos en Cartago: conozca los detalles",
+      "category": "Costa Rica",
+      "bullets_20s": "• La UCR introduce una nueva carrera enfocada en Ciencia de Datos en Cartago.\n• El programa comenzará a impartirse en el primer ciclo lectivo del año 2027.\n• Los interesados deben cumplir con requisitos específicos de ingreso a la carrera.\n• El plan de estudios cubrirá diversas áreas relacionadas con la ciencia de datos.\n• Se explorarán oportunidades laborales para graduados en este campo en crecimiento.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/ucr-impartira-carrera-de-ciencia-de-datos-en/4M635QTH4ZGGJCZLVLGY4FJURA/story/",
+      "publish_date": "2026-12-08T18:31:27.000Z",
+      "teaser": "Lo clave en 20 segundos: la UCR lanza carrera de Ciencia de Datos en Cartago para 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/UTYL6TQLVFFEJBTU2LFZ5UZJYQ.jpg?auth=32f59fe3c9d1b0a0fbdf7475c7dc474e2255dad2fbba6dea0ac5859dd9d59d74&smart=true&width=6000&height=4000",
+      "description": "Conozca los detalles de la nueva carrera de Ciencia de Datos que la Universidad de Costa Rica (UCR) impartirá en Cartago a partir del primer ciclo lectivo de 2027.",
+      "featured": false
+    },
+    {
       "slug": "muere-la-atleta-etiope-firehiwot-gesese-en-otro-presunto-femicidio",
       "title": "Muere la atleta etíope Firehiwot Gesese en otro presunto femicidio",
       "category": "Mundo",
@@ -1444,19 +1457,6 @@
       "featured": false
     },
     {
-      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
-      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga sobre la fusión nuclear durante su pasantía en Japón.\n• El estudiante trabaja en el Heliotron J, un dispositivo para estudiar la fusión nuclear.\n• La fusión nuclear tiene el potencial de generar energía con bajas emisiones de carbono.\n• Rishor Villalobos utiliza herramientas de programación para analizar oscilaciones del plasma.\n• Publicará sus hallazgos en la revista Nuclear Fusion, reconocida internacionalmente.",
-      "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
-      "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga importantes avances en fusión nuclear en Japón.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "featured": false
-    },
-    {
       "slug": "esta-fue-la-noche-en-que-cartago-fue-tomado-la-policia-se-retiro-y-se-dieron-inenarrables-escenas-de-salvajismo",
       "title": "Esta fue la noche en que Cartago fue tomado, la policía se retiró y se dieron ‘inenarrables escenas de salvajismo’",
       "category": "Costa Rica",
@@ -1730,6 +1730,19 @@
       "featured": false
     },
     {
+      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
+      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia la fusión nuclear, una de las principales fuentes de energía del futuro.\n• Participó en una pasantía científica en la Universidad de Kioto, Japón, como parte de su TFG.\n• La investigación se centra en el comportamiento del plasma, clave para la fusión nuclear.\n• Estudió el dispositivo Heliotron J, esencial para la investigación en fusión nuclear.\n• Su trabajo incluye análisis computacionales utilizando herramientas de programación en Python.",
+      "source_name": "igrajales",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "publish_date": "2026-12-04T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, vital para el futuro energético.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "featured": false
+    },
+    {
       "slug": "defensa-de-sospechoso-de-apunalar-a-primo-dormido-pide-excluir-testimonios-de-testigos-clave-del-doble-homicidio",
       "title": "Defensa de sospechoso de apuñalar a primo dormido pide excluir testimonios de testigos clave del doble homicidio",
       "category": "Costa Rica",
@@ -1797,12 +1810,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• Revisión técnica de reglamentos generales y específicos como parte de una mejora institucional.\n• El documento pertenece a la Oficina de Planificación Institucional del TEC.\n• Se actualizaron manuales y procedimientos a partir de la última revisión.\n• La creación de este reglamento se realizó en mayo de 2026.\n• La última modificación se llevó a cabo en septiembre de 2026.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión busca actualizar los reglamentos vigentes en la Oficina de Planificación Institucional.\n• El proceso incluye la creación, última revisión y modificación de manuales y procedimientos.\n• Se establece la importancia de mantener procedimientos claros en la gestión institucional.\n• La Oficina de Planificación Institucional abordará las recomendaciones para mejoras futuras.\n• Las fechas clave marcan el progreso del proyecto desde su creación hasta la última revisión.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos en la Oficina de Planificación Institucional en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2123,11 +2136,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• Este evento navideño es parte de las tradiciones del Tecnológico de Costa Rica.\n• El encendido del árbol y la iluminación del pesebre es un acto simbólico muy esperado.\n• El concierto ‘Hoy es Navidad’ cautivó a los asistentes con melodías festivas.\n• Familias de diversas edades se reunieron para dar la bienvenida a la Navidad.\n• La rectora del TEC expresó deseos de paz y solidaridad para el nuevo año.",
+      "bullets_20s": "• Las celebraciones navideñas en el TEC comenzaron con el encendido del árbol y el pesebre.\n• Familias de todas las edades se reunieron para disfrutar de un ambiente festivo en el campus.\n• La rectora del TEC habló sobre la unión y esperanza para el año próximo durante el evento.\n• El concierto 'Hoy es Navidad' llenó el campus con villancicos y melodías tradicionales.\n• Los asistentes destacaron la importancia de compartir en familia durante las festividades navideñas.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC iluminó su campus con magia navideña y un emotivo concierto.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebra la llegada de la Navidad con un evento lleno de luz, música y alegría.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2585,19 +2598,6 @@
       "teaser": "Lo clave en 20 segundos: Huracanes en el Pacífico y sequía en el Atlántico marcan la temporada 2026 en Costa Rica.",
       "image_url": "https://www.nacion.com/resizer/v2/TJVOQPGEHFDBFHXNAHPODGQARQ.JPG?auth=4e5b08f5b00b9c562442816d9be233b4c93a37859bce6d5ee719e8de2b11dc12&smart=true&width=3313&height=2116",
       "description": "La temporada de huracanes 2026 concluyó sin impactos directos en Costa Rica. El IMN explica cómo El Niño redujo la actividad ciclónica en el Atlántico y agravó la sequía en el Pacífico costarricense.",
-      "featured": false
-    },
-    {
-      "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
-      "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
-      "category": "Costa Rica",
-      "bullets_20s": "• El TEC ha implementado talleres en Cartago para incorporar género en proyectos municipales.\n• Participantes incluyen personal municipal, líderes comunitarios y encargados de género.\n• Cada taller busca crear un enfoque inclusivo en el desarrollo de proyectos sociales.\n• La capacitación fomenta la colaboración entre áreas técnicas y sociales en municipalidades.\n• Se busca que todos los grupos poblacionales sean considerados en el desarrollo municipal.",
-      "source_name": "sepacheco",
-      "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
-      "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC potencia la inclusión de género en proyectos sociales municipales en Cartago.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
-      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
     },
     {
@@ -3378,6 +3378,19 @@
       "teaser": "Lo clave en 20 segundos: un técnico fue despedido en un club de la Primera División.",
       "image_url": "https://www.nacion.com/resizer/v2/DBBOQIQ64RDJ7NFDWBDVCX5BFQ.jpg?auth=037c58cc5e8c3c1e106534d7b96669951c1def3c18131c337ac6ba7b546e039b&smart=true&width=3000&height=3000",
       "description": "El equipo dio a conocer la noticia a través de un comunicado oficial.",
+      "featured": false
+    },
+    {
+      "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
+      "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC capacita a municipalidades para integrar la perspectiva de género en proyectos sociales.\n• Talleres en El Guarco, Oreamuno, Paraíso y Turrialba generaron alta participación de funcionarios municipales.\n• Cambio en la planificación permite a ingenieros trabajar junto a áreas sociales en proyectos colaborativos.\n• Guía didáctica sobre gestión inclusiva fue entregada a los participantes del programa de capacitación.\n• La inclusión de diferentes perspectivas busca atender las necesidades de todas las personas en la comunidad.",
+      "source_name": "sepacheco",
+      "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
+      "publish_date": "2026-12-02T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: TEC lleva formación sobre género a municipalidades para proyectos más inclusivos.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
+      "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
     },
     {
@@ -150216,8 +150229,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-08T18:45:27.036Z",
-  "total": 11555,
+  "generated_at": "2026-12-08T19:45:27.445Z",
+  "total": 11556,
   "removed_soccer_news_count": 1760,
   "removed_soccer_news_titles": [
     "Legionario de Costa Rica y seleccionado nacional sorprende a su club con solicitud de salida",
