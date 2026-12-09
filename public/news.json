@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "union-europea-mantiene-la-suspension-de-la-importacion-de-carne-de-ave-de-brasil",
+      "title": "Unión Europea mantiene la suspensión de la importación de carne de ave de Brasil",
+      "category": "Mundo",
+      "bullets_20s": "• La Unión Europea ha decidido mantener la suspensión de la carne de ave de Brasil.\n• La falta de consenso entre los miembros fue clave en esta decisión.\n• Las importaciones se han visto afectadas por preocupaciones sanitarias.\n• Se espera una nueva reunión para discutir el futuro de esta suspensión.\n• Brasil busca recuperar su posición en el mercado europeo en el futuro.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/economia/union-europea-mantiene-la-suspension-de-la/DEEOJX6ST5EIHGFKUTJSGWUUNE/story/",
+      "publish_date": "2026-12-09T16:18:39.000Z",
+      "teaser": "Lo clave en 20 segundos: la UE sigue suspendiendo importaciones de carne brasileña por falta de consenso.",
+      "image_url": "https://www.nacion.com/resizer/v2/4UD7MI4HSBCQ5H7EAFDZ6DGQOQ.jpg?auth=1bba6d1ad6f6397d218f25bc4956a757f0d108f23c45f3531a84e4c2f008c10c&smart=true&width=640&height=480",
+      "description": "La Unión Europea mantiene suspendidas las importaciones de carne de ave de Brasil tras no lograr mayoría entre sus miembros; habrá nueva reunión en enero",
+      "featured": false
+    },
+    {
       "slug": "universidad-latina-de-costa-rica-prepara-el-talento-que-necesitan-la-industria-de-dispositivos-medicos-y-el-diseno-de-ch",
       "title": "Universidad Latina de Costa Rica prepara el talento que necesitan la industria de dispositivos médicos y el diseño de chips",
       "category": "Costa Rica",
@@ -134,11 +147,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica será el encargado de realizar el anuncio de los puntajes.\n• Se presentarán los 30 mejores puntajes del proceso de admisión para el año 2027.\n• La actividad se transmitirá en vivo por Facebook y Youtube del TEC.\n• El anuncio se llevará a cabo el martes 15 de diciembre a las 10 a.m.\n• El lugar del evento será el auditorio del Centro de las Artes en Cartago.",
+      "bullets_20s": "• El TEC revelará los puntajes más altos en su proceso de admisión para 2027.\n• La ceremonia se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• Se anunciarán los 30 mejores puntajes de los aspirantes a la institución.\n• El evento será transmitido en vivo por las redes sociales oficiales del TEC.\n• Los estudiantes interesados deben estar atentos a la transmisión del anuncio.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC revelará los mejores puntajes de admisión 2027 este diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC revelará los mejores puntajes del proceso de Admisión 2027.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/resultados-primeros-promedios-examen-admision-tec-2025-2026-02_12_2025_paquesada-51.jpg",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -1746,12 +1759,12 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en Japón enfocándose en la fusión nuclear como fuente de energía futura.\n• Investigó el comportamiento del plasma, un estado de la materia crucial en los procesos de fusión nuclear.\n• El estudiante utilizó herramientas computacionales para analizar oscilaciones en el plasma en el Heliotron J.\n• La fusión nuclear ofrece energía con bajas emisiones de carbono y menos residuos radiactivos que la fisión.\n• Se espera que el trabajo de Rishor se publique en la revista Nuclear Fusion, un referente mundial en el área.",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia ingeniería física en el TEC y realiza una pasantía en Japón.\n• Su investigación se centra en la fusión nuclear, un gran reto científico del siglo XXI.\n• Trabajó con el dispositivo Heliotron J para estudiar el comportamiento del plasma en condiciones extremas.\n• El objetivo de su proyecto es analizar oscilaciones del plasma usando programación en Python.\n• Su trabajo ha sido reconocido, y se le solicita publicar en una revista científica de prestigio.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la prometedora fusión nuclear en Japón.",
-      "image_url": "",
+      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga fusión nuclear en Japón, una alternativa energética del futuro.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -2097,11 +2110,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Ciencia",
-      "bullets_20s": "• La oficina de planificación institucional presenta la revisión técnico de reglamentos.\n• Este proceso se inició en mayo de 2026 y continuará hasta finalizar el año.\n• Las revisiones son cruciales para asegurar cumplimiento normativo en diferentes áreas.\n• En septiembre de 2026 se ejecutaron últimas modificaciones relevantes.\n• Se espera que estas revisiones mejoren los procedimientos establecidos institucionalmente.",
+      "bullets_20s": "• La revisión de reglamentos técnicos es crucial para asegurar su aplicación efectiva en instituciones.\n• Establecer procedimientos claros ayuda a optimizar la gestión en diversas áreas administrativas.\n• La Oficina de Planificación Institucional juega un papel fundamental en estas revisiones.\n• Actualizar los reglamentos asegura que se alineen con las mejores prácticas actuales en el sector.\n• La creación y modificación de manuales es un proceso continuo que requiere atención permanente.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión de reglamentos impulsada por la Oficina de Planificación Institucional.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar la gestión institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2422,13 +2435,13 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica inició las celebraciones navideñas con un evento especial en su campus central.\n• Familias y niños disfrutaron de la iluminación del árbol y un concierto durante la celebración navideña.\n• El evento fomenta el sentido de comunidad y unión, integrando a diversas generaciones y familias.\n• La rectora del TEC envió un mensaje de esperanza y reflexión en este cierre de año.\n• El concierto estuvo a cargo de Senderos, agrupación con más de 35 años de trayectoria en la música navideña.",
+      "bullets_20s": "• El TEC inauguró oficialmente la temporada navideña con un evento especial lleno de luz.\n• Familias de todas las edades participaron disfrutando del ambiente festivo y musical.\n• La rectora del TEC realizó un emotivo discurso resaltando la unión como comunidad.\n• El concierto a cargo de Senderos impactó al público con villancicos tradicionales.\n• Esta celebración simboliza el inicio de las tradiciones navideñas en Costa Rica.\n• El evento fomenta la cercanía entre la comunidad universitaria y la sociedad.\n• Luz y alegría fueron protagonistas en la entrada principal del Campus Central.\n• La actividad fue acompañada de un mensaje de esperanza para el próximo año.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebración navideña en el TEC con música y unidad familiar.",
+      "teaser": "Lo clave en 20 segundos: El TEC da inicio a la Navidad con luces, música y comunidad.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
-      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
+      "description": "La magia de la Navidad llenó de luz el Campus Central del TEC.",
       "featured": false
     },
     {
@@ -2890,11 +2903,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacita a municipalidades en Cartago sobre la perspectiva de género en proyectos sociales.\n• La capacitación busca que ingenieros y áreas sociales trabajen de manera conjunta en los proyectos.\n• Participaron funcionarios de varias municipalidades, promoviendo la inclusión en la planificación.\n• La vicealcaldesa de Paraíso destaca los cambios positivos en la forma de trabajar del equipo.\n• El enfoque no favorece a un grupo sobre otro, sino que busca inclusión en la toma de decisiones.",
+      "bullets_20s": "• El TEC capacitó a personal municipal en Cartago para incorporar la perspectiva de género en proyectos sociales.\n• 32 funcionarios participaron en un taller en Paraíso, el cual generó gran interés y colaboración.\n• La vicealcaldesa de Paraíso destaca la importancia de incluir diferentes perspectivas en proyectos públicos.\n• Los talleres abordaron temas como la formulación de proyectos y el monitoreo de su impacto inclusivo.\n• Se generaron propuestas de proyectos sociales a partir de las necesidades reales de cada cantón.\n• Se enfatiza la colaboración multidisciplinaria para romper inercia en la administración pública.\n• El enfoque no busca favorecer a un grupo sino atender necesidades de diferentes poblaciones.\n• Las capacitaciones buscan fomentar una gestión más inclusiva en los gobiernos locales.\n• Los participantes recibieron una guía sobre políticas y programas sociales con perspectiva de género.\n• El proyecto se alinea con los Objetivos de Desarrollo Sostenible, especialmente el ODS 5.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC impulsa la inclusión de género en la planificación municipal en Cartago.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades en inclusión de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150515,8 +150528,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-09T15:45:26.990Z",
-  "total": 11578,
+  "generated_at": "2026-12-09T16:45:29.460Z",
+  "total": 11579,
   "removed_soccer_news_count": 1762,
   "removed_soccer_news_titles": [
     "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido",
