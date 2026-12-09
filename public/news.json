@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "aire-calido-de-buen-vino-una-experiencia-prenavidena-con-vinos-de-rioja",
+      "title": "Aire cálido de buen vino: una experiencia prenavideña con vinos de Rioja",
+      "category": "Mundo",
+      "bullets_20s": "• Explora la rica tradición vitivinícola de la región de Rioja en España.\n• El vino Muga es conocido por su calidad y su sabor inconfundible.\n• Recomendaciones para disfrutar de vinos en la temporada prenavideña.\n• Puedes maridar estos vinos con platos típicos de la gastronomía española.\n• El vino de Rioja es ideal para compartir en celebraciones y reuniones.",
+      "source_name": "Fernando Chaves Espinach",
+      "source_url": "https://www.nacion.com/ancora/aire-calido-de-buen-vino-una-experiencia/H23QWKVDDVG5TH5GTA5BVLXYZA/story/",
+      "publish_date": "2026-12-09T07:40:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Descubre la experiencia de los vinos de Rioja en esta temporada.",
+      "image_url": "https://www.nacion.com/resizer/v2/NLYULK5CCVGTJOSOXHAQVV7F6E.jpg?auth=73585eb44be0830c2698d49e29f35db86d69eae1564e0d23f9c15e84585c4568&smart=true&width=7090&height=4732",
+      "description": "Un pequeño paseo por el norte de España con uno vino de Bodegas Muga.",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica anunciará los mejores puntajes en diciembre de 2026.\n• El evento tendrá lugar en el auditorio del Centro de las Artes en Cartago.\n• Los 30 mejores puntajes del proceso de Admisión 2027 serán reconocidos.\n• La actividad será transmitida en vivo por Facebook y Youtube del TEC.\n• Este anuncio es esperado por muchos estudiantes que desean ingresar al TEC.",
+      "bullets_20s": "• El Tecnológico de Costa Rica revelará los puntajes más altos del proceso de admisión.\n• Este anuncio se llevará a cabo el 15 de diciembre a las 10 a.m.\n• La ceremonia se realizará en el auditorio del Centro de las Artes en Cartago.\n• El evento será transmitido en vivo a través de Facebook y Youtube.\n• Se darán a conocer los 30 mejores puntajes del proceso de admisión.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC dará a conocer los mejores puntajes de admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC presentará los mejores puntajes de admisión el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/resultados-primeros-promedios-examen-admision-tec-2025-2026-02_12_2025_paquesada-51.jpg",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -128,6 +141,19 @@
       "teaser": "Lo clave en 20 segundos: Cortes de luz programados en Alajuela y San José este jueves.",
       "image_url": "https://www.nacion.com/resizer/v2/2FY7OOFQGRGD7BWVSDI57CATZM.JPG?auth=f34afdcffb9c6aa4da68f70ffce87fa30c150dc98f8bcb6157868e7e81727005&smart=true&width=2532&height=1617",
       "description": "La Compañía Nacional de Fuerza y Luz programó dos cortes de electricidad para este jueves 10 de diciembre en Alajuela y San José. Conozca cuáles comunidades estarán sin servicio y durante qué horarios.",
+      "featured": false
+    },
+    {
+      "slug": "quien-es-ulrich-siegmund-el-primer-politico-de-extrema-derecha-en-gobernar-un-estado-aleman-desde-1945",
+      "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "category": "Mundo",
+      "bullets_20s": "• Ulrich Siegmund es el primer líder de extrema derecha en Alemania desde la Segunda Guerra Mundial.\n• Su inmigración política se origina en Berlín tras la reunificación alemana en 1990.\n• Antes de involucrarse en política, trabajó en el negocio de fragancias comerciales.\n• Siegmund se unió a la AfD, un partido controversially nacionalista y populista.\n• Sus elecciones han conmocionado la política alemana de las últimas décadas.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-08T21:10:21.000Z",
+      "teaser": "Lo clave en 20 segundos: Siegmund marca un hito en Alemania con su liderazgo de extrema derecha.",
+      "image_url": "",
+      "description": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
       "featured": false
     },
     {
@@ -1629,11 +1655,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos participa en una pasantía en la Universidad de Kioto, Japón.\n• Su investigación se enfoca en la fusión nuclear, un desafío del siglo XXI.\n• El estudiante utiliza equipos de última tecnología para estudiar plasma nuclear.\n• La colaboración internacional abre puertas para el talento costarricense en ciencia.\n• Los resultados se publicarán en la revista Nuclear Fusion, referente en su área.\n• La fusión nuclear promete energía limpia y con bajas emisiones de carbono.\n• Rishor analiza oscilaciones magnetohidrodinámicas del plasma en su proyecto.\n• Conocer el plasma es crucial para mejorar el rendimiento de la fusión nuclear.\n• El TEC se beneficia de alianzas con instituciones de prestigio en el extranjero.",
+      "bullets_20s": "• Un estudiante del TEC investiga la fusión nuclear, una energía del futuro en Japón.\n• La pasantía se realizó en la Universidad de Kioto, reconocimiento para el estudiante.\n• El proyecto analiza el comportamiento del plasma dentro del dispositivo Heliotron J.\n• Investigaciones en fusión nuclear buscan generar energía con bajas emisiones de carbono.\n• Kevin Rishor estudia las oscilaciones que afectan el rendimiento del plasma en experimentos.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: estudiante del TEC investiga fusión nuclear en Japón y contribuye a la ciencia internacional.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante costarricense investiga fusión nuclear en Japón.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -1980,11 +2006,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• Revisión técnica de reglamentos es clave para la mejora educativa y administrativa en instituciones.\n• Este documento orienta sobre manuales y procedimientos para optimizar reglamentaciones existentes.\n• La Oficina de Planificación Institucional busca asegurar la efectividad de los reglamentos revisados.\n• Los reglamentos deben adaptarse a los cambios y necesidades del entorno educativo.\n• Se establecen fechas específicas para la creación, revisión y modificación de documentos.\n• La participación de diferentes departamentos es vital en este proceso de revisión.\n• La revisión técnica contribuye a la transparencia y efectividad en la gestión regulatoria.\n• Se plantean directrices claras para la implementación de nuevos reglamentos revisados.\n• El trabajo conjunto fomenta un ambiente de mejora continua en la institución.\n• Se espera que los cambios sean reflejados en la calidad educativa y administrativa.",
+      "bullets_20s": "• La revisión técnica busca actualizar los reglamentos según normas establecidas.\n• Los reglamentos fueron creados por la Oficina de Planificación Institucional.\n• Se realizaron modificaciones en septiembre de 2026 para mejorar la eficiencia.\n• La revisión es crucial para cumplir con estándares de calidad en educación.\n• Involucra un análisis detallado de los procedimientos existentes y propuestos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos mejora procesos educativos.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos busca actualizar normas educativas.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2305,11 +2331,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebró el inicio de la temporada navideña con un evento lleno de luz y música.\n• Familias se reunieron para disfrutar de la iluminación del árbol y el pesebre en el campus.\n• El concierto 'Hoy es Navidad' fue un momento destacado de esta celebración familiar.\n• La rectora del TEC, María Estrada, habló sobre la unión y la esperanza en la comunidad.\n• La actividad fomenta el espíritu festivo y fortalece lazos en la comunidad universitaria.",
+      "bullets_20s": "• El Tecnológico de Costa Rica inició oficialmente las celebraciones navideñas con un evento comunitario.\n• Familias disfrutaron del encendido del árbol y el pesebre en un ambiente festivo y familiar.\n• La rectora del TEC destacó la importancia de la unión generacional en su mensaje navideño.\n• La agrupación Senderos ofreció un concierto de villancicos llenos de alegría en la tarde especial.\n• Más de 35 años de tradición se reflejaron en el evento, uniendo a la comunidad universitaria.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC inaugura la Navidad con luz, música y unión familiar.",
+      "teaser": "Lo clave en 20 segundos: El TEC dio la bienvenida a la Navidad con un evento lleno de luz y música.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2773,11 +2799,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC capacitó a municipalidades en Cartago sobre planificación con perspectiva de género.\n• Participaron representantes de diversas comunidades en un taller de formulación de proyectos.\n• Cada municipio envió a sus funcionarios, incluyendo áreas de salud y promoción social.\n• La iniciativa busca romper estereotipos en la gestión de proyectos de infraestructura.\n• Los talleres fomentaron la colaboración multidisciplinaria entre ingenieros y áreas sociales.\n• Las capacitaciones se alinean con los Objetivos de Desarrollo Sostenible de igualdad de género.\n• La metodología incluyó dinámicas grupales y estudios de caso relevantes para las comunidades.\n• El enfoque no favorece a un grupo, sino que considera las necesidades diversas de la población.\n• El proyecto desarrollará un foro permanente para compartir buenas prácticas entre oficinas municipales.",
+      "bullets_20s": "• El TEC imparte talleres a municipalidades de Cartago sobre la incorporación de perspectiva de género.\n• Proyectos sociales se diseñan considerando las necesidades de diferentes grupos en la comunidad.\n• La vicealcaldesa de Paraíso destaca el cambio en la administración pública hacia la inclusión.\n• Las sesiones formativas implicaron la participación de diversas áreas funcionales de las municipalidades.\n• Se busca romper la inercia en la planificación de proyectos que favorece el enfoque masculino.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC y municipalidades de Cartago implementan perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago en perspectiva de género para proyectos sociales inclusivos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150398,8 +150424,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-09T07:45:27.161Z",
-  "total": 11569,
+  "generated_at": "2026-12-09T08:45:27.103Z",
+  "total": 11571,
   "removed_soccer_news_count": 1761,
   "removed_soccer_news_titles": [
     "Resumen de la Champions: Raphinha da el liderato al Barça, PSG salva el invicto y Bayern se estrella",
