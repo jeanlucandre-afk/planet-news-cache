@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "reserva-federal-sube-tasas-de-interes-pese-a-presion-de-donald-trump-y-preve-dos-ajustes-en-2027",
+      "title": "Reserva Federal sube tasas de interés pese a presión de Donald Trump y prevé dos ajustes en 2027",
+      "category": "Mundo",
+      "bullets_20s": "• La Reserva Federal ha decidido aumentar las tasas de interés para enfrentar la inflación actual.\n• Este ajuste se produce a pesar de las presiones políticas y económicas sobre la Fed.\n• Se proyecta que la Fed realice dos ajustes adicionales en las tasas para el 2027.\n• La inflación ha sido un factor determinante para esta decisión de política monetaria.\n• Las reacciones del mercado a estas decisiones serán observadas de cerca por analistas económicos.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/economia/reserva-federal-sube-tasas-de-interes-pese-a/3BV45VMAHJG2FNIBRRXVZUWCUE/story/",
+      "publish_date": "2026-12-09T19:56:58.000Z",
+      "teaser": "Lo clave en 20 segundos: La Reserva Federal subió tasas para combatir la inflación, prevé más ajustes en 2027.",
+      "image_url": "https://www.nacion.com/resizer/v2/WPYOFWOPQZDBHF34DYNIXDIDYU.jpg?auth=795bdd09be4c7d9fea7e7db81698d9f1992ad17e815117d422a4098817d5248f&smart=true&width=4935&height=3294",
+      "description": "Fed subió las tasas de interés tras el repunte inflacionario y proyecta dos nuevas alzas en el 2027",
+      "featured": false
+    },
+    {
+      "slug": "en-la-casa-de-la-poesia-de-puerto-viejo-un-esfuerzo-comunitario-exhibe-sus-resultados",
+      "title": "En la Casa de la Poesía de Puerto Viejo, un esfuerzo comunitario exhibe sus resultados",
+      "category": "Costa Rica",
+      "bullets_20s": "• El proyecto busca fortalecer la cultura e historia local a través de la poesía.\n• Los jóvenes involucrados han investigado sobre naufragios en la región costarricense.\n• La Casa de la Poesía se ha convertido en un espacio dinámico para la comunidad.\n• La exhibición presenta relatos y obras inspiradas en la histórica de los navíos.\n• Los visitantes pueden explorar la relación entre poesía y la identidad caribeña.",
+      "source_name": "Fernando Chaves Espinach",
+      "source_url": "https://www.nacion.com/ancora/en-la-casa-de-la-poesia-de-puerto-viejo-un/QEA54NABGRCNDODJG4EBMZEVHA/story/",
+      "publish_date": "2026-12-09T19:42:13.000Z",
+      "teaser": "Lo clave en 20 segundos: Jóvenes caribeños exponen su investigación sobre la historia local en Puerto Viejo.",
+      "image_url": "https://www.nacion.com/resizer/v2/7SSTGPK7WFD7PDZZCSDFHLWUGU.jpg?auth=bb646c9d969954679e6ce459c4dd59add7c99f9b689e727871f38f0061c5d1b5&smart=true&width=2048&height=1365",
+      "description": "Jóvenes del Caribe sur reconstruyeron la historia de dos navíos daneses hundidos en 1710 en Cahuita y la presentan en Puerto Viejo. Conozca cómo visitarla.",
+      "featured": false
+    },
+    {
       "slug": "inteligencia-artificial-en-el-trabajo-como-aprovecharla-segun-su-profesion",
       "title": "Inteligencia artificial en el trabajo: ¿cómo aprovecharla según su profesión?",
-      "category": "Tecnología",
-      "bullets_20s": "• Los cursos están diseñados para ayudar a los profesionales a integrar la IA en sus labores diarias.\n• La Universidad Fidélitas busca preparar a sus estudiantes para el futuro del trabajo con IA.\n• El aprovechamiento de la IA puede mejorar la eficiencia en diversas profesiones.\n• Las disciplinas involucradas incluyen Ingeniería Industrial y Ciencias de la Computación.\n• Los cursos tienen una duración de un mes y son accesibles para muchos interesados.",
+      "category": "Ciencia",
+      "bullets_20s": "• La inteligencia artificial transforma el panorama laboral en diversas profesiones y sectores hoy en día.\n• Cursos relevantes en la Universidad Fidélitas impulsan la capacitación en el uso de IA para profesionistas.\n• Los profesionales de Ingeniería Industrial aprenderán a implementar IA en la optimización de procesos.\n• Ciencias de la Computación se benefician al integrar IA en el desarrollo de software innovador y eficiente.\n• Ciencias Empresariales explorarán cómo la IA influye en la toma de decisiones estratégicas en el mercado.",
       "source_name": "Randall Chavarría Martínez",
       "source_url": "https://www.nacion.com/blogs/inteligencia-artificial-en-el-trabajo-como/Z4VXIFSY2JCYBA4NPK3O2SRRNI/story/",
       "publish_date": "2026-12-09T19:17:25.000Z",
-      "teaser": "Lo clave en 20 segundos: Cursos de IA para profesionales en diversas áreas laborales.",
+      "teaser": "Lo clave en 20 segundos: la IA revolucionará las profesiones, ¡impulsa tu carrera con estos nuevos cursos!",
       "image_url": "https://www.nacion.com/resizer/v2/CMNRFRQ75JFB7DIAKLVYLRHG3Q.jpg?auth=fbbb6ad2aee32ba3cb12fc903ca2a96c04e342c926ecf412ec7819da55ef532a&smart=true&width=1536&height=1024",
       "description": "Universidad Fidélitas ofrece tres cursos libres de un mes para que profesionales de Ingeniería Industrial, Ciencias de la Computación y Ciencias Empresariales aprendan a aplicar la IA en situaciones propias de su trabajo.",
       "featured": false
@@ -186,11 +212,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica revelará sus mejores puntajes de admisión el próximo 15 de diciembre.\n• El evento comenzará a las 10 a.m. y se realizará en el auditorio del Centro de las Artes.\n• Los 30 mejores puntajes serán anunciados durante esta actividad significativa para los estudiantes.\n• La transmisión será en vivo a través de las plataformas oficiales en Facebook y Youtube.\n• Este evento es esperado por muchos estudiantes que desean ingresar al TEC para el próximo año.",
+      "bullets_20s": "• El Tecnológico de Costa Rica se prepara para el anuncio de los mejores puntajes en admisión.\n• Este evento destacará a los 30 estudiantes con mejores resultados en las pruebas.\n• Se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• La ceremonia se transmitirá en vivo por las plataformas oficiales del TEC.\n• Se espera la participación activa de estudiantes y familias en este evento significativo.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC anunciará los mejores puntajes de admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC revelará los 30 mejores puntajes de admisión este 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/resultados-primeros-promedios-examen-admision-tec-2025-2026-02_12_2025_paquesada-51.jpg",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -1795,6 +1821,19 @@
       "featured": false
     },
     {
+      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
+      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos estudia Ingeniería Física en el TEC y realizó una pasantía en Japón.\n• Investigó sobre la fusión nuclear, un proceso energético revolucionario y prometedor.\n• Estudió el comportamiento de plasma en el dispositivo Heliotron J en la Universidad de Kioto.\n• La fusión nuclear se diferencia de la fisión por sus menores riesgos ambientales y de residuos.\n• Su investigación puede contribuir a un futuro con energías más limpias y sostenibles.",
+      "source_name": "igrajales",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "publish_date": "2026-12-04T19:29:53.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón para el futuro energético.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "featured": false
+    },
+    {
       "slug": "esta-fue-la-noche-en-que-cartago-fue-tomado-la-policia-se-retiro-y-se-dieron-inenarrables-escenas-de-salvajismo",
       "title": "Esta fue la noche en que Cartago fue tomado, la policía se retiró y se dieron ‘inenarrables escenas de salvajismo’",
       "category": "Costa Rica",
@@ -2068,19 +2107,6 @@
       "featured": false
     },
     {
-      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
-      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos participó en una pasantía en la Universidad de Kioto, Japón.\n• Su investigación se centra en la fusión nuclear, una energía limpia y eficiente.\n• Estudió los comportamientos del plasma utilizando el dispositivo experimental Heliotron J.\n• El plasma, un estado de la materia, presenta complejas interacciones electromagnéticas.\n• Rishor busca entender oscilaciones en el plasma para mejorar su rendimiento energético.\n• La calidad de su trabajo motivó a publicar en Nuclear Fusion, revista de prestigio.\n• La pasantía fue posible gracias a una colaboración internacional con el TEC.\n• La Universidad de Kioto tiene vínculos con 13 laureados del Premio Nobel.\n• Esta experiencia abre puertas a estudiantes costarricenses en la investigación global.\n• La cooperación internacional es clave para el desarrollo de la fusión nuclear.",
-      "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energaticas-futuro-fusion-nuclear",
-      "publish_date": "2026-12-04T00:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC explora la fusión nuclear en Japón, una energía del futuro.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "featured": false
-    },
-    {
       "slug": "defensa-de-sospechoso-de-apunalar-a-primo-dormido-pide-excluir-testimonios-de-testigos-clave-del-doble-homicidio",
       "title": "Defensa de sospechoso de apuñalar a primo dormido pide excluir testimonios de testigos clave del doble homicidio",
       "category": "Costa Rica",
@@ -2148,12 +2174,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Ciencia",
-      "bullets_20s": "• La revisión técnica busca actualizar reglamentos que rigen en la Oficina de Planificación Institucional.\n• Esta iniciativa está dirigido a mejorar los procedimientos internos de la institución.\n• Los reglamentos son fundamentales para el correcto funcionamiento de la OPI y sus objetivos.\n• La última modificación se realizó en septiembre de 2026 con énfasis en la eficiencia.\n• El proyecto se inició en mayo de 2026 buscando mejores prácticas de gestión institucional.",
+      "category": "Costa Rica",
+      "bullets_20s": "• La Oficina de Planificación Institucional revisa reglamentos importantes periódicamente.\n• Los reglamentos generales y específicos son fundamentales para la organización.\n• La revisión asegura el cumplimiento de normas establecidas por la institución.\n• Datos sobre creación y modificaciones son relevantes para la actualización.\n• Es importante conocer las fechas de revisión para mantener la vigencia.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para mejorar la gestión institucional.",
+      "teaser": "Lo clave en 20 segundos: Importante revisión de reglamentos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2474,11 +2500,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica dio inicio a sus celebraciones navideñas con un acto especial.\n• Familias y niños se reunieron para disfrutar del encendido del árbol y el pesebre.\n• La rectora destacó la unión generacional y la esperanza para el próximo año.\n• La actividad fomentó la convivencia y el espíritu festivo entre la comunidad.\n• El concierto ofrecido por Senderos llenó de música el ambiente navideño del TEC.",
+      "bullets_20s": "• El TEC celebró el inicio de la época navideña con magia y alegría para todos los presentes.\n• Familias y niños disfrutaron de un ambiente festivo lleno de música y luz en el campus.\n• La rectora del TEC enfatizó la unión y los buenos deseos para el cierre del año.\n• El encendido del árbol y el pesebre marca un momento simbólico en la tradición del TEC.\n• La celebración incluyó un concierto con villancicos, fortaleciendo la convivencia familiar.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebración navideña en el TEC, un evento familiar lleno de música y unión comunitaria.",
+      "teaser": "Lo clave en 20 segundos: El TEC brilló con tradiciones y celebraciones navideñas junto a su comunidad.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2942,11 +2968,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC ha capacitado a funcionarios municipales para integrar la perspectiva de género en sus proyectos sociales.\n• La colaboración entre ingenieros y áreas sociales busca atender las necesidades de diversos sectores poblacionales.\n• Los talleres impartidos han promovido la inclusión de diferentes grupos en la planificación municipal.\n• Municipalidades como Paraíso han tenido a su personal más activo en el proceso de toma de decisiones.\n• Se han creado guías didácticas para facilitar la formulación de proyectos inclusivos en los gobiernos locales.",
+      "bullets_20s": "• El TEC capacitó a personal municipal para incluir la perspectiva de género en proyectos sociales.\n• Se realizaron cinco talleres en municipalidades de Cartago, con alta participación.\n• La vicealcaldesa de Paraíso destaca la importancia de trabajar en equipo en proyectos.\n• El enfoque no busca poner a un género por encima del otro, sino ser inclusivo.\n• Los talleres promovieron la formulación de proyectos que atienden diversas necesidades sociales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC capacita municipalidades en Cartago sobre perspectiva de género en proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: El TEC impulsa la inclusión de la perspectiva de género en proyectos municipales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150567,8 +150593,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-09T19:45:27.331Z",
-  "total": 11582,
+  "generated_at": "2026-12-09T20:45:28.194Z",
+  "total": 11584,
   "removed_soccer_news_count": 1762,
   "removed_soccer_news_titles": [
     "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido",
