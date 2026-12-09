@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "inteligencia-artificial-en-el-trabajo-como-aprovecharla-segun-su-profesion",
+      "title": "Inteligencia artificial en el trabajo: ¿cómo aprovecharla según su profesión?",
+      "category": "Tecnología",
+      "bullets_20s": "• Los cursos están diseñados para ayudar a los profesionales a integrar la IA en sus labores diarias.\n• La Universidad Fidélitas busca preparar a sus estudiantes para el futuro del trabajo con IA.\n• El aprovechamiento de la IA puede mejorar la eficiencia en diversas profesiones.\n• Las disciplinas involucradas incluyen Ingeniería Industrial y Ciencias de la Computación.\n• Los cursos tienen una duración de un mes y son accesibles para muchos interesados.",
+      "source_name": "Randall Chavarría Martínez",
+      "source_url": "https://www.nacion.com/blogs/inteligencia-artificial-en-el-trabajo-como/Z4VXIFSY2JCYBA4NPK3O2SRRNI/story/",
+      "publish_date": "2026-12-09T19:17:25.000Z",
+      "teaser": "Lo clave en 20 segundos: Cursos de IA para profesionales en diversas áreas laborales.",
+      "image_url": "https://www.nacion.com/resizer/v2/CMNRFRQ75JFB7DIAKLVYLRHG3Q.jpg?auth=fbbb6ad2aee32ba3cb12fc903ca2a96c04e342c926ecf412ec7819da55ef532a&smart=true&width=1536&height=1024",
+      "description": "Universidad Fidélitas ofrece tres cursos libres de un mes para que profesionales de Ingeniería Industrial, Ciencias de la Computación y Ciencias Empresariales aprendan a aplicar la IA en situaciones propias de su trabajo.",
+      "featured": false
+    },
+    {
       "slug": "como-calcular-la-liquidacion-laboral-rubros-que-debe-tomar-en-cuenta",
       "title": "¿Cómo calcular la liquidación laboral? rubros que debe tomar en cuenta",
       "category": "Costa Rica",
@@ -173,11 +186,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica se prepara para anunciar puntajes destacados de admisión.\n• Los resultados del proceso de admisión serán revelados el 15 de diciembre.\n• El evento se llevará a cabo en el auditorio del Centro de las Artes.\n• La transmisión se realizará a través de Facebook y Youtube del TEC.\n• El anuncio tiene gran importancia para los estudiantes de Costa Rica.",
+      "bullets_20s": "• El Tecnológico de Costa Rica revelará sus mejores puntajes de admisión el próximo 15 de diciembre.\n• El evento comenzará a las 10 a.m. y se realizará en el auditorio del Centro de las Artes.\n• Los 30 mejores puntajes serán anunciados durante esta actividad significativa para los estudiantes.\n• La transmisión será en vivo a través de las plataformas oficiales en Facebook y Youtube.\n• Este evento es esperado por muchos estudiantes que desean ingresar al TEC para el próximo año.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de puntajes de admisión en el TEC.",
+      "teaser": "Lo clave en 20 segundos: TEC anunciará los mejores puntajes de admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/resultados-primeros-promedios-examen-admision-tec-2025-2026-02_12_2025_paquesada-51.jpg",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -1782,19 +1795,6 @@
       "featured": false
     },
     {
-      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
-      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Costa Rica",
-      "bullets_20s": "• Kevin Rishor Villalobos estudia la fusión nuclear en la Universidad de Kioto, Japón, durante su pasantía.\n• La fusión nuclear busca replicar el proceso energético del Sol y otras estrellas en la Tierra.\n• Este método presenta menos residuos radiactivos y potencial de bajas emisiones de carbono.\n• La investigación involucra el análisis de plasma usando herramientas computacionales avanzadas.\n• La calidad del trabajo de Rishor Villalobos puede llevar a la publicación en una revista científica.",
-      "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
-      "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: un estudiante del TEC investiga sobre fusión nuclear en Japón.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "featured": false
-    },
-    {
       "slug": "esta-fue-la-noche-en-que-cartago-fue-tomado-la-policia-se-retiro-y-se-dieron-inenarrables-escenas-de-salvajismo",
       "title": "Esta fue la noche en que Cartago fue tomado, la policía se retiró y se dieron ‘inenarrables escenas de salvajismo’",
       "category": "Costa Rica",
@@ -2068,6 +2068,19 @@
       "featured": false
     },
     {
+      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
+      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos participó en una pasantía en la Universidad de Kioto, Japón.\n• Su investigación se centra en la fusión nuclear, una energía limpia y eficiente.\n• Estudió los comportamientos del plasma utilizando el dispositivo experimental Heliotron J.\n• El plasma, un estado de la materia, presenta complejas interacciones electromagnéticas.\n• Rishor busca entender oscilaciones en el plasma para mejorar su rendimiento energético.\n• La calidad de su trabajo motivó a publicar en Nuclear Fusion, revista de prestigio.\n• La pasantía fue posible gracias a una colaboración internacional con el TEC.\n• La Universidad de Kioto tiene vínculos con 13 laureados del Premio Nobel.\n• Esta experiencia abre puertas a estudiantes costarricenses en la investigación global.\n• La cooperación internacional es clave para el desarrollo de la fusión nuclear.",
+      "source_name": "igrajales",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energaticas-futuro-fusion-nuclear",
+      "publish_date": "2026-12-04T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC explora la fusión nuclear en Japón, una energía del futuro.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "featured": false
+    },
+    {
       "slug": "defensa-de-sospechoso-de-apunalar-a-primo-dormido-pide-excluir-testimonios-de-testigos-clave-del-doble-homicidio",
       "title": "Defensa de sospechoso de apuñalar a primo dormido pide excluir testimonios de testigos clave del doble homicidio",
       "category": "Costa Rica",
@@ -2135,12 +2148,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión busca actualizar los reglamentos institucionales existentes para su efectividad.\n• Es un esfuerzo del Oficina de Planificación Institucional para mejorar procesos.\n• Se han establecido fechas clave para la creación y revisión de documentos.\n• La última modificación de estos reglamentos se realizó a finales de 2026.\n• Es fundamental para la organización garantizar el cumplimiento de procedimientos.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica busca actualizar reglamentos que rigen en la Oficina de Planificación Institucional.\n• Esta iniciativa está dirigido a mejorar los procedimientos internos de la institución.\n• Los reglamentos son fundamentales para el correcto funcionamiento de la OPI y sus objetivos.\n• La última modificación se realizó en septiembre de 2026 con énfasis en la eficiencia.\n• El proyecto se inició en mayo de 2026 buscando mejores prácticas de gestión institucional.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión de reglamentos para optimizar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para mejorar la gestión institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2461,11 +2474,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebra la Navidad con el encendido de su árbol y un pesebre tradicional en su campus.\n• Familias de todas las edades disfrutan del ambiente festivo y un concierto lleno de villancicos.\n• La rectora del TEC destaca la unión y el significado de esta celebración en su mensaje.\n• Actividades como esta promueven la convivencia familiar y el espíritu navideño en la comunidad.\n• Senderos, una agrupación con más de 35 años, ofreció un concierto especial para la ocasión.",
+      "bullets_20s": "• El Tecnológico de Costa Rica dio inicio a sus celebraciones navideñas con un acto especial.\n• Familias y niños se reunieron para disfrutar del encendido del árbol y el pesebre.\n• La rectora destacó la unión generacional y la esperanza para el próximo año.\n• La actividad fomentó la convivencia y el espíritu festivo entre la comunidad.\n• El concierto ofrecido por Senderos llenó de música el ambiente navideño del TEC.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebración navideña en el TEC con luces y música para la comunidad.",
+      "teaser": "Lo clave en 20 segundos: Celebración navideña en el TEC, un evento familiar lleno de música y unión comunitaria.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2929,11 +2942,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC enseña a municipalidades de Cartago a incorporar la perspectiva de género en proyectos sociales.\n• Los talleres capacitaron a funcionarios de diversas áreas en la planificación de proyectos inclusivos.\n• La vicealcaldesa de Paraíso destaca la importancia de romper la inercia en la administración pública.\n• La metodología incluye dinámicas grupales y estudios de caso para un aprendizaje activo.\n• El enfoque busca atender las necesidades de todos los grupos, sin favorecer a uno sobre otro.\n• El programa forma parte de un esfuerzo por cumplir con los Objetivos de Desarrollo Sostenible.\n• Los participantes elaboraron proyectos a partir de problemas reales en sus comunidades.\n• La guía didáctica resultante busca facilitar la aplicación de los conocimientos adquiridos.\n• El TEC planea convertir los talleres en un foro permanente para el intercambio de buenas prácticas.\n• La participación de mujeres en proyectos de infraestructura es esencial para una planificación equitativa.",
+      "bullets_20s": "• El TEC ha capacitado a funcionarios municipales para integrar la perspectiva de género en sus proyectos sociales.\n• La colaboración entre ingenieros y áreas sociales busca atender las necesidades de diversos sectores poblacionales.\n• Los talleres impartidos han promovido la inclusión de diferentes grupos en la planificación municipal.\n• Municipalidades como Paraíso han tenido a su personal más activo en el proceso de toma de decisiones.\n• Se han creado guías didácticas para facilitar la formulación de proyectos inclusivos en los gobiernos locales.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita municipalidades en la integración de la perspectiva de género en su planificación.",
+      "teaser": "Lo clave en 20 segundos: El TEC capacita municipalidades en Cartago sobre perspectiva de género en proyectos sociales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150554,11 +150567,10 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-09T18:45:26.269Z",
-  "total": 11581,
-  "removed_soccer_news_count": 1763,
+  "generated_at": "2026-12-09T19:45:27.331Z",
+  "total": 11582,
+  "removed_soccer_news_count": 1762,
   "removed_soccer_news_titles": [
-    "Anthony Porras recibe premio de goleador como Marcel Hernández o Ronaldo Cisneros: ‘Uno también tiene algo que dar en la cancha’",
     "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido",
     "Resumen de la Champions: Raphinha da el liderato al Barça, PSG salva el invicto y Bayern se estrella",
     "Legionario de Costa Rica y seleccionado nacional sorprende a su club con solicitud de salida",
@@ -150607,6 +150619,7 @@
     "Manchester United sufre nuevo desastre en estreno de Pochettino en Old Trafford",
     "El Bayern Múnich confirma su mal momento con un empate sin goles en la Bundesliga",
     "Marcelo Pereira, el escritor brasileño que sueña con asesorar a ‘La Sele’ y conocer Costa Rica",
-    "Palmeiras-Estudiantes disputan este sábado la Copa Libertadores: hora y canal para ver la final"
+    "Palmeiras-Estudiantes disputan este sábado la Copa Libertadores: hora y canal para ver la final",
+    "El Inter Miami de Messi cayó eliminado en la primera ronda de playoffs de la MLS"
   ]
 }
