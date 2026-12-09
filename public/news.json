@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "corte-de-luz-de-jasec-afectara-zona-de-cartago-este-miercoles-9-de-noviembre",
+      "title": "Corte de luz de Jasec afectará zona de Cartago este miércoles 9 de noviembre",
+      "category": "Costa Rica",
+      "bullets_20s": "• El corte de luz programado afectará varias comunidades en Cartago este miércoles 9 de diciembre.\n• Jasec informó sobre la suspensión del servicio y las zonas específicas afectadas por el corte.\n• Los horarios de la suspensión están establecidos para minimizar inconvenientes a los usuarios.\n• La Junta Administrativa busca mantener la calidad del servicio eléctrico en Cartago y sus alrededores.\n• Se recomienda a los usuarios tomar precauciones y planificar actividades para evitar inconvenientes.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/corte-de-luz-de-jasec-afectara-zona-de-cartago/ZYJ2Y4XX3ND4LPC3GLVH6HRG3E/story/",
+      "publish_date": "2026-12-09T13:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Corte de luz programado en Cartago afecta a diversas comunidades el 9 de diciembre.",
+      "image_url": "https://www.nacion.com/resizer/v2/2HLJQH6YOVDDTIKXQTI6CHTY74.jpg?auth=14d3266c423547522db89801ca98204e6de93605c53f3cca2b54ee8baba9da9f&smart=true&width=3000&height=2000",
+      "description": "La Junta Administrativa del Servicio Eléctrico de Cartago (Jasec) programó una suspensión del servicio eléctrico para este miércoles 9 de diciembre. Conozca la zona afectada y los horarios previstos.",
+      "featured": false
+    },
+    {
+      "slug": "madrugada-tragica-en-hatillo-vehiculo-volco-y-tres-ocupantes-murieron",
+      "title": "Madrugada trágica en Hatillo: vehículo volcó y tres ocupantes murieron",
+      "category": "Costa Rica",
+      "bullets_20s": "• El accidente ocurrió en la madrugada en la Circunvalación de Hatillo.\n• El vuelco del vehículo dejó tres ocupantes fallecidos en el lugar del incidente.\n• Las autoridades están investigando las causas del accidente trágico.\n• Los testigos reportaron un fuerte estruendo al momento del volcamiento.\n• Se espera que se realicen revisiones de seguridad en la carretera tras este caso.",
+      "source_name": "Juan Fernando Lara Salas",
+      "source_url": "https://www.nacion.com/sucesos/madrugada-tragica-en-hatillo-vehiculo-volco-y-tres/GZSFTI6ZBZCK5CQHCZSHZKZPSA/story/",
+      "publish_date": "2026-12-09T12:48:41.000Z",
+      "teaser": "Lo clave en 20 segundos: un vuelco en Hatillo dejó tres muertos en accidente trágico.",
+      "image_url": "https://www.nacion.com/resizer/v2/DKHLNQNRING35FEHWD2RZMH6ZE.jpeg?auth=48f4f54b7f4ed6a8d34aba60cadfd640aa126d80f59f40e69c7a62ca828e6a70&smart=true&width=837&height=431",
+      "description": "Accidente en Hatillo: vuelco en la Circunvalación deja tres hombres muertos.",
+      "featured": false
+    },
+    {
       "slug": "cortes-de-luz-de-la-cnfl-impactaran-san-jose-este-miercoles-revise-si-su-local-o-comunidad-sera-afectada",
       "title": "Cortes de luz de la CNFL impactarán San José este miércoles: revise si su local o comunidad será afectada",
       "category": "Costa Rica",
@@ -43,11 +69,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC anunciará los mejores 30 puntajes de admisión el 15 de diciembre a las 10 a.m.\n• El evento se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• La actividad será transmitida en vivo por las redes sociales oficiales del TEC.\n• Estudiantes interesados podrán seguir la transmisión desde Facebook y Youtube.\n• Este anuncio es esperado por muchos estudiantes que buscan ingresar al Tecnológico.",
+      "bullets_20s": "• El TEC anunciará los 30 mejores puntajes del proceso de Admisión 2027 este diciembre.\n• La transmisión será a través de sus redes oficiales en Facebook y Youtube.\n• El evento se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• Los estudiantes esperan ansiosos los resultados del proceso de admisión.\n• Este evento se convierte en un hito importante en la educación costarricense.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de mejores puntajes en el TEC el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC revelará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/resultados-primeros-promedios-examen-admision-tec-2025-2026-02_12_2025_paquesada-51.jpg",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -466,19 +492,6 @@
       "teaser": "Lo clave en 20 segundos: Cursos gratuitos del INA en San José comenzarán pronto, ¡entérate de cómo inscribirte!",
       "image_url": "https://www.nacion.com/resizer/v2/JRT6B3W2TBEZNJGUNTWHFDQJ7Y.jpg?auth=70a4c15e63efc5d2a90521359a9f9469ab425181ba57353bf14905de7462b9fc&smart=true&width=6000&height=4000",
       "description": "Conozca los requisitos, horarios y fechas de matrícula en línea y presencial para los cursos del Instituto Nacional de Aprendizaje (INA).",
-      "featured": false
-    },
-    {
-      "slug": "corte-de-luz-de-jasec-afectara-zona-de-cartago-este-miercoles-9-de-noviembre",
-      "title": "Corte de luz de Jasec afectará zona de Cartago este miércoles 9 de noviembre",
-      "category": "Costa Rica",
-      "bullets_20s": "• El corte de luz afectará a una sección de Cartago desde la mañana hasta la tarde.\n• Se espera que el suministro se reanude en horas de la tarde según Jasec.\n• Los usuarios deben tomar precauciones con sus aparatos eléctricos durante el corte.\n• La comunicación se ha realizado a través de medios oficiales anunciando este corte.\n• Es importante estar atentos a nuevas actualizaciones sobre el servicio eléctrico.",
-      "source_name": "Marianela Arias Vilchez",
-      "source_url": "https://www.nacion.com/el-pais/corte-de-luz-de-jasec-afectara-zona-de-cartago/ZYJ2Y4XX3ND4LPC3GLVH6HRG3E/story/",
-      "publish_date": "2026-12-07T21:35:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Corte programado de luz en Cartago, zona afectada y horarios.",
-      "image_url": "https://www.nacion.com/resizer/v2/2HLJQH6YOVDDTIKXQTI6CHTY74.jpg?auth=14d3266c423547522db89801ca98204e6de93605c53f3cca2b54ee8baba9da9f&smart=true&width=3000&height=2000",
-      "description": "La Junta Administrativa del Servicio Eléctrico de Cartago (Jasec) programó una suspensión del servicio eléctrico para este miércoles 9 de diciembre.",
       "featured": false
     },
     {
@@ -1668,11 +1681,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó su investigación en la Universidad de Kioto, Japón, como parte de su graduación.\n• Trabajó con el Heliotron J, un dispositivo experimental que estudia la fusión nuclear utilizando campos magnéticos.\n• La fusión nuclear presenta ventajas como bajas emisiones de carbono y menor producción de residuos radiactivos.\n• Rishor realizó análisis computacionales de datos del plasma para entender las oscilaciones en el dispositivo.\n• Su trabajo busca contribuir a sistemas más estables y eficientes en el confinamiento magnético del plasma.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón.\n• Su trabajo se centra en la fusión nuclear, una importante fuente de energía futura.\n• El estudiante colabora con el Laboratorio de Plasmas del TEC en esta investigación.\n• La fusión nuclear presenta bajas emisiones y menos residuos radiactivos que la fisión.\n• Investigaciones en este campo son cruciales para el futuro energético de la humanidad.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, buscando soluciones energéticas sostenibles.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón para un futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -2019,11 +2032,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca actualizar los reglamentos generales para adaptarse a nuevas normativas.\n• Se considera la experiencia acumulada en la Oficina de Planificación Institucional en estos procesos.\n• El manual tiene como propósito facilitar el cumplimiento de las regulaciones establecidas.\n• Revisión fue realizada por un equipo especializado en reglamentos y procedimientos institucionales.\n• Se establece un cronograma para la implementación de las nuevas directrices revisadas.",
+      "bullets_20s": "• La revisión técnica busca modernizar los reglamentos generales y específicos de la institución.\n• Se realizó por la Oficina de Planificación Institucional para mejorar procesos internos.\n• Manuales y procedimientos actualizados son clave para una mejor gestión institucional.\n• La fecha inicial de creación fue en mayo de 2026, por el equipo de OPI.\n• La última modificación fue en septiembre de 2026, evidenciando un proceso constante.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos busca actualización y cumplimiento efectivo.",
+      "teaser": "Lo clave en 20 segundos: Modernización de regulaciones en la institución educativa.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2344,11 +2357,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebró con un evento lleno de música y alegría en diciembre.\n• Familias y niños se unieron para dar la bienvenida a la época navideña.\n• El encendido del árbol y pesebre fue un momento emotivo en la celebración.\n• La rectora destacó la unión generacional y la esperanza hacia el nuevo año.\n• El concierto 'Hoy es Navidad' llenó el ambiente de espíritu festivo y villancicos.",
+      "bullets_20s": "• El TEC inauguró oficialmente las celebraciones navideñas con un gran evento comunitario en su campus.\n• Familias de diversas generaciones se unieron para disfrutar del encendido del árbol y pesebre.\n• El concierto 'Hoy es Navidad' fue parte integral de la apertura de la temporada festiva.\n• La rectora María Estrada Sánchez destacó la unión y esperanza en su mensaje navideño.\n• La actividad busca promover las tradiciones navideñas y fortalecer la comunidad del TEC.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con música, alegría y comunidad.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con luces, música y la comunidad unida.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -2812,11 +2825,11 @@
       "slug": "ingenieros-y-area-social-ya-planifican-juntos-tec-lleva-la-perspectiva-de-genero-a-municipalidades-de-cartago",
       "title": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC está capacitando a personal municipal en la incorporación de la perspectiva de género en proyectos sociales.\n• La iniciativa incluye talleres donde participan tanto ingenieros como especialistas en áreas sociales y de género.\n• El taller en Paraíso evidenció el compromiso creciente hacia una administración municipal más inclusiva.\n• Diversas municipalidades como Oreamuno y Turrialba también reciben capacitación en enfoques de género.\n• La metodología de los talleres incluye dinámicas grupales y análisis de casos para mejorar aprendizajes.",
+      "bullets_20s": "• El TEC capacitó a personal municipal en Cartago para abordar la perspectiva de género en proyectos.\n• Las municipalidades de El Guarco, Oreamuno y Paraíso participaron activamente en el taller.\n• Se realizaron cinco talleres con una notable participación de funcionarios municipales y lideresas.\n• La inclusión y planificación de género son ejes transversales en la administración pública actual.\n• Las capacitaciones se basaron en la formulación de proyectos sociales más inclusivos y efectivos.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/ingenieros-area-social-ya-planifican-juntos-tec-lleva-perspectiva-genero-municipalidades-cartago",
       "publish_date": "2026-12-02T21:34:15.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC capacita a municipalidades de Cartago en perspectiva de género para proyectos sociales.",
+      "teaser": "Lo clave en 20 segundos: TEC promueve la perspectiva de género en municipalidades de Cartago.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/paraiso_taller_editada.jpg",
       "description": "Ingenieros y área social ya planifican juntos: TEC lleva la perspectiva de género a municipalidades de Cartago",
       "featured": false
@@ -150437,8 +150450,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-09T12:45:27.577Z",
-  "total": 11572,
+  "generated_at": "2026-12-09T13:45:26.921Z",
+  "total": 11573,
   "removed_soccer_news_count": 1762,
   "removed_soccer_news_titles": [
     "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido",
