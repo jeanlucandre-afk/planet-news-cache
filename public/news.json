@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "empuje-frio-numero-n-6-provoca-fuertes-rafagas-y-activa-llamado-de-precaucion-en-dos-regiones-de-costa-rica",
+      "title": "Empuje frío número N.° 6  provoca fuertes ráfagas y activa llamado de precaución en dos regiones de Costa Rica",
+      "category": "Costa Rica",
+      "bullets_20s": "• El empuje frío N.° 6 afecta principalmente a dos regiones del país.\n• Las ráfagas podrían superar los 60 kilómetros por hora en ciertas áreas.\n• Se recomienda a la población tomar medidas de precaución ante posibles daños.\n• Las condiciones ventosas están acompañadas de lluvias significativas.\n• El Instituto Meteorológico Nacional mantendrá monitoreo constante de la situación.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/sucesos/empuje-frio-numero-n-6-provoca-fuertes-rafagas-y/US6YKFSCGZFDRFC7UJKI7K326Q/story/",
+      "publish_date": "2026-12-10T17:55:13.000Z",
+      "teaser": "Lo clave en 20 segundos: un nuevo empuje frío impacta regiones, precaucionado a la población.",
+      "image_url": "https://www.nacion.com/resizer/v2/JUFTKWTX2BCJLDWG24BD7VC7UI.JPG?auth=63efdd84c0db8f32c020882e87656c00978d012994a06503090530f42353a124&smart=true&width=3916&height=2611",
+      "description": "El Instituto Meteorológico Nacional advierte sobre fuertes ráfagas en dos zonas del país debido al ingreso del  empuje frío N.° 6.",
+      "featured": false
+    },
+    {
+      "slug": "oij-identifica-a-fallecida-en-triple-homicidio-en-san-pedro-es-cunada-de-una-regidora-y-madre-de-una-nina-de-4-anos",
+      "title": "OIJ identifica a fallecida en triple homicidio en San Pedro; es cuñada de una regidora y madre de una niña de 4 años",
+      "category": "Costa Rica",
+      "bullets_20s": "• La violencia en San Pedro ha sorprendido a la comunidad y las autoridades están investigando el caso.\n• La mujer fallecida deja atrás a una niña de solo cuatro años, lo que genera gran controversia.\n• El OIJ ha intensificado su trabajo en la investigación para dar con los responsables del crimen.\n• Triple homicidio aumenta la preocupación sobre la seguridad pública en la zona metropolitana.\n• La comunidad exige respuestas rápidas y justicia tras el trágico suceso ocurrido en Los Yoses.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/oij-identifica-a-fallecida-en-triple-homicidio-en/NC7TSPI3VJHOLMLSQNGDABRCZ4/story/",
+      "publish_date": "2026-12-10T17:24:53.000Z",
+      "teaser": "Lo clave en 20 segundos: OIJ confirma identidad de víctima en trágico homicidio que sacude San Pedro.",
+      "image_url": "https://www.nacion.com/resizer/v2/HR26TBALRVBHBEC4AMOMOQNVEQ.png?auth=e56ccbd63922bce869325b86cd005327a0e5aafc0bfd5d72234d68f057ad6c67&smart=true&width=1498&height=1286",
+      "description": "El OIJ confirmó la identidad de una de las víctimas del triple homicidio ocurrido en Los Yoses, San Pedro de Montes de Oca. La mujer tenía 26 años.",
+      "featured": false
+    },
+    {
       "slug": "triple-homicidio-en-san-pedro-investigan-posible-vinculo-de-los-sospechosos-con-robo-e-incendio-de-un-automovil-en-tibas",
       "title": "Triple homicidio en San Pedro: investigan posible vínculo de los sospechosos con robo e incendio de un automóvil en Tibás",
       "category": "Costa Rica",
@@ -141,6 +167,19 @@
       "teaser": "Lo clave en 20 segundos: Aumento de desacatos a la Sala Constitucional preocupan a expertos en Costa Rica.",
       "image_url": "https://www.nacion.com/resizer/v2/IY3T2YD2MVC2ZEUXA6U2A6AR5M.jpg?auth=8e6b9086c4bc72632864eba74d9546da3fec1269f9219ce21bb0a20bbacfc5c4&smart=true&width=4963&height=3171",
       "description": "Costa Rica cerrará el 2026 con más desacatos a sentencias de la Sala Constitucional que en cualquier otro año desde 2018.",
+      "featured": false
+    },
+    {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes del programa de Matemática para la Enseñanza Media.\n• Este programa busca elevar la calidad de la enseñanza matemática en escuelas secundarias del país.\n• Se reconoce a los estudiantes que aprobaron cursos de nivel universitario durante el ciclo lectivo.\n• El proyecto permite convalidar créditos en universidades públicas a los graduados de secundaria.\n• La ceremonia destacó la importancia del compromiso de familias y docentes en este proceso educativo.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-10T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes se graduaron en matemáticas por el TEC, facilitando su camino hacia la universidad.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -472,11 +511,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El 15 de diciembre, el TEC dará a conocer los mejores puntajes en su proceso de admisión.\n• La ceremonia se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• Se anunciarán los 30 mejores puntajes del proceso de Admisión 2027 en este evento.\n• La transmisión se realizará a través de las plataformas oficiales del TEC en Facebook.\n• Los estudiantes interesados pueden ver el evento en vivo para obtener información importante.",
+      "bullets_20s": "• El TEC anunciará los 30 mejores puntajes del proceso de Admisión 2027.\n• El evento se realizará el martes 15 de diciembre a las 10 a.m.\n• Tendrá lugar en el auditorio del Centro de las Artes, Campus Central.\n• La actividad será transmitida en vivo por Facebook y Youtube del TEC.\n• Se espera una gran participación de estudiantes interesados en el ingreso.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
-      "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
+      "publish_date": "2026-12-09T04:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: El TEC revelará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2055,6 +2094,19 @@
       "featured": false
     },
     {
+      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
+      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos investiga sobre fusión nuclear, una clave energética para el futuro de la humanidad.\n• La pasantía se realizó en la Universidad de Kioto, reconocido centro de investigación en Japón.\n• Utiliza el Heliotron J para estudiar el comportamiento del plasma en altas temperaturas y campos magnéticos.\n• Su trabajo podría contribuir a hacer de la fusión nuclear una alternativa viable de energía limpia.\n• La investigación fue motivada por la complejidad del plasma, considerado el cuarto estado de la materia.",
+      "source_name": "igrajales",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
+      "publish_date": "2026-12-04T19:29:53.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, futura energía limpia.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
+      "featured": false
+    },
+    {
       "slug": "esta-fue-la-noche-en-que-cartago-fue-tomado-la-policia-se-retiro-y-se-dieron-inenarrables-escenas-de-salvajismo",
       "title": "Esta fue la noche en que Cartago fue tomado, la policía se retiró y se dieron ‘inenarrables escenas de salvajismo’",
       "category": "Costa Rica",
@@ -2328,19 +2380,6 @@
       "featured": false
     },
     {
-      "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
-      "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga en el área de fusión nuclear en la Universidad de Kioto, Japón.\n• El estudiante del TEC realiza su pasantía como parte de su trabajo final de graduación.\n• El Heliotron J es un dispositivo que confina plasma a altas temperaturas para estudiar fenómenos de fusión.\n• La fusión nuclear podría ser una alternativa energética con menores emisiones de carbono y residuos nucleares.\n• Rishor Villalobos realiza análisis computacionales para entender inestabilidades en el plasma.",
-      "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
-      "publish_date": "2026-12-04T00:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "featured": false
-    },
-    {
       "slug": "defensa-de-sospechoso-de-apunalar-a-primo-dormido-pide-excluir-testimonios-de-testigos-clave-del-doble-homicidio",
       "title": "Defensa de sospechoso de apuñalar a primo dormido pide excluir testimonios de testigos clave del doble homicidio",
       "category": "Costa Rica",
@@ -2409,11 +2448,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Ciencia",
-      "bullets_20s": "• La revisión técnica busca actualizar los reglamentos para mejorar procedimientos académicos.\n• Creación y revisiones se manejan por la Oficina de Planificación Institucional.\n• Manuales y procedimientos se actualizan periódicamente para reflejar cambios necesarios.\n• La última modificación fue realizada en septiembre de 2026, asegurando su actualidad.\n• Este proceso es clave para mantener estándares altos en la educación superior.",
+      "bullets_20s": "• Se estará revisando los reglamentos generales y específicos de la institución educativa.\n• Esto busca una actualización y una mejor práctica de los manuales y procedimientos.\n• La revisión técnica podrá influir en diversas áreas administrativas y académicas.\n• Se esperan cambios significativos en la forma de implementación de los reglamentos.\n• La Oficina de Planificación Institucional será la responsable de estas modificaciones.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Actualización de reglamentos para mejorar procesos académicos.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar prácticas institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -2734,11 +2773,11 @@
       "slug": "la-magia-de-la-navidad-lleno-de-luz-el-campus-central-del-tec",
       "title": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebró la Navidad con el tradicional encendido del árbol y pesebre.\n• Familias y niños disfrutaron de un concierto navideño en el Campus Central.\n• La ingeniera María Estrada destacó la importancia de la unión generacional en su mensaje.\n• Participantes resaltaron el valor simbólico de la actividad en comunidad.\n• El evento reunió a personas de todas las edades para celebrar juntos estas fechas.",
+      "bullets_20s": "• El TEC encendió su árbol de Navidad y pesebre con alegría y música en el Campus Central.\n• Familias y niños disfrutaron de un concierto navideño para dar la bienvenida a la Navidad.\n• La rectoría del TEC destacó la unión y buenos deseos para el cierre del año en su mensaje.\n• Las tradiciones navideñas fueron celebradas en un ambiente familiar y lleno de tranquilidad.\n• Senderos, agrupación musical, ofreció un repertorio de villancicos que llenó de alegría la tarde.",
       "source_name": "tkguzman",
       "source_url": "http://www.tec.ac.cr/magia-navidad-lleno-luz-campus-central-tec",
       "publish_date": "2026-12-03T14:08:50.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC dio la bienvenida a la Navidad con luz y música en su Campus Central.",
+      "teaser": "Lo clave en 20 segundos: El TEC celebró la Navidad con música y unión familiar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/arbol-navidad_concierto-navideno-2026_rcascante-06.jpg",
       "description": "La magia de la Navidad llenó de luz el Campus Central del TEC",
       "featured": false
@@ -150827,8 +150866,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-10T17:45:30.408Z",
-  "total": 11602,
+  "generated_at": "2026-12-10T18:45:26.898Z",
+  "total": 11605,
   "removed_soccer_news_count": 1763,
   "removed_soccer_news_titles": [
     "Palmeiras vence al Toluca y avanza a la semifinal de la Copa Intercontinental",
