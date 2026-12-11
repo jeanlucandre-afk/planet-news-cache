@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "erp-sap-dejan-a-la-ccss-sin-datos-confiables-sobre-inventario-de-medicamentos-y-con-ajustes-por-126-billones-segun-contr",
+      "title": "ERP-SAP dejan a la CCSS sin datos confiables sobre inventario de medicamentos y con ajustes por ¢1,26 billones, según Contraloría",
+      "category": "Costa Rica",
+      "bullets_20s": "• La Contraloría alerta sobre problemas serios en la gestión de inventarios de la CCSS.\n• El ERP implementado generó confusión en los registros de los medicamentos en la institución.\n• Se reportaron importantes ajustes contables que afectan el manejo de recursos económicos.\n• Cerca de 407.837 recetas de medicamentos no fueron debidamente registradas por el sistema.\n• La falta de datos confiables puede impactar negativamente la salud pública en el país.",
+      "source_name": "Óscar Rodríguez",
+      "source_url": "https://www.nacion.com/economia/erp-sap-dejan-a-la-ccss-sin-datos-confiables-sobre/G7W72OBKXZD5ZMJ4BZVVGMAQPY/story/",
+      "publish_date": "2026-12-11T16:21:25.000Z",
+      "teaser": "Lo clave en 20 segundos: La Contraloría advierte sobre fallas en el sistema ERP de la CCSS.",
+      "image_url": "https://www.nacion.com/resizer/v2/2QNTCHRNLRHWRGKK4JFCYIWGKQ.JPG?auth=a9e5b882aba1bf8ded639225922f223b070ea0c4e59d7cba374b6d523c5de8c4&smart=true&width=2491&height=1829",
+      "description": "La Contraloría General de la República advirtió sobre deficiencias en el control de medicamentos de la CCSS tras la entrada en operación del ERP. El informe detalla ajustes contables por ¢1,26 billones y 407.837 recetas sin registrar.",
+      "featured": false
+    },
+    {
       "slug": "hace-50-anos-fuerte-temporal-provoco-derrumbes-en-la-via-ferrea-e-inundaciones-en-turrialba-y-juan-vinas",
       "title": "Hace 50 años: fuerte temporal provocó derrumbes en la vía férrea e inundaciones en Turrialba y Juan Viñas",
       "category": "Costa Rica",
@@ -508,19 +521,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebra la graduación de 102 estudiantes en el programa Matem-TEC.\n• Este programa busca mejorar la enseñanza matemática en colegios de secundaria en el país.\n• Los graduados obtuvieron créditos que pueden convalidar en universidades estatales.\n• Se impartieron cursos de Precálculo y Cálculo como parte de la formación académica.\n• El programa ha tenido un impacto positivo en jóvenes de diversas regiones del país.\n• Matem-TEC se creó para fortalecer la preparación matemática de los estudiantes.\n• Los graduados ahora poseen habilidades vitales para su futuro académico y profesional.\n• La ceremonia de graduación destacó el compromiso de docentes y administradores.\n• El programa fomenta la disciplina y responsabilidad en el estudio de matemáticas.\n• Los estudiantes celebran un avance significativo en su educación preuniversitaria.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 jóvenes se gradúan del TEC, mejorando su educación matemática para un futuro brillante.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -846,14 +846,27 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC graduó a 102 estudiantes en su programa de matemática, fortaleciendo la educación secundaria.\n• De los graduados, 61 completaron Precálculo y 41 finalizaron Cálculo, avanzando en su formación.\n• El proyecto Matem-TEC busca mejorar la preparación matemática de los estudiantes de secundaria.\n• Se destaca la ampliación territorial del programa, abarcando varias regiones del país.\n• Los estudiantes ya pueden convalidar créditos en universidades públicas tras graduarse.\n• La iniciativa promueve el desarrollo de hábitos de estudio y disciplina entre los jóvenes.\n• El programa busca equiparar el nivel educativo y preparar a jóvenes para la educación superior.\n• Docentes y familias juegan un importante papel en el éxito de estos estudiantes graduados.\n• La graduación es vista como un puente hacia la educación universitaria para los estudiantes.\n• Las experiencias y el crecimiento personal son valores clave de este proceso educativo.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 colegiales se graduaron en el TEC, un avance notable en su formación matemática.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica revelará los mejores puntajes el 15 de diciembre de 2026.\n• El evento se realizará a las 10 a.m. en el auditorio del Centro de las Artes.\n• Los mejores 30 puntajes del proceso de admisión serán anunciados durante esta actividad.\n• El TEC transmitirá la ceremonia en sus plataformas oficiales como Facebook y Youtube.\n• Este evento es esperado por muchos estudiantes que desean ingresar a la institución.",
+      "bullets_20s": "• El Tecnológico de Costa Rica anunciará los mejores 30 puntajes este mes.\n• El anuncio se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• La actividad tendrá lugar en el auditorio del Centro de las Artes.\n• Se podrá seguir el evento en vivo a través de Facebook y Youtube del TEC.\n• Este proceso de admisión es clave para futuros estudiantes en la institución.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC revelará los mejores puntajes de admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC revela los mejores puntajes de admisión el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2435,11 +2448,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, enfocándose en fusión nuclear.\n• La fusión nuclear busca ser una alternativa energética con bajas emisiones de carbono y menos residuos.\n• El estudiante trabajó con un dispositivo llamado Heliotron J, relacionado con el confinamiento de plasma.\n• Sus análisis usan programación para comprender oscilaciones en el plasma que pueden afectar la fusión.\n• La investigación busca lograr sistemas de fusión nuclear más eficientes y estables para el futuro.\n• La calidad de su trabajo le permitirá publicar en la revista Nuclear Fusion, de gran prestigio internacional.\n• El TEC fomenta la colaboración internacional, brindando oportunidades únicas a sus estudiantes.\n• La experiencia en Japón evidencia la importancia de vincularse con centros de investigación de renombre.\n• Rishor Villalobos es parte de un esfuerzo científico costarricense que busca soluciones energéticas sostenibles.\n• La fusión nuclear se presenta como una de las grandes apuestas del siglo XXI para la energía.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó pasantía en Japón sobre fusión nuclear, un gran desafío energético del futuro.\n• Estudió el comportamiento del plasma, el cuarto estado de la materia, en el dispositivo Heliotron J.\n• Su investigación busca entender oscilaciones que afectan el rendimiento en sistemas de fusión nuclear.\n• La fusión nuclear tiene potencial para generar energía con bajas emisiones de carbono y residuos reducidos.\n• La publicación de sus resultados en una revista especializada representa un hito para su carrera científica.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: un estudiante del TEC investiga la fusión nuclear en Japón, buscando soluciones energéticas.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, buscando transformar el futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -2786,11 +2799,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• Revisión técnica de reglamentos es fundamental para la mejora de procesos en la institución educativa.\n• La Oficina de Planificación Institucional se encarga de la creación y modificación de estos reglamentos.\n• Se realizaron revisiones en mayo y septiembre de 2026 para garantizar su efectividad.\n• El proceso de actualización asegura que los reglamentos estén al día con las mejores prácticas.\n• Los manuales y procedimientos son clave para el funcionamiento interno de la organización.",
+      "bullets_20s": "• La revisión técnica busca mejorar reglamentos en la Oficina de Planificación Institucional.\n• Se enfoca en la creación y modificación de manuales y procedimientos regidos por OPI.\n• Esto ocurre en el contexto de la educación superior en Costa Rica.\n• La última revisión se realizó en septiembre de 2026 para actualizar procedimientos.\n• La implementación de nuevos protocolos incrementa la eficiencia administrativa.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos para mejorar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos en Costa Rica mejora procedimientos administrativos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151204,8 +151217,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-11T15:45:27.141Z",
-  "total": 11631,
+  "generated_at": "2026-12-11T16:45:27.869Z",
+  "total": 11632,
   "removed_soccer_news_count": 1765,
   "removed_soccer_news_titles": [
     "Sporting vs. Cartaginés: Los albinegros dominan los primeros minutos",
