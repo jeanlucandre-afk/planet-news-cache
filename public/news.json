@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "inclusion-financiera-en-costa-rica-nueve-de-cada-10-personas-con-cuentas-utilizan-pagos-digitales",
+      "title": "Inclusión financiera en Costa Rica: nueve de cada 10 personas con cuentas utilizan pagos digitales",
+      "category": "Costa Rica",
+      "bullets_20s": "• La inclusión financiera en el país refleja un aumento significativo en el uso de cuentas digitales.\n• Nueve de cada diez personas en Costa Rica realizan transacciones mediante plataformas digitales.\n• El Banco Central de Costa Rica realizó una investigación sobre el acceso financiero en la población.\n• Este avance es clave para estimular el crecimiento económico y fomentar la privacidad financiera.\n• El acceso a servicios financieros permite mejorar la calidad de vida de los costarricenses.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/economia/inclusion-financiera-en-costa-rica-nueve-de-cada/W3UBPJX7C5GIFMYO5UYBRILKUA/story/",
+      "publish_date": "2026-12-11T09:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: La mayoría de los costarricenses usa pagos digitales, un avance en inclusión financiera.",
+      "image_url": "https://www.nacion.com/resizer/v2/RSO74N7IFFF5HGP7Y5FSTCXQYE.JPG?auth=c7c835068dc014725e0dba32f7018ae0234ce074a2c3b125c75bd24fe8e0f32a&smart=true&width=3000&height=1687",
+      "description": "De acuerdo con una investigación del BCCR, 92,8% de la población costarricense de 15 años o más posee acceso al sistema financiero",
+      "featured": false
+    },
+    {
       "slug": "contraloria-senala-aumento-de-mas-de-216-millones-en-costos-y-atraso-de-tres-anos-en-proyecto-de-agua-para-guanacaste",
       "title": "Contraloría señala aumento de más de $216 millones en costos y atraso de tres años en proyecto de agua para Guanacaste",
       "category": "Costa Rica",
-      "bullets_20s": "• La Contraloría General de la República ha mostrado preocupación por el aumento en costos del proyecto.\n• El financiamiento del proyecto ha sido objeto de análisis debido a su incremento financiero significativo.\n• Este proyecto es crucial para mejorar el acceso al agua en Guanacaste, región con déficit hídrico.\n• Los atrasos en la construcción podrían afectar a miles de habitantes que dependen de esta obra.\n• Se prevé que el proyecto comience operaciones no antes del año 2031, una fecha lejana.",
+      "bullets_20s": "• La Contraloría General de la República reporta un significativo aumento en los costos del proyecto.\n• El aumento de costos se calcula en más de 216 millones de dólares hasta la fecha.\n• Se estima un atraso de tres años en la entrega del proyecto de agua en Guanacaste.\n• El proyecto es vital para solucionar el problema de abastecimiento de agua en la región.\n• Se espera que el proyecto esté operativo hasta el año 2031, según los últimos informes.",
       "source_name": "Patricia Recio",
       "source_url": "https://www.nacion.com/el-pais/contraloria-senala-aumento-de-mas-de-216-millones/QKXNG6MJWZA3HNATB25SZYRKP4/story/",
       "publish_date": "2026-12-11T08:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Aumento de costos en proyecto de agua en Guanacaste, retrasado hasta 2031.",
+      "teaser": "Lo clave en 20 segundos: la Contraloría informa sobre costos y atrasos en proyecto de agua en Guanacaste.",
       "image_url": "https://www.nacion.com/resizer/v2/VQGX7I4B6ZAZPKXJUMBTTHPTJM.JPG?auth=3e9777e996df84cecbc2b3390cec35c6445f4047228a8fbbcdadb76fb4e61831&smart=true&width=3000&height=1688",
       "description": "Proyecto clave para atender faltante de agua en Guanacaste entraría en operación hasta en el 2031",
       "featured": false
@@ -17,11 +30,11 @@
       "slug": "entra-en-costa-rica-empresa-de-panameno-que-coincidio-en-ocho-juntas-directivas-con-dos-sancionados-por-la-ofac-de-estad",
       "title": "Entra en Costa Rica empresa de panameño que coincidió en ocho juntas directivas con dos sancionados por la OFAC de Estados Unidos",
       "category": "Costa Rica",
-      "bullets_20s": "• Una empresa de Panamá ha registrado su inscripción como proveedora del Estado en Costa Rica recientemente.\n• El único accionista de esta empresa mantuvo relaciones con individuos sancionados por la OFAC en EE.UU.\n• Factores de transparencia están en discusión debido a las conexiones de la empresa con sancionados.\n• Existen preocupaciones sobre las invitaciones a contratos públicos que han recibido millonarios contratos.\n• Las relaciones de negocios entre Panamá y Costa Rica son un tema de interés nacional y regional.",
+      "bullets_20s": "• Una empresa panameña ha causado controversia en el ámbito económico costarricense por sus vínculos.\n• Sus accionistas han estado relacionados con personas sancionadas por la OFAC de Estados Unidos.\n• La empresa se registró como proveedora del Estado en agosto de este año.\n• Hasta el momento, la empresa ha recibido numerosas invitaciones para contratos públicos.\n• Las autoridades revisan los antecedentes de esta empresa para prevenir posibles irregularidades.",
       "source_name": "Natasha Cambronero, Arianna  Villalobos Solís",
       "source_url": "https://www.nacion.com/economia/entra-en-costa-rica-empresa-de-panameno-que/XDHKMKJVNNHMLPJKQMH7N3QKD4/story/",
       "publish_date": "2026-12-11T07:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Nueva empresa panameña en Costa Rica genera preocupaciones por sanciones relacionadas.",
+      "teaser": "Lo clave en 20 segundos: empresa panameña con conexiones sancionadas se establece en Costa Rica.",
       "image_url": "https://www.nacion.com/resizer/v2/4GUOY7AHLRDCNGFF74HLULML6A.png?auth=1b76bbc3bb6ab3ef73619363eb961b27bf888d0df2bf7dc341b1e7e70bfaef9d&smart=true&width=986&height=642",
       "description": "Una empresa de Panamá, cuyo único accionista coincidió en ocho juntas directivas de sociedades panameñas con los hermanos Ramón y Roberto Carretero Napolitano, quienes fueron sancionados por la OFAC de Estados Unidos, se inscribió en agosto pasado como proveedora del Estado en Costa Rica y registra decenas de invitaciones para participar en millonarios contratos públicos.",
       "featured": false
@@ -30,11 +43,11 @@
       "slug": "tarifas-de-agua-y-electricidad-de-la-esph-cambiaran-en-2027-esto-pagaran-los-hogares",
       "title": "Tarifas de agua y electricidad de la ESPH cambiarán en 2027: esto pagarán los hogares",
       "category": "Costa Rica",
-      "bullets_20s": "• Las nuevas tarifas impactarán el presupuesto familiar de los costarricenses a partir de 2027.\n• La ESPH ha justificado los aumentos en los costos de producción y operación de servicios.\n• Se espera que los hogares reciban comunicaciones sobre los cambios en sus recibos mensuales.\n• Los nuevos precios se determinarán con base en evaluaciones recientes del mercado energético.\n• Es importante estar informado sobre cómo estos cambios afectarán su consumo diario de agua.",
+      "bullets_20s": "• Las tarifas de agua potable y electricidad se ajustarán a partir de 2027 para hogares en Costa Rica.\n• Se espera que los cambios en las tarifas impacten directamente los recibos mensuales de los usuarios.\n• La ESPH ha señalado razones específicas para estos ajustes en las tarifas de servicios públicos.\n• El análisis de tarifas es fundamental para la sostenibilidad de los servicios esenciales como el agua.\n• Es importante que los hogares se preparen para estos cambios económicos y su impacto financiero.",
       "source_name": "Silvia Ureña Corrales",
       "source_url": "https://www.nacion.com/el-pais/tarifas-de-agua-y-electricidad-de-la-esph/OM3KIDC2ABCVTI4S7RD4CPXHXM/story/",
       "publish_date": "2026-12-11T04:56:58.000Z",
-      "teaser": "Lo clave en 20 segundos: Se anuncian nuevos precios para agua y electricidad en 2027, impactando a los hogares.",
+      "teaser": "Lo clave en 20 segundos: A partir de 2027, nuevas tarifas afectarán recibos de agua y electricidad en Costa Rica.",
       "image_url": "https://www.nacion.com/resizer/v2/FF2A7HLVTRD5XOR3A4RUN3UUYQ.png?auth=53a71b27f3bc44d67c24a33fb8e043fa0b64d59409dfbc0e7c701cc30b9ee514&smart=true&width=1680&height=945",
       "description": "Conozca las nuevas tarifas de agua potable y electricidad de la ESPH para 2027, cuánto podría variar su recibo mensual y cuáles son los motivos de estos ajustes.",
       "featured": false
@@ -430,6 +443,19 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes en su programa matemático este ciclo lectivo.\n• Este programa busca mejorar la enseñanza de matemáticas en la educación media costarricense.\n• Los estudiantes completaron cursos de Precálculo y Cálculo, validando créditos universitarios.\n• La ceremonia honró el esfuerzo académico y personal de los graduados del programa.\n• El director del programa destacó la importancia de la labor docente en los colegios.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-10T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes se graduaron en matemáticas del TEC, validando créditos universitarios.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -492,19 +518,6 @@
       "teaser": "Lo clave en 20 segundos: tres detenidos relacionados al Clan del Golfo podrían ser extraditados pronto.",
       "image_url": "https://www.nacion.com/resizer/v2/M3T6G35RMNDG3I4RHNPB72RPSU.jpeg?auth=bde4f4348d126de4c6e32112abff3f96f1e934203ee4070ef0b60209771ddb30&smart=true&width=1280&height=720",
       "description": "Tres de los cinco hombres detenidos el martes en Santo Domingo de Heredia y Esparza, de Puntarenas, por su presunta relación con una red ligada al Clan del Golfo, serían extraditados, según confirmó a La Nación una fuente relacionada con el caso.",
-      "featured": false
-    },
-    {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• Un total de 102 estudiantes de secundaria culminaron sus cursos de matemáticas en el TEC.\n• El programa Matem-TEC busca mejorar la preparación matemática de estudiantes en colegios.\n• 61 jóvenes completaron Precálculo y 41 finalizaron Cálculo en el reciente ciclo lectivo.\n• Este programa brinda créditos académicos convalidados en universidades públicas costarricenses.\n• Iniciativa del TEC tiene más de tres décadas apoyando la educación media en el país.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-09T23:28:00.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 graduados del programa matemático del TEC abren puertas a la universidad.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -771,11 +784,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica publica puntajes top para la Admisión 2027.\n• La entrega de resultados se realizará el 15 de diciembre, a las 10 a.m.\n• El evento se desarrollará en el auditorio del Centro de las Artes, Cartago.\n• Los mejores 30 puntajes serán destacados en esta ceremonia académica.\n• El anuncio será transmitido en vivo por Facebook y YouTube del TEC.",
+      "bullets_20s": "• El Tecnológico de Costa Rica está próximo a revelar los puntajes de admisión para el 2027.\n• La ceremonia de anuncio se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• Los mejores 30 puntajes serán destacados durante este importante evento académico.\n• Se transmitirá en vivo a través de las plataformas oficiales del TEC en redes sociales.\n• El auditorio del Centro de las Artes acogerá a los participantes y medios de comunicación.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anuncia los mejores puntajes de Admisión 2027 este 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: Se anunciarán los mejores puntajes de admisión del TEC 2027.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2357,11 +2370,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos estudia la fusión nuclear, un método prometedor para generar energía sustentable.\n• Realizó su investigación en la Universidad de Kioto, enfocado en comprender el comportamiento del plasma.\n• El plasma es complejo y se comporta como un fluido interactuando con campos electromagnéticos.\n• Su proyecto involucra análisis computacionales para estudiar oscilaciones en el Heliotron J.\n• La fusión nuclear podría ser una alternativa limpia a la energía convencional, con menos residuos.\n• El trabajo del estudiante podría ser publicado en una revista científica de renombre internacional.\n• Cooperación internacional facilita el acceso de estudiantes al talento y tecnología avanzados.\n• La investigación en fusión nuclear es clave para enfrentar necesidades energéticas futuras en el mundo.",
+      "bullets_20s": "• Un estudiante del TEC realiza pasantía científica en Japón, investigando sobre fusión nuclear y energía del futuro.\n• Kevin Rishor, estudiante de ingeniería, se centra en el comportamiento del plasma y su análisis computacional.\n• Su investigación en el Heliotron J busca comprender oscilaciones en el plasma utilizando programación con Python.\n• El trabajo destaca el potencial de la fusión nuclear como fuente de energía limpia y sostenible a futuro.\n• La colaboración internacional permitió a Rishor acceder a un entorno científico avanzado en la Universidad de Kioto.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga sobre fusión nuclear en Japón, abriendo nuevas avenidas energéticas.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón y sus implicaciones energéticas.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -2707,12 +2720,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• Se realiza una revisión técnica de reglamentos generales y específicos establecidos durante el año.\n• La Oficina de Planificación Institucional es responsable de la creación de estos manuales.\n• Las fechas de creación y modificación son relevantes para la actualización continua.\n• Se busca asegurar que los reglamentos cumplan con estándares y normativas vigentes.\n• La revisión técnica incluye sugerencias para mejorar la claridad y aplicabilidad de los reglamentos.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica busca actualizar normativas importantes en diferentes áreas institucionales.\n• La Oficina de Planificación Institucional es la encargada de este proceso de revisión.\n• Los reglamentos se actualizan para adaptarse a las necesidades contemporáneas de la institución.\n• La última modificación se realizó en septiembre de 2026, asegurando la relevancia de los documentos.\n• Es fundamental mantener los manuales y procedimientos al día para una correcta gestión.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos en la Oficina de Planificación Institucional.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para asegurar su vigencia.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151126,8 +151139,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-11T08:45:27.675Z",
-  "total": 11625,
+  "generated_at": "2026-12-11T09:45:26.235Z",
+  "total": 11626,
   "removed_soccer_news_count": 1765,
   "removed_soccer_news_titles": [
     "Sporting vs. Cartaginés: Los albinegros dominan los primeros minutos",
