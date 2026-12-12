@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "mopt-inicia-proceso-para-construir-nuevo-paso-elevado-en-el-centro-de-limon",
+      "title": "MOPT inicia proceso para construir nuevo paso elevado en el centro de Limón",
+      "category": "Costa Rica",
+      "bullets_20s": "• El nuevo paso elevado busca mejorar la movilidad en el centro de Limón, facilitando el tránsito vehicular.\n• MOPT está realizando estudios para determinar la viabilidad del proyecto antes de su ejecución.\n• Este proyecto es parte de un esfuerzo mayor para modernizar la infraestructura del país.\n• Se estima que la construcción del paso elevado tomará varios meses una vez que se inicie.\n• Limón ha enfrentado problemas de tráfico, especialmente en el área central, que este proyecto abordará.",
+      "source_name": "Patricia Recio",
+      "source_url": "https://www.nacion.com/el-pais/mopt-inicia-proceso-para-construir-nuevo-paso/VWOAUNGUG5CJTCV4QYJYNCGZOM/story/",
+      "publish_date": "2026-12-12T18:22:43.000Z",
+      "teaser": "Lo clave en 20 segundos: El MOPT avanza en la construcción de un nuevo paso elevado en Limón.",
+      "image_url": "https://www.nacion.com/resizer/v2/Q5BUG27CCVA6VKDYAEIHW4TSO4.png?auth=d03509a2fe02f61230a484e5c28906051235e3d79cdeb00f8865b3da6e39d612&smart=true&width=618&height=372",
+      "description": "El MOPT inicia estudios de factibilidad para un paso elevado en Limón, proyecto estimado en $23 millones.",
+      "featured": false
+    },
+    {
+      "slug": "papa-leon-xiv-alerta-que-la-oracion-no-sustituye-a-los-controles-ante-los-abusos-y-quien-denuncia-no-traiciona",
+      "title": "Papa León XIV alerta que ‘la oración no sustituye a los controles’ ante los abusos y ‘quien denuncia no traiciona’",
+      "category": "Mundo",
+      "bullets_20s": "• El Papa León XIV destaca la importancia de los controles en el tratamiento de abusos.\n• Aconseja no sustituir la oración por medidas eficaces y responsables ante el abuso.\n• Resalta la necesidad de apoyar a quienes temen denunciar situaciones de abuso.\n• Invita a mantener el diálogo abierto con aquellos más necesitados y vulnerables.\n• Critica la cultura del silencio y la omisión frente a los abusos en diversas comunidades.",
+      "source_name": "Europa Press",
+      "source_url": "https://www.nacion.com/el-mundo/papa-leon-xiv-alerta-que-la-oracion-no-sustituye-a/ACHP7CUCC5DJJAD4YXC5DKOUCY/story/",
+      "publish_date": "2026-12-12T18:13:28.000Z",
+      "teaser": "Lo clave en 20 segundos: El Papa subraya la necesidad de controles frente a situaciones de abuso.",
+      "image_url": "https://www.nacion.com/resizer/v2/OGZKYTUXSFBWLDTLWWJXVHLAFM.jpg?auth=784462af420ae70df086c85aee43fdca3db47faec28120fbfc8f51338aadbb66&smart=true&width=1200&height=770",
+      "description": "León XIV pidió mantener ‘la puerta abierta’ para acompañar especialmente a las personas ‘más expuestas’ a los abusos, quienes temen alzar su voz o dependen de quienes las han sometido a diversos atropellos o maltratos.",
+      "featured": false
+    },
+    {
       "slug": "noemy-lara-la-mujer-indigena-que-se-graduo-de-la-ucr-a-los-40-anos-para-estudiar-no-hay-edad",
       "title": "Noemy Lara, la mujer indígena que se graduó de la UCR a los 40 años: ‘Para estudiar no hay edad’",
       "category": "Costa Rica",
@@ -937,6 +963,19 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebra la graduación de 102 estudiantes en programas matemáticos dirigidos a colegios.\n• Los estudiantes completaron cursos de Precálculo y Cálculo, convalidados en universidades públicas.\n• El programa Matem-TEC busca mejorar la formación matemática en colegios de Costa Rica.\n• Estudiantes de diversas provincias participaron en esta edición del programa educativo.\n• La iniciativa fomenta hábitos de estudio y disciplina entre jóvenes de secundaria.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T23:28:00.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 jóvenes graduados en matemáticas del TEC cierran una etapa clave en su formación.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "eugenia-zamora-los-21-anos-de-la-primera-mujer-en-presidir-el-tse-y-los-procesos-electorales-que-marcaron-su-trayectoria",
       "title": "Eugenia Zamora: los 21 años de la primera mujer en presidir el TSE y los procesos electorales que marcaron su trayectoria",
       "category": "Costa Rica",
@@ -1197,27 +1236,14 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebra la graduación de 102 estudiantes de secundaria con cursos universitarios.\n• Dos cursos, Precálculo y Cálculo, fueron aprobados por los graduados para avanzar en sus estudios.\n• El programa busca mejorar la enseñanza de matemáticas en educación media en Costa Rica.\n• La certificación permite que los estudiantes convaliden créditos en universidades públicas.\n• La iniciativa fomenta hábitos de estudio y análisis en jóvenes de diversas regiones.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-09T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: TEC gradúa a 102 estudiantes en programa de matemáticas universitarias.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC revelará los 30 mejores puntajes del proceso de Admisión 2027 en diciembre.\n• La ceremonia será en el auditorio del Centro de las Artes en Cartago, Costa Rica.\n• Estudiantes y sus familias esperan con ansias los resultados oficiales del proceso.\n• El evento se transmitirá en vivo a través de las redes sociales del TEC.\n• Es un acontecimiento importante para los estudiantes que desean ingresar al TEC.",
+      "bullets_20s": "• El TEC anunciará los mejores puntajes del proceso de Admisión 2027 el próximo 15 de diciembre.\n• La actividad se realizará a las 10 a.m. en el auditorio del Centro de las Artes en Cartago.\n• Este evento será transmitido en vivo por las plataformas oficiales del TEC, como Facebook y Youtube.\n• Se revelarán los 30 puntajes más destacados del proceso de admisión para los estudiantes.\n• Estudiantes y padres son bienvenidos a acompañar la transmisión en línea para conocer los resultados.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de Admisión 2027 en diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de admisión el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2799,11 +2825,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, estudiando fusión nuclear.\n• Su investigación se centra en la comprensión del comportamiento del plasma utilizado en fusión nuclear.\n• El estudio busca avanzar en sistemas de confinamiento magnético para mejorar eficiencia energética.\n• Rishor utilizará datos de sensores para analizar oscilaciones del plasma en el Heliotron J.\n• La fusión nuclear ofrece un futuro energético con bajas emisiones de carbono y menos residuos.",
+      "bullets_20s": "• Kevin Rishor Villalobos investiga la fusión nuclear como opción energética en Japón.\n• Su trabajo se realizó en la Universidad de Kioto, contribuyendo a su formación profesional.\n• El Heliotron J es el dispositivo que utiliza para estudiar el plasma y su comportamiento.\n• La fusión nuclear tiene el potencial de generar energía limpia y con menos residuos.\n• Este proyecto podría impactar futuras tecnologías de generación eléctrica a gran escala.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusión-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga fusión nuclear en Japón, abriendo nuevas oportunidades científicas.",
+      "teaser": "Lo clave en 20 segundos: un estudiante del TEC investiga la fusión nuclear en Japón, un futuro energético prometedor.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3149,12 +3175,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• Revisión técnica de reglamentos enfocados en la mejora de procesos institucionales.\n• Evaluación de manuales y procedimientos establecidos en diversas oficinas.\n• Proceso de actualización para asegurar el cumplimiento normativo vigente.\n• Iniciativas para fomentar la planificación efectiva en instituciones educativas.\n• Fomento de la transparencia mediante la revisión de documentos internos.\n• Colaboración entre diferentes unidades para optimizar los servicios ofrecidos.",
+      "category": "Tecnología",
+      "bullets_20s": "• Revisión técnica de reglamentos asegura cumplimiento de normativas organizacionales.\n• Manuales y procedimientos se actualizan para mantener la relevancia institucional.\n• La Oficina de Planificación Institucional coordina este importante proceso de revisión.\n• La creación de documentos busca mejorar la eficacia en la gestión administrativa.\n• Revisiones periódicas son esenciales para adaptarse a cambios normativos y técnicos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procesos en instituciones.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para asegurar el cumplimiento institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151568,8 +151594,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T17:45:26.789Z",
-  "total": 11659,
+  "generated_at": "2026-12-12T18:45:26.566Z",
+  "total": 11661,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
