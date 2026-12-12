@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "concejo-municipal-de-san-carlos-respalda-a-regidora-de-alajuela-y-pide-a-rodrigo-chaves-respetar-a-autoridades-municipal",
+      "title": "Concejo Municipal de San Carlos respalda a regidora de Alajuela y pide a Rodrigo Chaves respetar a autoridades municipales",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Concejo Municipal de San Carlos emitió un respaldo a la regidora Patricia Guillén de Alajuela.\n• Rodrigo Chaves, ministro de la Presidencia, criticó verbalmente a la regidora Guillén recientemente.\n• Los concejos municipales exigen respeto a las autoridades locales en sus funciones y decisiones.\n• El pronunciamiento respalda la dignidad y función de los representantes municipales en el país.\n• Las críticas hacia autoridades locales pueden afectar la gobernabilidad y el clima político.\n• Este evento refleja la importancia del diálogo entre el gobierno y las municipalidades.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/politica/concejo-municipal-de-san-carlos-respalda-a/CW7XIQKBDJAEPIQQLJ4V5MM6FY/story/",
+      "publish_date": "2026-12-12T19:08:14.000Z",
+      "teaser": "Lo clave en 20 segundos: El Concejo de San Carlos respalda a regidora y demanda respeto a las autoridades municipales.",
+      "image_url": "https://www.nacion.com/resizer/v2/XYKBMXP6LBDGZLDS75ONZWXQZE.png?auth=6afbee6074e213474441381a796750d37c9b8ff7e68374f29487d20202e1a83e&smart=true&width=1707&height=921",
+      "description": "El trato hacia la regidora de Alajuela, Patricia Guillén, por parte del ministro de la Presidencia, Rodrigo Chaves, motivó un pronunciamiento del Concejo Municipal de San Carlos, que rechazó las descalificaciones contra representantes municipales.",
+      "featured": false
+    },
+    {
+      "slug": "daniel-ortega-sufre-recaida-de-salud-y-esta-hospitalizado-en-nicaragua-lo-que-se-sabe-es-que-esta-muy-grave",
+      "title": "Daniel Ortega sufre recaída de salud y está hospitalizado en Nicaragua: ‘Lo que se sabe es que está muy grave’",
+      "category": "Mundo",
+      "bullets_20s": "• Daniel Ortega ha estado alejado de la vida pública en las últimas semanas.\n• Su estado de salud ha generado preocupación en el ámbito político de Nicaragua.\n• Ortega tiene 81 años y ha enfrentado problemas de salud en el pasado.\n• Su esposa, Rosario Murillo, ha estado a su lado durante este episodio.\n• La situación de Ortega podría impactar la política nicaragüense a corto plazo.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/daniel-ortega-sufre-recaida-de-salud-y-esta/UNI6GGCZHZFTDD65M5NVJWC2QE/story/",
+      "publish_date": "2026-12-12T18:49:34.000Z",
+      "teaser": "Lo clave en 20 segundos: Ortega gravemente enfermo, sin aparecer en público, genera incertidumbre política.",
+      "image_url": "https://www.nacion.com/resizer/v2/LAN5HLA7AZCKLPIBWR3WC4VD7Y.jpg?auth=c8c3625c548f73485e23521e14152929c25f621cea46d91164ce8a55cae6d5bf&smart=true&width=1280&height=853",
+      "description": "Ortega, de 81 años, no aparece en público desde el 9 de noviembre, cuando se le vio muy debilitado junto a su esposa y copresidenta, Rosario Murillo.",
+      "featured": false
+    },
+    {
       "slug": "mopt-inicia-proceso-para-construir-nuevo-paso-elevado-en-el-centro-de-limon",
       "title": "MOPT inicia proceso para construir nuevo paso elevado en el centro de Limón",
       "category": "Costa Rica",
@@ -898,6 +924,19 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Tecnológico de Costa Rica certificó a 102 estudiantes de colegio en cursos de matemáticas.\n• El programa busca fortalecer la enseñanza de matemáticas en la educación media del país.\n• De los graduados, 61 completaron Precálculo y 41 finalizaron Cálculo en este ciclo lectivo.\n• La iniciación en cursos universitarios antes de egresar es un hito significativo para los jóvenes.\n• El proyecto Matem-TEC se ha implementado para elevar la calidad académica en secundaria.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-10T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: Celebran graduación de 102 jóvenes en programa matemático del TEC.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -960,19 +999,6 @@
       "teaser": "Lo clave en 20 segundos: tres detenidos relacionados al Clan del Golfo podrían ser extraditados pronto.",
       "image_url": "https://www.nacion.com/resizer/v2/M3T6G35RMNDG3I4RHNPB72RPSU.jpeg?auth=bde4f4348d126de4c6e32112abff3f96f1e934203ee4070ef0b60209771ddb30&smart=true&width=1280&height=720",
       "description": "Tres de los cinco hombres detenidos el martes en Santo Domingo de Heredia y Esparza, de Puntarenas, por su presunta relación con una red ligada al Clan del Golfo, serían extraditados, según confirmó a La Nación una fuente relacionada con el caso.",
-      "featured": false
-    },
-    {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebra la graduación de 102 estudiantes en programas matemáticos dirigidos a colegios.\n• Los estudiantes completaron cursos de Precálculo y Cálculo, convalidados en universidades públicas.\n• El programa Matem-TEC busca mejorar la formación matemática en colegios de Costa Rica.\n• Estudiantes de diversas provincias participaron en esta edición del programa educativo.\n• La iniciativa fomenta hábitos de estudio y disciplina entre jóvenes de secundaria.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-09T23:28:00.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 jóvenes graduados en matemáticas del TEC cierran una etapa clave en su formación.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -1239,11 +1265,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC anunciará los mejores puntajes del proceso de Admisión 2027 el próximo 15 de diciembre.\n• La actividad se realizará a las 10 a.m. en el auditorio del Centro de las Artes en Cartago.\n• Este evento será transmitido en vivo por las plataformas oficiales del TEC, como Facebook y Youtube.\n• Se revelarán los 30 puntajes más destacados del proceso de admisión para los estudiantes.\n• Estudiantes y padres son bienvenidos a acompañar la transmisión en línea para conocer los resultados.",
+      "bullets_20s": "• El Tecnológico de Costa Rica comunicará los mejores puntajes del proceso de admisión 2027.\n• El anuncio se realizará el 15 de diciembre a las 10 a.m. en el campus de Cartago.\n• Se espera que 30 estudiantes sean reconocidos por sus puntajes sobresalientes en la prueba.\n• La actividad se transmitirá en vivo por Facebook y Youtube desde el TEC.\n• Los estudiantes y sus familias se preparan para este importante anuncio académico.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de admisión el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC revelará los mejores puntajes de admisión el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2825,11 +2851,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga la fusión nuclear como opción energética en Japón.\n• Su trabajo se realizó en la Universidad de Kioto, contribuyendo a su formación profesional.\n• El Heliotron J es el dispositivo que utiliza para estudiar el plasma y su comportamiento.\n• La fusión nuclear tiene el potencial de generar energía limpia y con menos residuos.\n• Este proyecto podría impactar futuras tecnologías de generación eléctrica a gran escala.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, Japón, centrada en la fusión nuclear.\n• El estudiante del TEC investiga el comportamiento del plasma, crucial para la fusión nuclear como fuente de energía.\n• Su proyecto usa análisis computacionales para entender oscilaciones en el plasma generadas por campos magnéticos.\n• La fusión nuclear tiene el potencial de generar energía con bajas emisiones y menos residuos radiactivos.\n• Rishor Villalobos busca contribuir al desarrollo de sistemas de energía más sostenibles a través de su investigación.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: un estudiante del TEC investiga la fusión nuclear en Japón, un futuro energético prometedor.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón, clave para el futuro energético.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3175,14 +3201,14 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• Revisión técnica de reglamentos asegura cumplimiento de normativas organizacionales.\n• Manuales y procedimientos se actualizan para mantener la relevancia institucional.\n• La Oficina de Planificación Institucional coordina este importante proceso de revisión.\n• La creación de documentos busca mejorar la eficacia en la gestión administrativa.\n• Revisiones periódicas son esenciales para adaptarse a cambios normativos y técnicos.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica se realiza para actualizar y asegurarse de que los reglamentos estén al día.\n• Involucra un análisis detallado de cada reglamento específico y general vigente.\n• Se enfatiza la transparencia y eficacia en los procesos de planificación institucional.\n• La oficina responsable es la Oficina de Planificación Institucional (OPI) de Costa Rica.\n• Los reglamentos se crean y revisan periódicamente para adaptarse a cambios necesarios.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para asegurar el cumplimiento institucional.",
+      "teaser": "Lo clave en 20 segundos: revisión de reglamentos técnicos para la planificación institucional en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
-      "description": "evsolano",
+      "description": "Evsolano presenta la revisión técnica de reglamentos generales y específicos de la Oficina de Planificación Institucional.",
       "featured": false
     },
     {
@@ -151594,8 +151620,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T18:45:26.566Z",
-  "total": 11661,
+  "generated_at": "2026-12-12T19:45:27.043Z",
+  "total": 11663,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
