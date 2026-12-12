@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "congreso-de-brasil-aprueba-impuesto-de-lula-a-las-big-techs",
+      "title": "Congreso de Brasil aprueba impuesto de Lula a las ‘big techs’",
+      "category": "Mundo",
+      "bullets_20s": "• El Congreso brasileño ha aprobado un nuevo impuesto dirigido a las grandes empresas tecnológicas.\n• Lula logró la aprobación rápidamente, a pesar de la oposición conservadora en el Congreso.\n• Este impuesto podría transformar la manera en que las ‘big techs’ operan en Brasil.\n• El anuncio llega en un contexto de creciente regulación de las tecnologías globales.\n• Expertos sugieren que este paso podría influir en otras naciones latinoamericanas.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/congreso-de-brasil-aprueba-impuesto-de-lula-a-las/YXVJVNIQBFGF5CVAGGKWFJQF7M/story/",
+      "publish_date": "2026-12-12T16:19:16.000Z",
+      "teaser": "Lo clave en 20 segundos: Brasil impone un nuevo impuesto a las grandes empresas tecnológicas con apoyo de Lula.",
+      "image_url": "https://www.nacion.com/resizer/v2/LJJDREK3L5FLPICVQOAZUTYUBE.jpg?auth=c72a0f59f2635ddaba3039c0bc5ab767bb947ce4f17e379e1af727facacee266&smart=true&width=5221&height=3791",
+      "description": "Lula consiguió la aprobación del proyecto la misma semana en que fue presentado, en un Congreso de mayoría conservadora.",
+      "featured": false
+    },
+    {
+      "slug": "carles-puigdemont-llama-a-relanzar-el-independentismo-catalan-a-su-regreso-a-espana",
+      "title": "Carles Puigdemont llama a relanzar el independentismo catalán a su regreso a España",
+      "category": "Mundo",
+      "bullets_20s": "• El regreso de Puigdemont marca un momento significativo en la política catalana actual.\n• Los líderes independentistas ven este regreso como una oportunidad crucial para mobilizar.\n• La amnistía otorgada agrega un nuevo giro a la narrativa política de Cataluña.\n• Cataluña ha vivido tensiones políticas de larga data que resuenan en esta situación.\n• Los planteamientos de Puigdemont podrían generar reacciones intensas de diferentes sectores.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/carles-puigdemont-llama-a-relanzar-el/OHR7MYXSQVF2XK7UKTJI4UK65U/story/",
+      "publish_date": "2026-12-12T16:01:28.000Z",
+      "teaser": "Lo clave en 20 segundos: Puigdemont regresa y aboga por revivir el independentismo catalán.",
+      "image_url": "https://www.nacion.com/resizer/v2/7TNHFK7FCVAQJIXXPKDOW4WGFE.jpg?auth=5f37f9caee83b82eb4f4ffed9e16c446f4648686e2c4860019f51c170fffa4c6&smart=true&width=5616&height=3744",
+      "description": "Nueve años después de su tentativa de indepentizar Cataluña y con una amnistía Carles Puigdemont volvió a España y llamó a relanzar el movimiento separatista.",
+      "featured": false
+    },
+    {
       "slug": "ministra-del-micitt-contradice-su-version-sobre-datos-crediticios-robados-por-un-hacker-a-costarricenses-ahora-niega-ten",
       "title": "Ministra del Micitt contradice su versión sobre datos crediticios robados por un ‘hacker’ a costarricenses: ahora niega tener la base que dijo poseer",
       "category": "Costa Rica",
@@ -115,19 +141,6 @@
       "teaser": "Lo clave en 20 segundos: el Senado evita un cierre gubernamental con una nueva financiación hasta marzo de 2027.",
       "image_url": "",
       "description": "El Senado de Estados Unidos aprobó una prórroga presupuestaria para financiar las agencias federales hasta marzo del 2027 y evitar un cierre gubernamental.",
-      "featured": false
-    },
-    {
-      "slug": "esta-psiquiatra-condenada-por-asesinato-escapo-de-prision-haciendose-pasar-por-su-hija-despues-desaparecio",
-      "title": "Esta psiquiatra condenada por asesinato escapó de prisión haciéndose pasar por su hija... después desapareció",
-      "category": "Mundo",
-      "bullets_20s": "• Una psiquiatra condenada encuentra una forma ingeniosa de escapar de prisión.\n• Se hace pasar por su hija, lo que generó atención mediática mundial.\n• Las autoridades están trabajando para recapturar a la mujer desaparecida.\n• Este caso plantea serias preguntas sobre la seguridad en los centros penitenciarios.\n• La historia de Jessica Lancini ha provocado indignación en la sociedad belga.\n• Los detalles del crimen original también han resurgido en los medios.\n• Se especula sobre las posibles complicidades en su fuga de la prisión.\n• La policía belga sigue investigando el paradero de la psiquiatra escapada.\n• Este incidente ha generado debate sobre la reforma del sistema penitenciario.",
-      "source_name": "BBC Mundo",
-      "source_url": "https://www.bbc.com/mundo/articles/cqn0dnyk44x8o?at_medium=RSS&at_campaign=rss",
-      "publish_date": "2026-12-12T01:23:38.000Z",
-      "teaser": "Lo clave en 20 segundos: psicóloga condenada escapa de prisión haciéndose pasar por su hija y desaparece.",
-      "image_url": "",
-      "description": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su marido en 2019.",
       "featured": false
     },
     {
@@ -836,11 +849,11 @@
       "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
       "title": "102 colegiales se graduaron en programa matemático del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes en su programa matemático de secundaria.\n• Los estudiantes completaron cursos de Precálculo y Cálculo con validez en universidades.\n• Matem-TEC busca fortalecer la formación matemática en educación media desde 1987.\n• Los graduados obtuvieron créditos que podrán ser convalidados en universidades públicas.\n• El proyecto fomenta la disciplina y capacidad de análisis en los estudiantes.\n• Se reconoce el apoyo de docentes y familias en el proceso educativo de los jóvenes.\n• Estudiantes recibieron cursos en horario nocturno para preparar mejor los exámenes.\n• La importancia del compromiso en la educación fue destacada por las autoridades.\n• La graduación es vista como un puente hacia la educación superior para los jóvenes.\n• Los graduados son un ejemplo del esfuerzo y la superación en la educación costarricense.",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebra la graduación de 102 estudiantes en su programa matemático.\n• El programa busca elevar la calidad de la enseñanza de matemáticas en secundaria desde 1987.\n• Estudiantes provienen de diversas regiones: Cartago, San José, Siquirres, San Carlos, Pococí y Limón.\n• Los graduados completaron cursos de Precálculo y Cálculo, convalidables en universidades públicas.\n• El proyecto impulsó una modalidad especial para apoyar a los jóvenes mediante tutorías nocturnas.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
       "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: Graduación de 102 estudiantes en programa del TEC mejora sus oportunidades educativas.",
+      "teaser": "Lo clave en 20 segundos: 102 colegiales se graduaron en programa de matemáticas del TEC, elevando su preparación académica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
       "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
@@ -1174,11 +1187,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica llevará a cabo el anuncio de puntajes el 15 de diciembre.\n• El evento será transmitido en directo por las redes sociales oficiales del TEC.\n• Los mejores 30 puntajes serán revelados en la actividad pública planificada.\n• El auditorio del Centro de las Artes acogerá este esperado anuncio nacional.\n• El proceso de admisión es clave para aspirantes a programas educativos en el TEC.",
+      "bullets_20s": "• El Tecnológico de Costa Rica revelará los mejores puntajes de Admisión 2027 muy pronto.\n• La ceremonia se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• El evento tendrá lugar en el auditorio del Centro de las Artes del TEC.\n• Los interesados podrán seguir la transmisión en vivo en redes sociales oficiales.\n• Hasta 30 puntajes destacados serán anunciados durante esta actividad especial.\n• El TEC es una de las instituciones educativas más importantes del país.\n• Estudiantes y público en general están invitados a seguir el anuncio en línea.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de los mejores puntajes de admisión 2027 en el TEC.",
+      "teaser": "Lo clave en 20 segundos: el TEC anunciará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2760,11 +2773,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos está especializado en Ingeniería Física en el Tecnológico de Costa Rica.\n• Realizó una pasantía en la Universidad de Kioto, donde estudió la fusión nuclear.\n• Su investigación se centra en el dispositivo Heliotron J, que estudia el plasma para fusión nuclear.\n• El proyecto usa programación Python para analizar oscilaciones en el plasma y su comportamiento.\n• La fusión nuclear puede ofrecer energía limpia y con bajos residuos radiactivos a largo plazo.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, Japón, enfocado en física nuclear.\n• Su investigación se centra en la fusión nuclear, un gran reto científico del siglo XXI para la energía.\n• Trabajó con el dispositivo Heliotron J, usando campos magnéticos para confinar plasma a altas temperaturas.\n• Su proyecto analizará oscilaciones en el plasma con herramientas de programación en Python para mejorar confinamiento.\n• La investigación busca hacer la fusión nuclear una alternativa viable con menos residuos radiactivos y emisiones.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusión-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, una energía del futuro.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, buscando energía limpia y eficiente.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3111,11 +3124,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca actualizar reglamentos relevantes de la institución.\n• Se espera contribuir a la mejora continua de procesos administrativos.\n• La Oficina de Planificación Institucional lidera este esfuerzo de revisión.\n• Se han realizado revisiones en diferentes momentos desde mayo a septiembre.\n• El objetivo es garantizar que todos los manuales estén actualizados y claros.",
+      "bullets_20s": "• La revisión técnica de reglamentos busca actualizar normativas institucionales relevantes.\n• Se han realizado cambios significativos desde la última modificación en septiembre de 2026.\n• Estos reglamentos impactan en la creación y ejecución de procedimientos en la institución.\n• La Oficina de Planificación Institucional lidera este proceso de revisión continua.\n• Es fundamental para asegurar el cumplimiento de normativas generales y específicas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión para actualizar reglamentos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos generales y específicos para normativas relevantes.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151529,8 +151542,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T15:45:26.815Z",
-  "total": 11656,
+  "generated_at": "2026-12-12T16:45:26.994Z",
+  "total": 11657,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
