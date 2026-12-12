@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "noemy-lara-la-mujer-indigena-que-se-graduo-de-la-ucr-a-los-40-anos-para-estudiar-no-hay-edad",
+      "title": "Noemy Lara, la mujer indígena que se graduó de la UCR a los 40 años: ‘Para estudiar no hay edad’",
+      "category": "Costa Rica",
+      "bullets_20s": "• Noemy Lara es un ejemplo inspirador para muchas mujeres en Costa Rica y Latinoamérica.\n• Se graduó de la Universidad de Costa Rica con 40 años de edad, demostrando perseverancia.\n• Mientras estudiaba, cuidaba de su hija y dos hermanos con discapacidad, una gran esperanza.\n• Su historia resalta la importancia de la educación y el acceso igualitario en el país.\n• Enfrentó muchos desafíos, pero nunca dejó de perseguir su sueño educativo y personal.",
+      "source_name": "Cristian Mora",
+      "source_url": "https://www.nacion.com/el-pais/noemy-lara-la-mujer-indigena-que-se-graduo-de-la/FGQM22RKCNAHBDQ3UCJRMZVHSQ/story/",
+      "publish_date": "2026-12-12T16:48:53.000Z",
+      "teaser": "Lo clave en 20 segundos: Noemy Lara alcanzó su sueño de graduarse a los 40 años a pesar de muchas dificultades.",
+      "image_url": "https://www.nacion.com/resizer/v2/GM5MGYQWARHOHG7TJUWHG6TUAE.jpeg?auth=1db3a222652a0fadb1a87253b355cb91538da779b0b94ae025ff8382361b9a20&smart=true&width=612&height=816",
+      "description": "Noemy Lara, mujer indígena de la zona sur de Costa Rica, se graduó de la UCR a los 40 años mientras cuidaba de su hija y sus dos hermanos con discapacidad.",
+      "featured": false
+    },
+    {
+      "slug": "corte-de-luz-del-ice-impactara-puntarenas-este-lunes-revise-la-zona-afectada",
+      "title": "Corte de luz del ICE impactará Puntarenas este lunes: revise la zona afectada",
+      "category": "Costa Rica",
+      "bullets_20s": "• El ICE realiza un corte de luz programado para el lunes, 14 de diciembre, por mantenimiento.\n• Los usuarios de Puntarenas deben estar preparados para una interrupción del servicio eléctrico.\n• Se recomienda tener precauciones y organizar actividades en función del corte de electricidad.\n• Los detalles sobre la zona afectada y los horarios se publicarán en el sitio oficial del ICE.\n• Este tipo de mantenimiento es crucial para garantizar la calidad del servicio eléctrico en la región.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/corte-de-luz-del-ice-impactara-puntarenas-este/FD43U65GX5FNBEQ5SWEMEOTD2U/story/",
+      "publish_date": "2026-12-12T16:30:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Corte de luz del ICE afectará Puntarenas este lunes por mantenimiento programado.",
+      "image_url": "https://www.nacion.com/resizer/v2/BW55JRNFQ5A6NBZYEXHPRCTJAQ.JPG?auth=c2aae6b678088beb6656a3bac2a9c37fe4afd788602a5afbf09c5b638fcc93c2&smart=true&width=3000&height=2000",
+      "description": "El Instituto Costarricense de Electricidad (ICE) programó un corte de luz para este lunes 14 de diciembre por mantenimiento. Conozca la comunidad afectada y el horario previsto.",
+      "featured": false
+    },
+    {
       "slug": "congreso-de-brasil-aprueba-impuesto-de-lula-a-las-big-techs",
       "title": "Congreso de Brasil aprueba impuesto de Lula a las ‘big techs’",
       "category": "Mundo",
-      "bullets_20s": "• El Congreso brasileño ha aprobado un nuevo impuesto dirigido a las grandes empresas tecnológicas.\n• Lula logró la aprobación rápidamente, a pesar de la oposición conservadora en el Congreso.\n• Este impuesto podría transformar la manera en que las ‘big techs’ operan en Brasil.\n• El anuncio llega en un contexto de creciente regulación de las tecnologías globales.\n• Expertos sugieren que este paso podría influir en otras naciones latinoamericanas.",
+      "bullets_20s": "• El proyecto de impuesto busca regular y gravar a las grandes empresas tecnológicas.\n• Esta medida ha generado opiniones divididas en el ámbito político y empresarial.\n• Lula ha promovido políticas para aumentar la recaudación fiscal en Brasil.\n• Los detractores del impuesto argumentan que podría afectar la inversión en tecnología.\n• El Congreso brasileño mostró una inusitada rapidez en la aprobación del proyecto.",
       "source_name": "AFP",
       "source_url": "https://www.nacion.com/el-mundo/congreso-de-brasil-aprueba-impuesto-de-lula-a-las/YXVJVNIQBFGF5CVAGGKWFJQF7M/story/",
       "publish_date": "2026-12-12T16:19:16.000Z",
-      "teaser": "Lo clave en 20 segundos: Brasil impone un nuevo impuesto a las grandes empresas tecnológicas con apoyo de Lula.",
+      "teaser": "Lo clave en 20 segundos: Brasil aprueba un nuevo impuesto a las big techs promovido por Lula.",
       "image_url": "https://www.nacion.com/resizer/v2/LJJDREK3L5FLPICVQOAZUTYUBE.jpg?auth=c72a0f59f2635ddaba3039c0bc5ab767bb947ce4f17e379e1af727facacee266&smart=true&width=5221&height=3791",
       "description": "Lula consiguió la aprobación del proyecto la misma semana en que fue presentado, en un Congreso de mayoría conservadora.",
       "featured": false
@@ -846,19 +872,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebra la graduación de 102 estudiantes en su programa matemático.\n• El programa busca elevar la calidad de la enseñanza de matemáticas en secundaria desde 1987.\n• Estudiantes provienen de diversas regiones: Cartago, San José, Siquirres, San Carlos, Pococí y Limón.\n• Los graduados completaron cursos de Precálculo y Cálculo, convalidables en universidades públicas.\n• El proyecto impulsó una modalidad especial para apoyar a los jóvenes mediante tutorías nocturnas.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 colegiales se graduaron en programa de matemáticas del TEC, elevando su preparación académica.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -1184,14 +1197,27 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebra la graduación de 102 estudiantes de secundaria con cursos universitarios.\n• Dos cursos, Precálculo y Cálculo, fueron aprobados por los graduados para avanzar en sus estudios.\n• El programa busca mejorar la enseñanza de matemáticas en educación media en Costa Rica.\n• La certificación permite que los estudiantes convaliden créditos en universidades públicas.\n• La iniciativa fomenta hábitos de estudio y análisis en jóvenes de diversas regiones.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: TEC gradúa a 102 estudiantes en programa de matemáticas universitarias.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica revelará los mejores puntajes de Admisión 2027 muy pronto.\n• La ceremonia se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• El evento tendrá lugar en el auditorio del Centro de las Artes del TEC.\n• Los interesados podrán seguir la transmisión en vivo en redes sociales oficiales.\n• Hasta 30 puntajes destacados serán anunciados durante esta actividad especial.\n• El TEC es una de las instituciones educativas más importantes del país.\n• Estudiantes y público en general están invitados a seguir el anuncio en línea.",
+      "bullets_20s": "• El TEC revelará los 30 mejores puntajes del proceso de Admisión 2027 en diciembre.\n• La ceremonia será en el auditorio del Centro de las Artes en Cartago, Costa Rica.\n• Estudiantes y sus familias esperan con ansias los resultados oficiales del proceso.\n• El evento se transmitirá en vivo a través de las redes sociales del TEC.\n• Es un acontecimiento importante para los estudiantes que desean ingresar al TEC.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: el TEC anunciará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de Admisión 2027 en diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2773,11 +2799,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, Japón, enfocado en física nuclear.\n• Su investigación se centra en la fusión nuclear, un gran reto científico del siglo XXI para la energía.\n• Trabajó con el dispositivo Heliotron J, usando campos magnéticos para confinar plasma a altas temperaturas.\n• Su proyecto analizará oscilaciones en el plasma con herramientas de programación en Python para mejorar confinamiento.\n• La investigación busca hacer la fusión nuclear una alternativa viable con menos residuos radiactivos y emisiones.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto, estudiando fusión nuclear.\n• Su investigación se centra en la comprensión del comportamiento del plasma utilizado en fusión nuclear.\n• El estudio busca avanzar en sistemas de confinamiento magnético para mejorar eficiencia energética.\n• Rishor utilizará datos de sensores para analizar oscilaciones del plasma en el Heliotron J.\n• La fusión nuclear ofrece un futuro energético con bajas emisiones de carbono y menos residuos.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusión-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, buscando energía limpia y eficiente.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga fusión nuclear en Japón, abriendo nuevas oportunidades científicas.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3124,11 +3150,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos busca actualizar normativas institucionales relevantes.\n• Se han realizado cambios significativos desde la última modificación en septiembre de 2026.\n• Estos reglamentos impactan en la creación y ejecución de procedimientos en la institución.\n• La Oficina de Planificación Institucional lidera este proceso de revisión continua.\n• Es fundamental para asegurar el cumplimiento de normativas generales y específicas.",
+      "bullets_20s": "• Revisión técnica de reglamentos enfocados en la mejora de procesos institucionales.\n• Evaluación de manuales y procedimientos establecidos en diversas oficinas.\n• Proceso de actualización para asegurar el cumplimiento normativo vigente.\n• Iniciativas para fomentar la planificación efectiva en instituciones educativas.\n• Fomento de la transparencia mediante la revisión de documentos internos.\n• Colaboración entre diferentes unidades para optimizar los servicios ofrecidos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos generales y específicos para normativas relevantes.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procesos en instituciones.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151542,8 +151568,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T16:45:26.994Z",
-  "total": 11657,
+  "generated_at": "2026-12-12T17:45:26.789Z",
+  "total": 11659,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
