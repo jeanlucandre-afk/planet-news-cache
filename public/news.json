@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "expediente-del-caso-mika-exadministrador-de-fanal-seria-colaborador-estrategico-y-asesor-de-presunto-grupo-de-contraband",
+      "title": "Expediente del Caso Mika: exadministrador de FANAL sería ‘colaborador estratégico y asesor’ de presunto grupo de contrabando de licores y lavado de dinero",
+      "category": "Costa Rica",
+      "bullets_20s": "• El caso Mika involucra acusaciones serias sobre contrabando y lavado de dinero en el país.\n• Un exadministrador de FANAL es señalado como colaborador de una red ilegal de licores.\n• El OIJ presenta un organigrama que detalla las funciones de los supuestos involucrados.\n• La investigación busca esclarecer la conexión entre el exfuncionario y el contrabando.\n• Permisos ante la FANAL son claves en la dinámica del supuesto negocio ilícito.",
+      "source_name": "Christian Montero",
+      "source_url": "https://www.nacion.com/sucesos/expediente-del-caso-mika-exadministrador-de-fanal/7B7OSOY7BJCSHL5WN2EOAUMKME/story/",
+      "publish_date": "2026-12-12T12:30:00.000Z",
+      "teaser": "Lo clave en 20 segundos: exadministrador de FANAL vinculado a contrabando y lavado en el Caso Mika.",
+      "image_url": "https://www.nacion.com/resizer/v2/RHTRNF4SBRB6VEVW567G5DBGVA.JPG?auth=b688dbd7a3a84f251ddc7c8cacd6e27bf2f0e1c78fc1bd32a060aefb7260c154&smart=true&width=3000&height=2000",
+      "description": "En el organigrama elaborado por el OIJ, este sospechoso aparece como presunto facilitador para conseguir alcohol de alto porcentaje y para gestionar permisos ante la FANAL.",
+      "featured": false
+    },
+    {
       "slug": "que-puede-hacer-un-trabajador-en-huelga-durante-su-jornada-y-cuando-se-expone-a-un-despido",
       "title": "¿Qué puede hacer un trabajador en huelga durante su jornada y cuándo se expone a un despido?",
       "category": "Costa Rica",
@@ -768,6 +781,19 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebró la graduación de 102 estudiantes en matemáticas recientemente.\n• Los graduados cursaron materias universitarias en Precálculo y Cálculo durante su educación secundaria.\n• Este programa busca mejorar la enseñanza de matemáticas en los colegios del país desde 1987.\n• Los estudiantes pueden convalidar créditos obtenidos al ingresar a universidades públicas costarricenses.\n• La iniciativa ha tenido un impacto positivo en la formación académica de los jóvenes participantes.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-10T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes se gradúan en programa matemático del TEC.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -830,19 +856,6 @@
       "teaser": "Lo clave en 20 segundos: tres detenidos relacionados al Clan del Golfo podrían ser extraditados pronto.",
       "image_url": "https://www.nacion.com/resizer/v2/M3T6G35RMNDG3I4RHNPB72RPSU.jpeg?auth=bde4f4348d126de4c6e32112abff3f96f1e934203ee4070ef0b60209771ddb30&smart=true&width=1280&height=720",
       "description": "Tres de los cinco hombres detenidos el martes en Santo Domingo de Heredia y Esparza, de Puntarenas, por su presunta relación con una red ligada al Clan del Golfo, serían extraditados, según confirmó a La Nación una fuente relacionada con el caso.",
-      "featured": false
-    },
-    {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• Un total de 102 estudiantes de secundaria completaron exitosamente cursos en matemáticas en el TEC.\n• 61 jóvenes superaron el curso de Precálculo, mientras que 41 culminaron el de Cálculo I este año.\n• El programa busca mejorar la enseñanza matemática en secundaria y facilitar la transición a universidades.\n• Desde 1987, Matem-TEC ha beneficiado a numerosos estudiantes a nivel nacional en su formación matemática.\n• Este año, jóvenes de diversas regiones participaron en el programa, asegurando una mayor inclusión educativa.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-09T23:28:00.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 estudiantes del TEC graduados en programa matemático que facilita la educación superior.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -1109,11 +1122,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica dará a conocer los mejores 30 puntajes de admisión.\n• El anuncio se realizará el 15 de diciembre a las 10 a.m. en Cartago.\n• El evento tendrá lugar en el auditorio del Centro de las Artes del TEC.\n• Se podrá seguir el evento en vivo a través de Facebook y Youtube.\n• El TEC es una de las principales instituciones de educación superior del país.",
+      "bullets_20s": "• El TEC dará a conocer los puntajes de admisión en un evento en vivo importante.\n• La transmisión promete ser un hito para estudiantes interesados en el Tecnológico.\n• El evento tendrá lugar en el auditorio del Centro de las Artes de Cartago.\n• Se espera un gran interés por parte de los futuros estudiantes y sus familias.\n• El anuncio será transmitido por las plataformas oficiales de Facebook y Youtube.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC revelará los mejores puntajes de admisión el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC revela los mejores puntajes de admisión el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2695,11 +2708,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga sobre la fusión nuclear en la Universidad de Kioto, Japón.\n• Su estudio se centra en el comportamiento del plasma y las oscilaciones magnetohidrodinámicas.\n• La fusión nuclear promete ser una fuente de energía con menores emisiones de carbono.\n• Rishor Villalobos enfrentó retos para controlar el plasma en su investigación de grado.\n• La experiencia en Japón ilustra la importancia de la cooperación internacional en ciencia.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón, por su TFG.\n• Trabajó con el Heliotron J, estudiando los fenómenos asociados a la fusión nuclear utilizando plasma.\n• La fusión nuclear presenta potencial para generar energía con bajas emisiones de carbono y riesgos mínimos.\n• El proyecto del estudiante se basa en análisis computacionales de los datos del plasma en el Heliotron J.\n• Estudiar oscilaciones del plasma es clave para mejorar el rendimiento energético y el confinamiento magnético.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón para un futuro energético más sostenible.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga fusión nuclear en Japón, avanzando en energía limpia.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3045,12 +3058,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Costa Rica",
-      "bullets_20s": "• La revisión de reglamentos es esencial para asegurar la actualización de procedimientos institucionales.\n• Se han implementado manuales que guían el desarrollo de procesos administrativos.\n• Los reglamentos generales tienen un impacto significativo en la operación de la institución.\n• La Oficina de Planificación Institucional se encarga de las revisiones continuas y modificaciones.\n• Las últimas modificaciones fueron realizadas en septiembre de 2026 para mejorar la claridad.\n• Este documento es fundamental para la transparencia en las operaciones administrativas.",
+      "category": "Ciencia",
+      "bullets_20s": "• La Oficina de Planificación Institucional presenta la revisión de reglamentos técnicos.\n• Se actualizan reglamentos para mejorar procedimientos y eficiencia institucional.\n• La revisión abarca aspectos generales y específicos de los reglamentos existentes.\n• Procedimientos actuales se analizan para detectar áreas de mejora y ajustes.\n• El documento busca garantizar claridad y cumplimiento de normativas vigentes.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos y procedimientos se actualiza para optimizar procesos.",
+      "teaser": "Lo clave en 20 segundos: revisión técnica de reglamentos para institucionalizar procedimientos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151464,8 +151477,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T12:45:26.105Z",
-  "total": 11651,
+  "generated_at": "2026-12-12T13:45:27.311Z",
+  "total": 11652,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
