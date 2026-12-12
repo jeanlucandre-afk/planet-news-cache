@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "planea-viajar-a-guanacaste-esto-esta-pasando-en-barranca-limonal-y-asi-cambiaran-las-obras",
+      "title": "¿Planea viajar a Guanacaste? Esto está pasando en Barranca-Limonal y así cambiarán las obras",
+      "category": "Costa Rica",
+      "bullets_20s": "• Los trabajos en el tramo Barranca-Limonal están generando un notable aumento en la congestión vehicular.\n• El MOPT señala que hay más frentes de trabajo en esta zona, afectando el flujo de tránsito.\n• La temporada alta de vacaciones también incrementa la afluencia de vehículos en la región.\n• Situaciones ajenas a las obras están contribuyendo a las dificultades en el tránsito local.\n• Se recomienda planificar los viajes a Guanacaste para evitar mayores contratiempos en el camino.",
+      "source_name": "Patricia Recio",
+      "source_url": "https://www.nacion.com/el-pais/planea-viajar-a-guanacaste-esto-esta-pasando-en/HPWSRO2UVZDMXC3JL67NMFBNXA/story/",
+      "publish_date": "2026-12-12T08:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Aumenta la congestión en Barranca-Limonal por obras y más vacacionistas.",
+      "image_url": "https://www.nacion.com/resizer/v2/RBV2VELGG5FA7G2CPZQFJJFSSY.JPG?auth=d8616b6f97c302ad8da737757e53c70df64eb52b97ed508dbfcf30eb3f36acad&smart=true&width=4500&height=3000",
+      "description": "MOPT atribuye aumento en congestión en tramo Barranca-Limonal a más frentes de trabajo en obras, mayor afluencia de vacacionistas y situaciones “ajenas” al proyecto",
+      "featured": false
+    },
+    {
       "slug": "gobierno-de-donald-trump-estaria-preocupado-por-avance-del-narcotrafico-en-costa-rica-lea-lo-que-habria-dicho-embajadora",
       "title": "Gobierno de Donald Trump estaría preocupado por avance del narcotráfico en Costa Rica. Lea lo que habría dicho embajadora de EE. UU. a jefes de fracción",
       "category": "Costa Rica",
-      "bullets_20s": "• El narcotráfico en Costa Rica representa un reto para la seguridad nacional y regional.\n• La embajadora Hildebrand compartió preocupaciones sobre el avance del narcotráfico.\n• A pesar de esfuerzos realizados, el tráfico de drogas sigue en aumento en la región.\n• Las autoridades costarricenses buscan fortalecer la cooperación internacional contra el narcotráfico.\n• Reuniones como estas son clave para definir estrategias conjuntas entre países.",
+      "bullets_20s": "• La embajadora de EE. UU. expresó serias preocupaciones sobre el narcotráfico en Costa Rica.\n• Se discutieron medidas para combatir el tráfico de drogas en la región centroamericana.\n• El avance del narcotráfico ha sido un tema crucial en las relaciones entre ambos países.\n• La reunión recordó la importancia de la colaboración entre Costa Rica y Estados Unidos.\n• Los jefes de fracción mostraron disposición para trabajar en políticas de seguridad.\n• La droga y la violencia son retos que afectan a diversas naciones del continente.\n• Empresas y ciudadanos están preocupados por el impacto del narcotráfico en la sociedad.\n• Diferentes sectores esperan resultados efectivos en la lucha contra el narcotráfico.\n• Planes futuros para abordar el problema están en la agenda de ambos gobiernos.\n• El fortalecimiento de la frontera se visualiza como un paso fundamental en este proceso.",
       "source_name": "Aarón Sequeira",
       "source_url": "https://www.nacion.com/politica/gobierno-de-donald-trump-estaria-preocupado-por/5UWPMI6N4NCVXFF2R3QSI47G3Y/story/",
       "publish_date": "2026-12-12T07:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Preocupación del gobierno estadounidense por el narcotráfico en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: EE. UU. expresa preocupación por narcotráfico en Costa Rica tras reunión con autoridades.",
       "image_url": "https://www.nacion.com/resizer/v2/KLMQ3QZTF5FYTLAI2J457TADGI.jpg?auth=0796016b908321862770ba41ff43fb21b86a5d6f8e0172c76fb6c26f01a49602&smart=true&width=1200&height=800",
       "description": "Reunión se llevó a cabo en el hotel Grano de Oro, justo después de la visita de la embajadora Hildebrand a Los Chiles.",
       "featured": false
@@ -729,19 +742,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• Se llevó a cabo la graduación de 102 estudiantes en el programa de Matemática del TEC.\n• El programa permite a estudiantes validar créditos en las universidades estatales de Costa Rica.\n• Se destacó la importancia de la enseñanza de matemáticas en la educación media del país.\n• 41 jóvenes finalizaron Cálculo y 61 completaron Precálculo con éxito.\n• El proyecto busca mejorar la calidad de la educación matemática en los colegios del país.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: Graduación de 102 estudiantes en matemáticas del TEC fomenta educación superior.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -804,6 +804,19 @@
       "teaser": "Lo clave en 20 segundos: tres detenidos relacionados al Clan del Golfo podrían ser extraditados pronto.",
       "image_url": "https://www.nacion.com/resizer/v2/M3T6G35RMNDG3I4RHNPB72RPSU.jpeg?auth=bde4f4348d126de4c6e32112abff3f96f1e934203ee4070ef0b60209771ddb30&smart=true&width=1280&height=720",
       "description": "Tres de los cinco hombres detenidos el martes en Santo Domingo de Heredia y Esparza, de Puntarenas, por su presunta relación con una red ligada al Clan del Golfo, serían extraditados, según confirmó a La Nación una fuente relacionada con el caso.",
+      "featured": false
+    },
+    {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes en su programa de matemáticas.\n• 61 jóvenes completaron Precálculo y 41 finalizaron Cálculo, obteniendo créditos universitarios.\n• El programa Matem-TEC busca mejorar la enseñanza de matemáticas en colegios.\n• Los estudiantes podrán convalidar créditos en universidades públicas del país.\n• Matem-TEC enfatiza análisis, disciplina y formación de docentes para secundaria.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T23:28:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Graduación de 102 colegiales en programa matemático del TEC, con créditos para universidades.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -1070,11 +1083,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El evento será el 15 de diciembre a las 10 a.m. en Cartago.\n• Se anunciarán los 30 mejores puntajes del proceso de admisión.\n• La actividad se realizará en el auditorio del Centro de las Artes.\n• Se transmitirá en vivo por Facebook y Youtube del TEC.\n• Es un momento clave para los aspirantes a ingresar al TEC.",
+      "bullets_20s": "• El Tecnológico de Costa Rica anunciará resultados de admisión el 15 de diciembre.\n• Se revelarán los 30 mejores puntajes del proceso de admisión 2027.\n• El evento será en el auditorio del Centro de las Artes en Cartago.\n• La transmisión en vivo será a través de Facebook y Youtube del TEC.\n• La actividad es importante para estudiantes interesados en el TEC.\n• Se espera gran interés por parte de aspirantes y familiares.\n• El TEC busca fomentar la transparencia en los procesos de admisión.\n• Los resultados influirán en decisiones educativas de los estudiantes.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de puntajes para admisión en el TEC programado para diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC revelará los mejores puntajes del proceso de admisión 2027 el próximo 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2656,11 +2669,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos estudia fusión nuclear en Japón como parte de su trabajo final de graduación del TEC.\n• Realizó una pasantía en la Universidad de Kioto, especializada en investigaciones sobre fusión nuclear.\n• Su proyecto analiza oscilaciones del plasma usando programación para mejorar sistemas de confinamiento magnético.\n• La fusión nuclear presenta ventajas como bajas emisiones de carbono y menor producción de residuos radiactivos.\n• El trabajo de Rishor Villalobos será considerado para publicación en la revista Nuclear Fusion, reconocida mundialmente.\n• La experiencia muestra el potencial del talento costarricense en el ámbito científico internacional.\n• Los resultados abren oportunidades para avanzar en la investigación de energía limpia y sostenible.",
+      "bullets_20s": "• Kevin Rishor Villalobos participó en una pasantía científica en la Universidad de Kioto, Japón.\n• Su investigación se centra en la fusión nuclear, una promesa energética para el futuro.\n• Estudió el comportamiento del plasma en el dispositivo Heliotron J, un stellarator en Japón.\n• Los proyectos de fusión nuclear buscan soluciones energéticas con bajas emisiones de carbono.\n• Su trabajo involucra tecnología avanzada, como programación en Python para análisis de datos.\n• La cooperación internacional permite a estudiantes costarricenses acceder a infraestructura científica.\n• El TEC fomenta la colaboración con instituciones prestigiosas a nivel global en investigación.\n• Rishor pretende publicar sus hallazgos en una revista de prestigio mundial en fusión nuclear.\n• La investigación podría contribuir a avances en generación eléctrica y sostenibilidad futura.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, buscando energía limpia para el futuro.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, abriendo nuevas oportunidades energéticas.",
       "image_url": "",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -3006,12 +3019,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• Se presentan revisiones técnicas de reglamentos que impactan la calidad institucional.\n• Los manuales publicados buscan establecer protocolos claros de operación interna.\n• La Oficina de Planificación Institucional es la encargada de este proceso.\n• Las revisiones son fundamentales para asegurar la actualización de los procedimientos.\n• El proceso incluye consultas a diferentes áreas para mejorar el funcionamiento.",
+      "category": "Ciencia",
+      "bullets_20s": "• Revisión técnica de reglamentos es esencial para la mejora continua en organismos.\n• La Oficina de Planificación Institucional realiza constantes actualizaciones de procedimientos.\n• La última revisión se llevó a cabo en septiembre de 2026 para asegurar la relevancia.\n• El proceso incluye creación, revisión y modificación de documentos técnicos.\n• Las actualizaciones garantizan cumplimiento con normativas actuales y eficacidad.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: revisión de reglamentos para mejorar procesos institucionales.",
+      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos asegura mejora y cumplimiento continuo.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151425,8 +151438,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T07:45:29.329Z",
-  "total": 11648,
+  "generated_at": "2026-12-12T08:45:25.975Z",
+  "total": 11649,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
