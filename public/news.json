@@ -1,19 +1,6 @@
 {
   "news": [
     {
-      "slug": "congreso-de-estados-unidos-aprueba-ley-de-financiacion-para-evitar-cierre-del-gobierno-federal",
-      "title": "Congreso de Estados Unidos aprueba ley de financiación para evitar cierre del gobierno federal",
-      "category": "Mundo",
-      "bullets_20s": "• El Congreso se enfrenta a decisiones críticas para asegurar el funcionamiento del gobierno federal.\n• La prórroga de financiación es un paso importante para evitar interrupciones gubernamentales.\n• Se espera que la ley apoye a diversas agencias en su funcionamiento diario.\n• El cierre del gobierno afectaría servicios esenciales y a muchos ciudadanos directamente.\n• La aprobación cuenta con el respaldo de diversas facciones políticas en el Senado.",
-      "source_name": "AFP",
-      "source_url": "https://www.nacion.com/el-mundo/senado-de-estados-unidos-busca-aprobar-presupuesto/G2GAA3YW3BHGBEA7HXV5YX3LHI/story/",
-      "publish_date": "2026-12-12T02:45:27.000Z",
-      "teaser": "Lo clave en 20 segundos: Congreso evita cierre del gobierno con nueva ley de financiación.",
-      "image_url": "https://www.nacion.com/resizer/v2/X755RQWLNFG4XEWRJORUT2FOY4.jpg?auth=da55410d8c6fe8c7d31443181e57039625140b3fe2afdfeb765ee872832fef95&smart=true&width=1200&height=800",
-      "description": "El Senado de Estados Unidos aprobó una prórroga presupuestaria para financiar las agencias federales hasta marzo del 2027 y evitar un cierre gubernamental.",
-      "featured": false
-    },
-    {
       "slug": "costa-rica-registro-el-noviembre-mas-caliente-de-los-ultimos-86-anos",
       "title": "Costa Rica registró el noviembre más caliente de los últimos 86 años",
       "category": "Costa Rica",
@@ -24,6 +11,19 @@
       "teaser": "Lo clave en 20 segundos: récord de calor en noviembre por El Niño en Costa Rica.",
       "image_url": "https://www.nacion.com/resizer/v2/J63MP6SR5FC43I6IVAKDVRO3VI.jpg?auth=24947352ddc4e401581c5e91993b030cdc8afcda978a8d1aa99235e06aadbeb1&smart=true&width=1280&height=798",
       "description": "El fenómeno de El Niño contribuyó al récord de temperatura registrado en Costa Rica durante noviembre de 2026, en medio de una tendencia sostenida al calentamiento.",
+      "featured": false
+    },
+    {
+      "slug": "congreso-de-estados-unidos-aprueba-ley-de-financiacion-para-evitar-cierre-del-gobierno-federal",
+      "title": "Congreso de Estados Unidos aprueba ley de financiación para evitar cierre del gobierno federal",
+      "category": "Mundo",
+      "bullets_20s": "• El Congreso de Estados Unidos ha decidido prorrogar el financiamiento gubernamental por varios meses.\n• Esta medida busca evitar un cierre del gobierno federal en el corto plazo.\n• Las agencias federales continuarán operando normalmente gracias a esta aprobación.\n• La prórroga se extiende hasta marzo de 2027 para garantizar estabilidad temporal.\n• La situación financiera ha generado debates intensos entre los legisladores estadounidenses.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/senado-de-estados-unidos-busca-aprobar-presupuesto/G2GAA3YW3BHGBEA7HXV5YX3LHI/story/",
+      "publish_date": "2026-12-12T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Congreso evita cierre del gobierno con ley de financiación temporal.",
+      "image_url": "https://www.nacion.com/resizer/v2/X755RQWLNFG4XEWRJORUT2FOY4.jpg?auth=da55410d8c6fe8c7d31443181e57039625140b3fe2afdfeb765ee872832fef95&smart=true&width=1200&height=800",
+      "description": "El Senado de Estados Unidos aprobó una prórroga presupuestaria para financiar las agencias federales hasta marzo del 2027 y evitar un cierre gubernamental.",
       "featured": false
     },
     {
@@ -716,19 +716,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebró la graduación de 102 estudiantes en su programa Matem-TEC.\n• El programa busca elevar la calidad de la enseñanza de matemáticas en colegios de secundaria.\n• Los graduados obtuvieron créditos que son válidos en universidades públicas del país.\n• El proyecto fomenta disciplina y mejora los hábitos de estudio de los estudiantes.\n• Se destacó la importancia del compromiso de los docentes para el éxito del programa.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: Celebran graduación de 102 estudiantes del Programa Matem-TEC del TEC.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -791,6 +778,19 @@
       "teaser": "Lo clave en 20 segundos: tres detenidos relacionados al Clan del Golfo podrían ser extraditados pronto.",
       "image_url": "https://www.nacion.com/resizer/v2/M3T6G35RMNDG3I4RHNPB72RPSU.jpeg?auth=bde4f4348d126de4c6e32112abff3f96f1e934203ee4070ef0b60209771ddb30&smart=true&width=1280&height=720",
       "description": "Tres de los cinco hombres detenidos el martes en Santo Domingo de Heredia y Esparza, de Puntarenas, por su presunta relación con una red ligada al Clan del Golfo, serían extraditados, según confirmó a La Nación una fuente relacionada con el caso.",
+      "featured": false
+    },
+    {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC certificó a 102 estudiantes que completaron cursos de matemáticas de nivel universitario.\n• 61 jóvenes aprobaron el curso de Precálculo y 41 el de Cálculo en la reciente ceremonia.\n• El proyecto Matem-TEC busca elevar la calidad de enseñanza de matemáticas en colegios.\n• Estudiantes fueron de diversas regiones como Cartago, San José y Limón, incrementando el alcance.\n• Este programa ha estado activo desde 1987, adaptándose a las necesidades educativas actuales.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T23:28:00.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 colegiales certifican avances en matemáticas gracias al programa Matem-TEC.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -1057,11 +1057,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC hará el anuncio de los mejores puntajes el 15 de diciembre a las 10 a.m.\n• Se presentarán los 30 puntajes más altos del proceso de admisión del próximo año.\n• El evento se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• La actividad se podrá seguir en vivo a través de Facebook y Youtube del TEC.\n• Este anuncio es importante para futuros estudiantes que planean ingresar al TEC.",
+      "bullets_20s": "• El TEC revelará los 30 mejores puntajes de Admisión 2027 el 15 de diciembre.\n• La ceremonia se llevará a cabo en el auditorio del Centro de las Artes en Cartago.\n• El anuncio comenzará a las 10 a.m. y será transmitido en vivo.\n• Estudiantes y familias están invitados a seguir el evento a través de streaming.\n• Las redes sociales del TEC serán las plataformas oficiales para la transmisión.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de los mejores puntajes del proceso de admisión del TEC.",
+      "teaser": "Lo clave en 20 segundos: El TEC anunciará sus mejores puntajes de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2643,11 +2643,11 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor, estudiante del TEC, realizó una pasantía en la Universidad de Kioto en Japón.\n• La investigación se centra en la fusión nuclear, una alternativa energética prometedora.\n• El proyecto utiliza análisis computacionales para entender el comportamiento del plasma.\n• La fusión nuclear tiene el potencial de generar energía con bajas emisiones de carbono.\n• La cooperación internacional abre oportunidades para el talento costarricense en ciencia.",
+      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón.\n• Su investigación se centró en el tratamiento del plasma mediante campos magnéticos experimentales.\n• El proyecto busca entender oscilaciones que podrían afectar enérgicamente la fusión nuclear.\n• La fusión nuclear tiene el potencial de generar energía con bajas emisiones de carbono.\n• Rishor presentó su investigación para ser publicada en una revista científica internacional.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón, una energía del futuro.",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
@@ -2994,11 +2994,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica busca actualizar reglamentos relevantes para instituciones educativas.\n• Se espera mejorar los procesos internos mediante la implementación de cambios normativos.\n• La Oficina de Planificación Institucional es la encargada de este proceso de revisión.\n• Esta revisión garantizará una mayor claridad en los procedimientos establecidos.\n• El proceso de revisión se inició en mayo de 2026 y se espera culminar pronto.",
+      "bullets_20s": "• La revisión técnica busca asegurar el cumplimiento de normativas en diversas áreas académicas.\n• Se considera la retroalimentación de expertos en los reglamentos actuales y sus modificaciones.\n• Este proceso incluye la creación de un marco normativo más actualizado y efectivo.\n• La Oficina de Planificación Institucional lidera esta revisión y su implementación.\n• La última modificación fue realizada en septiembre de 2026 después de un análisis exhaustivo.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: actualización de reglamentos educativos en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos técnicos en Costa Rica está en marcha.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151412,7 +151412,7 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-12T04:45:27.314Z",
+  "generated_at": "2026-12-12T05:45:26.225Z",
   "total": 11647,
   "removed_soccer_news_count": 1770,
   "removed_soccer_news_titles": [
