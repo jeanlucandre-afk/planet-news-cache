@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "quisieron-crear-animacion-y-videojuegos-en-un-pais-sin-industria-y-hoy-cumplen-10-anos-conozca-a-estudio-shout",
+      "title": "Quisieron crear animación y videojuegos en un país sin industria y hoy cumplen 10 años: Conozca a Estudio Shout",
+      "category": "Costa Rica",
+      "bullets_20s": "• Estudio Shout ha enfrentado desafíos en la industria de la animación en Costa Rica desde su inicio.\n• El estudio comenzó con pequeños proyectos y ha ido creciendo poco a poco en el mercado.\n• Su trabajo ha logrado atraer la atención de grandes marcas como Marvel y Sega.\n• El equipo de Estudio Shout se ha dedicado a innovar en animación y videojuegos en la región.\n• El aniversario marca un hito importante en la historia del estudio y la industria local.",
+      "source_name": "Sebastián Cobb Araya",
+      "source_url": "https://www.nacion.com/ancora/quisieron-crear-animacion-y-videojuegos-en-un-pais/BH77UWX3END5XGASVABMSXSVC4/story/",
+      "publish_date": "2026-12-13T11:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Estudio Shout celebra 10 años de innovación en animación y videojuegos.",
+      "image_url": "https://www.nacion.com/resizer/v2/VTQN7HEEGRBLPAOVXNAOOOQYDM.JPG?auth=194867fecb0f58529a88c0d690e72261ed666992f532458c19fb976bec53dac8&smart=true&width=3696&height=2456",
+      "description": "Desde una oficina en Paseo Colón, el estudio costarricense de animación y videojuegos Estudio Shout celebra diez años tras pasar de anuncios locales a colaborar con Marvel, Sega y Nickelodeon.",
+      "featured": false
+    },
+    {
+      "slug": "2026-en-fotografias-imagenes-de-un-ano-agitado-para-costa-rica-con-sus-alegrias-y-sus-temores",
+      "title": "2026 en fotografías: Imágenes de un año agitado para Costa Rica, con sus alegrías y sus temores",
+      "category": "Costa Rica",
+      "bullets_20s": "• Las fotografías capturan momentos claves que definieron un año lleno de emociones para Costa Rica.\n• Cada imagen es testigo de alegrías y temores que vivió la población en 2026.\n• La selección destaca tanto triunfos como desafíos enfrentados por el país durante el año.\n• El trabajo periodístico se ve reflejado en la capacidad de contar historias sin palabras.\n• Estas imágenes son un recordatorio del poder de la fotografía en la narración de eventos.",
+      "source_name": "Jorge Arturo Mora",
+      "source_url": "https://www.nacion.com/revista-dominical/2026-en-fotografias-imagenes-de-un-ano-agitado/IPRZVGEZRZAHVCE6FFAKXWG4RA/story/",
+      "publish_date": "2026-12-13T10:45:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Imágenes de 2026 reflejan alegrías y temores de Costa Rica.",
+      "image_url": "https://www.nacion.com/resizer/v2/5NH526ZMIFAQ7AG3MGKJ3B2L4U.JPG?auth=35bd7f10cf035128a4a3bcfa67288f88385c6233259047f47d5ba6a57d583dfa&smart=true&width=3000&height=2000",
+      "description": "Una selección de fotografías de ‘La Nación’ recorre los acontecimientos más noticiosos del año y recupera esos instantes en los que una cámara consiguió contar lo que las palabras no alcanzaban.",
+      "featured": false
+    },
+    {
+      "slug": "uriel-quesada-vuelve-a-el-gato-de-si-mismo-el-libro-que-incomodo-a-la-literatura-costarricense",
+      "title": "Uriel Quesada vuelve a ‘El gato de sí mismo’, el libro que incomodó a la literatura costarricense",
+      "category": "Costa Rica",
+      "bullets_20s": "• La novela original ocasionó una fuerte controversia en su lanzamiento por sus temas sensibles.\n• La nueva edición busca abordar la diversidad sexual de manera más inclusiva y representativa.\n• Uriel Quesada comparte su experiencia sobre la crítica recibida por la obra en su momento.\n• El libro ha influido en muchos lectores y escritores que buscan explorar la identidad.\n• Se exploran los cambios sociales en Costa Rica en las últimas dos décadas.\n• La obra es considerada un hito en la literatura costarricense contemporánea.\n• La Editorial Costa Rica ha preparado una serie de eventos para su relanzamiento.",
+      "source_name": "Fernando Chaves Espinach",
+      "source_url": "https://www.nacion.com/ancora/uriel-quesada-vuelve-a-el-gato-de-si-mismo-el/M2SK4SDOQRGGNENQTSRTBO2VZM/story/",
+      "publish_date": "2026-12-13T10:40:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Uriel Quesada regresa con una novela clásica que desafió la literatura costarricense.",
+      "image_url": "https://www.nacion.com/resizer/v2/FSQDB2UDLVAGJJGBLA2GSGGJMQ.jpeg?auth=6bb8893dac160e96a2b65823a18a0c798d3d3f501fb1887bd9ec5ad400a07b08&smart=true&width=1440&height=1920",
+      "description": "Veinte años después, la novela regresa en una nueva edición de la Editorial Costa Rica. Su autor recuerda la recepción hostil que tuvo la obra y reflexiona sobre los cambios en la representación de la diversidad sexual.",
+      "featured": false
+    },
+    {
       "slug": "carlo-diaz-cueste-lo-que-me-cueste-no-me-voy-a-devolver",
       "title": "Carlo Díaz: ‘Cueste lo que me cueste, no me voy a devolver’",
       "category": "Costa Rica",
@@ -1005,11 +1044,11 @@
       "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
       "title": "102 colegiales se graduaron en programa matemático del TEC",
       "category": "Costa Rica",
-      "bullets_20s": "• Este programa reafirma el impacto del TEC en la educación costarricense y la sociedad.\n• Los estudiantes completaron cursos de Matemática Elemental y Cálculo I en este ciclo lectivo.\n• Un total de 61 jóvenes aprobaron Precálculo y 41 finalizaron Cálculo en el programa.\n• Más de tres décadas de trayectoria del proyecto buscan elevar la calidad educativa en matemática.\n• La Escuela de Matemática del TEC se asocia con colegios para brindar mejor formación.",
+      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes en matemáticas este año académico.\n• Del total, 61 jóvenes finalizaron el curso de Precálculo y 41 de Cálculo.\n• El programa Matem-TEC busca elevar la calidad de la enseñanza de matemáticas.\n• Se realiza un acompañamiento académico para estudiantes de colegios públicos.\n• Se reconoce la dedicación de docentes y la importancia del compromiso familiar.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
       "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 colegiales celebran su graduación en programa matemático del TEC.",
+      "teaser": "Lo clave en 20 segundos: 102 graduados del programa Matem-TEC del TEC que fortalecen su educación.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
       "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
@@ -1343,11 +1382,11 @@
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El martes 15 de diciembre, a las 10 a.m., se anunciarán los mejores puntajes.\n• El evento será desde el auditorio del Centro de las Artes en Cartago.\n• Los mejores 30 puntajes del proceso de Admisión 2027 se harán públicos.\n• Esto forma parte del proceso de selección para ingresar al TEC.\n• La actividad será transmitida en vivo por Facebook y Youtube del TEC.",
+      "bullets_20s": "• El Tecnológico de Costa Rica anunciará puntajes el 15 de diciembre a las 10 a.m.\n• Se revelarán los mejores 30 puntajes del proceso de Admisión 2027.\n• El evento tendrá lugar en el auditorio del Centro de las Artes en Cartago.\n• Se transmitirá en vivo a través de Facebook y Youtube del TEC.\n• La actividad promete ser de gran interés para futuros estudiantes del TEC.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC revelará los puntajes del proceso de Admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC anuncia resultados de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -2928,13 +2967,13 @@
     {
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Costa Rica",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía científica en la Universidad de Kioto, Japón.\n• Su investigación se centra en la fusión nuclear, clave para el futuro energético del planeta.\n• El joven usó el Heliotron J para estudiar fenómenos vinculados a la fusión nuclear.\n• Se busca liberar energía uniendo núcleos de elementos ligeros, un proceso más limpio y seguro.\n• El proyecto incluye análisis computacionales sobre oscilaciones en el plasma del dispositivo experimental.\n• La cooperación internacional permite a estudiantes acceder a investigaciones de alta calidad.\n• Rishor Villalobos pretende publicar sus resultados en una revista científica de renombre mundial.\n• La fusión nuclear podría reducir emisiones de carbono y riesgos asociados a energía convencional.\n• El TEC fomenta alianzas que enriquecen la formación de sus estudiantes en ciencia y tecnología.\n• Esta investigación podría abrir nuevas puertas para el desarrollo energético sostenible en Costa Rica.",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos investiga la fusión nuclear durante su pasantía en Japón.\n• La fusión nuclear es una alternativa energética con bajas emisiones de carbono.\n• Rishor utilizó herramientas computacionales para analizar el plasma en el Heliotron J.\n• El estudio del plasma es crucial para el desarrollo de la fusión nuclear.\n• Colaboraciones internacionales permiten a estudiantes acceder a infraestructura científica avanzada.",
       "source_name": "igrajales",
       "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga fusión nuclear en Japón, buscando nuevas oportunidades energéticas.",
-      "image_url": "",
+      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, buscando un futuro energético sostenible.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -3280,11 +3319,11 @@
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
       "category": "Costa Rica",
-      "bullets_20s": "• La revisión técnica de reglamentos es esencial para mantener la normativa actualizada y efectiva.\n• Las oficinas responsables se aseguraron de que todos los cambios fueran documentados adecuadamente.\n• Este proceso de revisión se llevó a cabo en varias fases, comenzando en mayo de 2026.\n• La última modificación se realizó en septiembre de 2026 para incorporar sugerencias relevantes.\n• El objetivo principal de esta revisión es mejorar la claridad y aplicabilidad de los reglamentos.",
+      "bullets_20s": "• Revisión técnica de reglamentos para mejorar la gestión institucional y normativas técnicas.\n• Manual específico revisado por la Oficina de Planificación Institucional en Costa Rica.\n• Última modificación realizada en septiembre de 2026 por la misma oficina.\n• Proceso de creación de manuales es fundamental para el desarrollo de regulaciones.\n• Normativas actualizadas permiten un mejor cumplimiento de objetivos institucionales.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión de reglamentos críticos para una normativa actualizada.",
+      "teaser": "Lo clave en 20 segundos: revisión de reglamentos para mejorar gestión institucional.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151698,8 +151737,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-13T10:45:26.971Z",
-  "total": 11669,
+  "generated_at": "2026-12-13T11:45:26.884Z",
+  "total": 11672,
   "removed_soccer_news_count": 1771,
   "removed_soccer_news_titles": [
     "Sorpresa mundial: Palmeiras cae ante equipo sudafricano y pierde opción de disputar la Copa Intercontinental",
