@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "nuevo-canciller-de-israel-califica-de-tragedia-humana-situacion-en-gaza-y-promete-un-cambio-de-rumbo",
+      "title": "Nuevo canciller de Israel califica de ‘tragedia humana’ situación en Gaza y promete un cambio de rumbo",
+      "category": "Mundo",
+      "bullets_20s": "• Yair Lapid critica la gestión del gobierno de Netanyahu en relación con Gaza.\n• Señala que la situación actual es una tragedia humana que necesita atención urgente.\n• Promete un cambio en la política exterior de Israel hacia el conflicto.\n• El new canciller considera la crisis diplomática como la más grave en la historia.\n• Lapid busca mejorar las relaciones diplomáticas en la región.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/nuevo-canciller-de-israel-califica-de-tragedia/VAR6K3CDEFHGRDCVLL5PILKJQM/story/",
+      "publish_date": "2026-12-13T15:18:27.000Z",
+      "teaser": "Lo clave en 20 segundos: Lapid critica a Netanyahu y promete un cambio en la política hacia Gaza.",
+      "image_url": "https://www.nacion.com/resizer/v2/JR5LFASASRBCPDTZNZLKE7QK4Q.jpg?auth=6f4ddd434c76c551119b2bd0f88a01e4bbab6272e19dc33c8fc4dba1e93afd41&smart=true&width=6000&height=4000",
+      "description": "Yair Lapid, nuevo canciller israelí, acusó al gobierno de Netanyahu de haber provocado la ‘crisis diplomática más grave de la historia de Israel’.",
+      "featured": false
+    },
+    {
+      "slug": "lluvia-de-meteoros-geminidas-alcanzara-su-punto-maximo-en-costa-rica-entre-este-domingo-y-lunes-conozca-los-detalles",
+      "title": "Lluvia de meteoros Gemínidas alcanzará su punto máximo en Costa Rica entre este domingo y lunes: conozca los detalles",
+      "category": "Ciencia",
+      "bullets_20s": "• La lluvia de meteoros Gemínidas es uno de los fenómenos astronómicos más esperados del año.\n• Se recomienda observar en áreas con poca contaminación lumínica para una mejor visibilidad.\n• El evento alcanzará su punto máximo entre el 13 y el 14 de diciembre.\n• Los meteoros pueden verse a simple vista, sin necesidad de telescopios.\n• Este espectáculo natural tiene su origen en el cometa 3200 Phaethon.\n• La actividad de la lluvia de meteoros puede variar según diferentes condiciones atmosféricas.\n• Astrónomos sugieren preparar una manta y un lugar cómodo para apreciar el cielo.\n• La mejor hora para ver los meteoros es después de la medianoche hasta el amanecer.\n• Es un excelente momento para aprender sobre constelaciones y fenómenos astronómicos.\n• La lluvia de meteoros Gemínidas es un evento que une a la comunidad en la búsqueda del cielo.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/ciencia/lluvia-de-meteoros-geminidas-alcanzara-su-punto/64ZWH2JVN5H4LHHRAZILOJ6IMY/story/",
+      "publish_date": "2026-12-13T15:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: observe la lluvia de meteoros Gemínidas este fin de semana en Costa Rica.",
+      "image_url": "https://www.nacion.com/resizer/v2/YAXHAWHIBNGZTMEQVQ2FVVVIXE.jpg?auth=16d65609ba3974e5a1629758696735badd186def46ec2a7b1e5e737ec77f75d8&smart=true&width=3000&height=2000",
+      "description": "Conozca el horario recomendado para observar desde Costa Rica la lluvia de meteoros Gemínidas este domingo 13 y madrugada del lunes 14 de diciembre.",
+      "featured": false
+    },
+    {
       "slug": "costa-rica-desaprovecha-el-potencial-turistico-de-81-areas-silvestres-protegidas-advierte-contraloria",
       "title": "Costa Rica desaprovecha el potencial turístico de 81 áreas silvestres protegidas, advierte Contraloría",
       "category": "Costa Rica",
@@ -1080,19 +1106,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebró la graduación de 102 estudiantes de secundaria.\n• El programa incluyó cursos de Precálculo y Cálculo, con tasas de éxito significativas.\n• Los graduados pueden convalidar créditos en universidades públicas del país.\n• El proyecto Matem-TEC busca mejorar la enseñanza de la matemática en colegios.\n• El apoyo de docentes fue clave para el éxito del programa educativo.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: Graduación de 102 colegiales del TEC en matemáticas, convalidación a universidades públicas.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -1418,14 +1431,27 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Tecnológico de Costa Rica celebró la graduación de 102 estudiantes de secundaria.\n• Los graduados completaron cursos de Precálculo y Cálculo, convalidables en universidades.\n• El proyecto busca mejorar la calidad de la enseñanza de matemáticas en secundaria.\n• La iniciativa Matem-TEC ha estado activa desde 1987, fortaleciendo la educación media.\n• Los estudiantes desarrollan disciplina y capacidad de análisis a través del programa.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes graduados del TEC en programa matemático convalida para universidades.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC realizará un anuncio sobre los mejores puntajes en la admisión 2027.\n• El evento se llevará a cabo el 15 de diciembre a las 10 a.m.\n• Los mejores 30 puntajes serán revelados en esta actividad.\n• La transmisión en vivo se hará por Facebook y Youtube del TEC.\n• El auditorio del Centro de las Artes será la sede del anuncio.",
+      "bullets_20s": "• El Tecnológico de Costa Rica anunciará los mejores puntajes de admisión en diciembre.\n• La actividad será transmitida en vivo a través de redes sociales oficiales del TEC.\n• Se esperan grandes expectativas por parte de los estudiantes interesados en ingresar.\n• El evento tendrá lugar en el auditorio del Centro de las Artes en Cartago.\n• Los mejores 30 puntajes serán reconocidos en una ceremonia especial para los estudiantes.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Anuncio de mejores puntajes del TEC para Admisión 2027.",
+      "teaser": "Lo clave en 20 segundos: TEC revelará los mejores puntajes de admisión para el 2027.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -3006,14 +3032,14 @@
     {
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
-      "category": "Costa Rica",
-      "bullets_20s": "• Kevin Rishor Villalobos realizó una pasantía en la Universidad de Kioto relacionada con la fusión nuclear.\n• El TEC fomenta el talento costarricense en investigación a través de colaboraciones internacionales efectivas.\n• La fusión nuclear se considera una solución para la producción de energía con bajas emisiones de carbono.\n• Rishor Villalobos analizó el comportamiento del plasma en el Heliotron J en Japón.\n• Los resultados de su investigación serán publicados en una revista científica especializada en fusión nuclear.",
+      "category": "Ciencia",
+      "bullets_20s": "• Kevin Rishor Villalobos, estudiante, investiga fusión nuclear en Japón, como parte de su trabajo final de graduación.\n• Trabajó en la Universidad de Kioto, utilizando el Heliotron J, para estudiar la energía del plasma.\n• La fusión nuclear podría ofrecer energía con bajas emisiones de carbono y poco desperdicio radiactivo.\n• El estudio se centra en el comportamiento del plasma y su control para mejorar el confinamiento en el dispositivo.\n• Los resultados podrían publicarse en la revista Nuclear Fusion, importando a la comunidad científica internacional.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante del TEC investiga la fusión nuclear en Japón, buscando soluciones energéticas del futuro.",
+      "teaser": "Lo clave en 20 segundos: Un estudiante del TEC investiga la fusión nuclear en Japón, una opción energética del futuro.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
-      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear.",
+      "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
     {
@@ -3357,12 +3383,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Ciencia",
-      "bullets_20s": "• La revisión técnica de reglamentos busca enfatizar la importancia de la normativa institucional.\n• El objetivo es asegurar el cumplimiento de criterios de calidad en procedimientos técnicos.\n• Se actualizaron manuales para mejorar la efectividad en la gestión de procesos.\n• La Oficina de Planificación Institucional lidera la revisión y modificacion de reglamentos.\n• Importancia de mantener actualizados los procedimientos técnicos para adaptarse a cambios.",
+      "category": "Costa Rica",
+      "bullets_20s": "• La revisión técnica busca mejorar la claridad de los reglamentos en diversas áreas.\n• Se destaca la importancia de procesos en la Oficina de Planificación Institucional.\n• Los manuales facilitan la comprensión de los procedimientos establecidos en los reglamentos.\n• La última modificación fue realizada en septiembre de 2026 por OPI.\n• Estas revisiones auditan las normativas para garantizar su efectividad en la práctica.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para asegurar calidad en procedimientos.",
+      "teaser": "Lo clave en 20 segundos: nueva revisión de reglamentos para mejorar procedimientos institucionales.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151776,8 +151802,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-13T14:45:27.201Z",
-  "total": 11675,
+  "generated_at": "2026-12-13T15:45:26.647Z",
+  "total": 11677,
   "removed_soccer_news_count": 1771,
   "removed_soccer_news_titles": [
     "Sorpresa mundial: Palmeiras cae ante equipo sudafricano y pierde opción de disputar la Copa Intercontinental",
