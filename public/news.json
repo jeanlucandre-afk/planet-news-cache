@@ -1,19 +1,6 @@
 {
   "news": [
     {
-      "slug": "por-que-viven-celulas-de-otros-seres-humanos-en-nuestro-cuerpo-y-como-pueden-estar-moldeando-nuestra-salud",
-      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
-      "category": "Ciencia",
-      "bullets_20s": "• Las células quiméricas se forman cuando células de diferentes individuos se fusionan.\n• Su estudio puede ayudar a entender enfermedades autoinmunes y otros trastornos.\n• Estas células pueden influir en nuestra salud sin que lo sepamos realmente.\n• La investigación sobre estas células es un campo en expansión a nivel mundial.\n• Entender su funcionalidad podría cambiar el enfoque de tratamientos médicos futuros.\n• Se generan generalmente durante el embarazo o tras trasplantes de órganos.\n• El fenómeno desafía la noción tradicional de la identidad genética personal.\n• Los científicos buscan mejores formas de investigar estas interacciones celulares.",
-      "source_name": "BBC Mundo",
-      "source_url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
-      "publish_date": "2026-12-13T16:43:57.000Z",
-      "teaser": "Lo clave en 20 segundos: Las células quiméricas pueden influir en nuestra salud y herencia.",
-      "image_url": "",
-      "description": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos.",
-      "featured": false
-    },
-    {
       "slug": "principe-guillermo-es-el-nuevo-activo-de-la-diplomacia-britanica-ya-se-reune-con-los-principales-lideres-mundiales",
       "title": "Príncipe Guillermo es el nuevo activo de la diplomacia británica: ya se reúne con los principales líderes mundiales",
       "category": "Mundo",
@@ -1457,27 +1444,14 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• Cien dos estudiantes recibieron su certificación tras completar los cursos universitarios de matemáticas.\n• El programa tuvo estudiantes de diferentes regiones, promoviendo la inclusión educativa en Costa Rica.\n• El TEC busca elevar la calidad educativa en la enseñanza de matemáticas en la educación media.\n• Los cursos de Precálculo y Cálculo permiten el reconocimiento en universidades estatales.\n• El programa ha estado activo desde 1987, formando a jóvenes estudiantes en matemáticas avanzadas.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-09T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: Graduación de estudiantes en programa matemático del TEC.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica revelará los 30 mejores puntajes de admisión para 2027.\n• El anuncio se llevará a cabo el 15 de diciembre en el auditorio Centro de las Artes.\n• La transmisión será en vivo a través de las redes sociales del TEC.\n• Este evento es esperado por muchos estudiantes que buscan ingresar a la institución.\n• Se espera una gran asistencia tanto física como virtual para el anuncio.",
+      "bullets_20s": "• El Tecnológico de Costa Rica realizará un anuncio sobre los puntajes de Admisión 2027.\n• El evento está programado para el 15 de diciembre a las 10 a.m. en Cartago.\n• Se espera que se revele información sobre los 30 mejores puntajes del proceso.\n• La actividad se llevará a cabo en el auditorio del Centro de las Artes.\n• Se podrá seguir en vivo a través de las plataformas oficiales del TEC.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de admisión el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de Admisión 2027.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -1532,6 +1506,19 @@
       "teaser": "Lo clave en 20 segundos: Sospechosos usan frases cifradas en el Caso Mika para contrabando de licores.",
       "image_url": "https://www.nacion.com/resizer/v2/IYHPY65ERJBDVLCEMW6DCECHKU.JPG?auth=3d22ffb6516a302ec4df5fe823eb4de1a65db3066fd2bcd7e2f0b92f8b22a924&smart=true&width=3000&height=2000",
       "description": "Los imputados en el Caso Mika utilizaban frases en clave para referirse a presuntas actividades de contrabando de licores, según lo señala el expediente que tramita la Fiscalía y el OIJ.",
+      "featured": false
+    },
+    {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El programa Matem-TEC celebra la graduación de 102 estudiantes de colegios costarricenses.\n• Los graduados finalizaron cursos de Precálculo y Cálculo, listos para la universidad.\n• El proyecto busca fortalecer la formación matemática en la educación secundaria.\n• Participaron estudiantes de diversas localidades, ampliando la cobertura del programa.\n• La graduación simboliza un puente entre la educación secundaria y la superior.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes se gradúan en programa matemático del TEC, fortaleciendo su futura educación.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -3059,12 +3046,12 @@
       "slug": "estudiante-del-tec-investiga-en-japon-una-de-las-grandes-apuestas-energeticas-del-futuro-la-fusion-nuclear",
       "title": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "category": "Ciencia",
-      "bullets_20s": "• Kevin Rishor Villalobos investiga sobre fusión nuclear en Japón y su potencial energético.\n• Desarrolla su investigación en la Universidad de Kioto durante su trabajo final de graduación.\n• El plasma se estudia como un cuarto estado de la materia, presentando características únicas.\n• La investigación incluye el uso de magnetohidrodinámica para analizar comportamientos del plasma.\n• El trabajo de Rishor Villalobos podría ser publicado en una revista internacional de referencia.",
+      "bullets_20s": "• Kevin Rishor Villalobos investiga fusión nuclear en la Universidad de Kioto durante su pasantía.\n• Participa en el estudio del plasma, esencial para la fusión nuclear, en un dispositivo llamado Heliotron J.\n• La fusión nuclear promete energía limpia con menos desechos y riesgos de reacciones descontroladas.\n• Su investigación es crucial para avanzar en la comprensión de oscilaciones en el plasma en estudios futuros.\n• Los resultados de su trabajo se publicarán en la revista Nuclear Fusion, una referencia mundial en el sector.",
       "source_name": "igrajales",
-      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energeticas-futuro-fusion-nuclear",
+      "source_url": "http://www.tec.ac.cr/estudiante-tec-investiga-japon-grandes-apuestas-energéticas-futuro-fusion-nuclear",
       "publish_date": "2026-12-04T19:29:53.000Z",
-      "teaser": "Lo clave en 20 segundos: Estudiante investiga fusión nuclear en Japón para un futuro energético sostenible.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/plasma-3.png",
+      "teaser": "Lo clave en 20 segundos: Estudiante costarricense investiga fusión nuclear en Japón, un avance para la energía del futuro.",
+      "image_url": "",
       "description": "Estudiante del TEC investiga en Japón una de las grandes apuestas energéticas del futuro: la fusión nuclear",
       "featured": false
     },
@@ -3409,12 +3396,12 @@
     {
       "slug": "pg-opi-03-revision-tecnica-de-reglamentos-generales-y-especificos",
       "title": "PG-OPI-03 Revisión técnica de reglamentos generales y específicos",
-      "category": "Tecnología",
-      "bullets_20s": "• La revisión técnica de reglamentos se enfoca en actualizar normativas institucionales.\n• Implica un análisis detallado de procedimientos para mejorar la gestión y eficiencia.\n• La Oficina de Planificación Institucional lidera el proceso de revisión y actualización.\n• El objetivo es asegurar que los reglamentos estén alineados con las mejores prácticas.\n• Esta revisión se realiza periódicamente para mantener la relevancia de las normativas.",
+      "category": "Ciencia",
+      "bullets_20s": "• La revisión técnica busca actualizar los reglamentos que rigen diversas actividades institucionales.\n• Se identifican áreas que necesitan mejoras para adaptarse a nuevas realidades académicas.\n• Los reglamentos afectan a estudiantes, personal docente y administrativos en el TEC.\n• La Oficina de Planificación Institucional coordina las revisiones de estos documentos clave.\n• Se realizarán encuentros para recibir opiniones sobre las modificaciones propuestas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/pg-opi-03-revision-tecnica-reglamentos-generales-especificos",
       "publish_date": "2026-12-03T21:20:11.000Z",
-      "teaser": "Lo clave en 20 segundos: Revisión técnica de reglamentos para mejorar procedimientos institucionales.",
+      "teaser": "Lo clave en 20 segundos: revisión de reglamentos en el TEC en constante actualización.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_create.png",
       "description": "evsolano",
       "featured": false
@@ -151828,8 +151815,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-13T17:45:26.016Z",
-  "total": 11679,
+  "generated_at": "2026-12-13T18:45:27.141Z",
+  "total": 11678,
   "removed_soccer_news_count": 1771,
   "removed_soccer_news_titles": [
     "Sorpresa mundial: Palmeiras cae ante equipo sudafricano y pierde opción de disputar la Copa Intercontinental",
