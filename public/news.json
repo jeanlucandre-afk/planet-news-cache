@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "del-monte-confirma-3000-despidos-en-costa-rica-por-el-cierre-definitivo-de-11-fincas-bananeras-estas-son-las-causas",
+      "title": "Del Monte confirma 3.000 despidos en Costa Rica por el cierre definitivo de 11 fincas bananeras. Estas son las causas",
+      "category": "Costa Rica",
+      "bullets_20s": "• Del Monte ha cerrado 11 fincas en Costa Rica, lo que resulta en miles de despidos masivos.\n• La empresa cita razones económicas y de sostenibilidad como las causas de este cierre.\n• Muchas familias dependen de estos empleos, lo que agrava la situación social en la región.\n• Los trabajadores despedidos recibirán compensaciones según la ley costarricense vigente.\n• Este cierre representa un cambio significativo en la producción bananera del país.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/economia/del-monte-confirma-3000-despidos-en-costa-rica/KMXSUIJYGFEJJJ5O42SLRM3FEE/story/",
+      "publish_date": "2026-12-15T00:43:17.000Z",
+      "teaser": "Lo clave en 20 segundos: cierre de fincas bananeras impacta a 3.000 trabajadores en Costa Rica.",
+      "image_url": "https://www.nacion.com/resizer/v2/OHZHMULTNVFMVILEBHLMLXMGVM.jpeg?smart=true&auth=5117d4777ca2549bc3e569a9f9cb8e2e3573a26caf9540656b6a40b8e6c2fd55&width=1440",
+      "description": "Cerca de 3.000 trabajadores fueron despedidos tras el cierre definitivo de 11 fincas bananeras de Del Monte en Costa Rica. Conozca las causas oficiales.",
+      "featured": false
+    },
+    {
+      "slug": "delcy-rodriguez-anuncia-el-indulto-de-mas-de-1000-personas-en-venezuela-vinculadas-al-conflicto-politico-de-las-ultimas-",
+      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+      "category": "Mundo",
+      "bullets_20s": "• Delcy Rodríguez anunció un indulto de más de 1.000 personas en Venezuela actualmente involucradas en conflictos políticos.\n• La medida es considerada por la presidenta como el indulto más grande en la historia del país sudamericano.\n• Más de 300 beneficiarios del indulto se encuentran actualmente en prisión debido a sus vínculos políticos.\n• El indulto busca sanar heridas y promover un clima de reconciliación en el país tras años de conflictos.\n• La decisión ha generado reacciones diversas en la comunidad internacional y la población venezolana.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-15T00:37:58.000Z",
+      "teaser": "Lo clave en 20 segundos: Indulto histórico de más de 1.000 personas en Venezuela por conflictos políticos.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7cad/live/3db24380-f824-11f1-b902-db359b7d9b2d.png",
+      "description": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
+      "featured": false
+    },
+    {
       "slug": "candidato-a-secretaria-general-de-la-onu-rafael-grossi-entrega-reconocimiento-a-melania-trump",
       "title": "Candidato a Secretaría General de la ONU Rafael Grossi entrega reconocimiento a Melania Trump",
       "category": "Mundo",
@@ -50,6 +76,19 @@
       "teaser": "Lo clave en 20 segundos: Bomberos luchan contra incendio en Tirrases, afecta 300 metros cuadrados.",
       "image_url": "https://www.nacion.com/resizer/v2/352OY2LDXVD57JGZO6VKGMZSUE.png?smart=true&auth=6c7367b5e8ee932442ea4f0144a6f6fa2536a3133d75e7bbf11902de561781d9&width=1440",
       "description": "Nueve unidades del Cuerpo de Bomberos atienden un incendio en Tirrases de Curridabat, San José, reportado la tarde de este lunes 14 de diciembre.",
+      "featured": false
+    },
+    {
+      "slug": "putin-asegura-que-la-guerra-de-ucrania-no-es-una-invasion-ilegal-en-una-desafiante-intervencion-en-la-cumbre-del-g-20",
+      "title": "Putin asegura que la guerra de Ucrania 'no es una invasión ilegal' en una desafiante intervención en la cumbre del G-20",
+      "category": "Mundo",
+      "bullets_20s": "• Vladimir Putin habló desafiante sobre la guerra en Ucrania durante la cumbre del G-20 en Florida.\n• El presidente ruso negó categóricamente que haya ocurrido una invasión a Ucrania por parte de Rusia.\n• La cumbre del G-20 fue organizada por Donald Trump, lo que generó un amplio interés internacional.\n• Putin destacó su postura en medio de tensiones políticas y militares en Europa del Este.\n• El evento reunió a líderes mundiales para debatir sobre temas de relevancia global y económica.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-14T22:15:43.000Z",
+      "teaser": "Lo clave en 20 segundos: Putin defiende la postura rusa sobre Ucrania en la cumbre del G-20.",
+      "image_url": "",
+      "description": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.",
       "featured": false
     },
     {
@@ -121,11 +160,11 @@
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "category": "Ciencia",
-      "bullets_20s": "• El EDEPA reúne a docentes y estudiantes para discutir metodologías de enseñanza de la estadística.\n• Iniciativa que se realiza cada dos años desde 2009, promoviendo el intercambio académico.\n• La educación estadística forma habilidades clave para la toma de decisiones en la sociedad actual.\n• Se presentan conferencias magistrales de especialistas en enseñanza de la estadística y probabilidad.\n• El EDEPA refuerza la cultura estadística en un mundo donde los datos son esenciales para comprender.",
+      "bullets_20s": "• EDEPA es un encuentro que se celebra cada dos años en Costa Rica desde 2009. Busca actualizar a docentes.\n• Este evento reúne a profesionales y estudiantes para intercambiar experiencias en la enseñanza estadística.\n• La última edición del EDEPA se realizó en diciembre de 2026 en el Tecnológico de Costa Rica.\n• El director de la Escuela de Matemática destaca la importancia de la educación como motor de desarrollo.\n• La educación estadística es crucial para que la ciudadanía tome decisiones informadas en la era digital.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: El EDEPA promueve nuevos enfoques en la enseñanza de la estadística.",
+      "teaser": "Lo clave en 20 segundos: EDEPA busca repensar la enseñanza de la estadística en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -251,11 +290,11 @@
       "slug": "me-infectaron-con-vih-en-el-hospital-cuando-tenia-7-anos-y-ahora-me-quedan-semanas-de-vida",
       "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
       "category": "Mundo",
-      "bullets_20s": "• Un emotivo relato de vida que resalta los peligros de transfusiones inseguras en hospitales.\n• El impacto del VIH en la vida de los pacientes y sus familias es devastador en muchos casos.\n• Las transfusiones de sangre infectadas continúan siendo un tema relevante en la salud pública.\n• El activista aboga por la mejora de protocolos de seguridad en hospitales de todo el mundo.\n• La historia resalta la necesidad de mayor concienciación sobre temas de salud y VIH.",
+      "bullets_20s": "• Una transfusión de sangre infectada puede tener consecuencias graves para la salud.\n• El activista ha dedicado su vida a crear conciencia sobre el VIH y la salud.\n• Los hospitales deben seguir estrictos protocolos para garantizar la seguridad del paciente.\n• La historia de vida del músico resalta la importancia de la atención médica segura.\n• Aún hay muchos mitos sobre el VIH que necesitan ser desmentidos para evitar estigmas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-14T18:41:28.000Z",
-      "teaser": "Lo clave en 20 segundos: Un activista cuenta su experiencia tras recibir VIH en un hospital.",
+      "teaser": "Lo clave en 20 segundos: Un activista lucha contra el VIH tras recibir transfusión infectada de niño.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0854/live/31e8fa10-f7d6-11f1-b390-bfacab8ed0b3.jpg",
       "description": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "featured": false
@@ -394,11 +433,11 @@
       "slug": "80-nuevos-talentos-en-ingenieria-listos-para-impulsar-la-industria-de-dispositivos-medicos-en-costa-rica",
       "title": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "category": "Costa Rica",
-      "bullets_20s": "• El programa Talent Bridge prepara a jóvenes ingenieros para la industria de dispositivos médicos en el país.\n• El TEC, PROCOMER y empresas del sector colaboran para formar talentos calificados en Cartago.\n• Este sector representa el 48% de las exportaciones de bienes de Costa Rica, fortaleciendo la economía.\n• Los graduados han sido capacitados en manufactura regulada y resolución de problemas específicos.\n• Talent Bridge mejora la vinculación entre la academia y la industria para una mejor empleabilidad.\n• Desafíos reales en plantas permiten a estudiantes enfrentar situaciones del mundo laboral desde la práctica.",
+      "bullets_20s": "• El programa Talent Bridge busca preparar ingenieros para la industria de dispositivos médicos en Costa Rica.\n• Ochenta estudiantes de ingeniería se graduaron del programa el 10 de diciembre de 2026.\n• Talent Bridge es una alianza entre el TEC, PROCOMER y empresas de dispositivos médicos.\n• El sector de dispositivos médicos genera el 48% de las exportaciones de bienes en el país.\n• El programa busca disminuir la curva de aprendizaje de los nuevos empleados en la industria.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/80-nuevos-talentos-ingenieria-listos-impulsar-industria-dispositivos-medicos-costa-rica",
       "publish_date": "2026-12-14T15:01:05.000Z",
-      "teaser": "Lo clave en 20 segundos: Costa Rica celebra a 80 ingenieros listos para innovar en dispositivos médicos.",
+      "teaser": "Lo clave en 20 segundos: Graduación de 80 ingenieros listos para la industria de dispositivos médicos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/graduacion_talentbridge_2026_gcastillo-01.JPG",
       "description": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "featured": false
@@ -641,11 +680,11 @@
       "slug": "ohitorisama-el-arte-japones-de-comer-a-solas-y-por-que-es-algo-que-merece-la-pena-disfrutar",
       "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
       "category": "Mundo",
-      "bullets_20s": "• Ohitorisama es una práctica cultural japonesa que celebra la soledad al comer.\n• Los restaurantes en Japón están adaptados para ofrecer experiencias agradables a los comensales solitarios.\n• Comer solo puede potenciar el disfrute de la comida y mejorar la conexión con los sabores.\n• La práctica promueve la individualidad y el autoconocimiento a través de la gastronomía.\n• Cada vez más personas en el mundo adoptan el comer a solas como una forma de relajación.",
+      "bullets_20s": "• El concepto de ohitorisama celebra la experiencia de comer solo y disfrutar la comida.\n• Restaurantes en Japón están diseñados para recibir a comensales solitarios sin incomodidad.\n• Este estilo promueve el autoconocimiento y la introspección en la experiencia culinaria.\n• Culturales diferencias muestran cómo diferentes naciones perciben la soledad en la alimentación.\n• La tendencia de comer solo puede mejorar la relación con la comida y el bienestar personal.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-14T10:47:59.000Z",
-      "teaser": "Lo clave en 20 segundos: La experiencia de comer solo en Japón tiene un valor cultural y emocional significativo.",
+      "teaser": "Lo clave en 20 segundos: El arte de comer solo en Japón expande la experiencia culinaria personal.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c134/live/d12b9a40-f7ab-11f1-b26d-ad117c60d271.jpg",
       "description": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
       "featured": false
@@ -2146,19 +2185,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica celebró la graduación de 102 estudiantes de secundaria en matemáticas.\n• 61 jóvenes completaron el curso de Precálculo y 41 de Cálculo para fortalecer su formación.\n• El proyecto Matem-TEC lleva más de tres décadas elevando la calidad educativa en matemáticas.\n• Este programa promueve la convalidación de créditos académicos en universidades públicas del país.\n• Durante la ceremonia se reconoció el esfuerzo de estudiantes y docentes involucrados en el proyecto.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 estudiantes se graduaron en el programa Matem-TEC del TEC.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -2484,14 +2510,27 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC certificó a 102 estudiantes de secundaria en cursos universitarios en matemáticas este ciclo lectivo.\n• 61 graduados completaron Precálculo y 41 finalizaron Cálculo, obteniendo créditos válidos en universidades.\n• El proyecto Matem-TEC busca mejorar la enseñanza de matemáticas en educación media desde 1987.\n• La iniciativa ayuda a estudiantes a prepararse para la educación superior con cursos de nivel universitario.\n• Se destaca la colaboración entre estudiantes, docentes y familias para el éxito del programa.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 estudiantes se gradúan en el programa preparatorio de matemáticas del TEC.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC revelará los puntajes más altos de admisión el 15 de diciembre.\n• El evento comenzará a las 10 a.m. en el Centro de las Artes.\n• Se anticipa gran interés por conocer los resultados de admisión.\n• La transmisión será en vivo a través de Facebook y Youtube.\n• Los mejores 30 puntajes serán anunciados oficialmente por el TEC.",
+      "bullets_20s": "• El TEC revelará los 30 puntajes más altos del proceso de Admisión 2027.\n• El evento se llevará a cabo el 15 de diciembre a las 10 a.m. en Cartago.\n• Se podrá seguir la transmisión en vivo desde las redes sociales del TEC.\n• El auditorio del Centro de las Artes será la sede de este importante anuncio.\n• Estudiantes y familias esperan con interés los resultados de este proceso.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de admisión el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC anunciará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -152842,8 +152881,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-15T00:45:27.017Z",
-  "total": 11757,
+  "generated_at": "2026-12-15T01:45:26.465Z",
+  "total": 11760,
   "removed_soccer_news_count": 1778,
   "removed_soccer_news_titles": [
     "Sporting valora pedir los tres puntos del partido contra Cartaginés",
