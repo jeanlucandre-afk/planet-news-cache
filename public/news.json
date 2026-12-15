@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "gobierno-de-nayib-bukele-sepulto-presos-en-fosas-comunes-segun-investigacion-de-agencia-de-prensa-afp",
+      "title": "Gobierno de Nayib Bukele sepultó presos en fosas comunes, según investigación de agencia de prensa AFP",
+      "category": "Mundo",
+      "bullets_20s": "• El informe de AFP revela el uso de fosas comunes para enterrar a presos en El Salvador.\n• La guerra antipandillas ha dejado consecuencias devastadoras en el sistema penitenciario del país.\n• Familias de los presos han denunciado el silencio y la falta de información sobre estas muertes.\n• Los derechos humanos han sido un tema central en la administración de Nayib Bukele en El Salvador.\n• Esta investigación podría tener repercusiones en la política y percepción internacional del gobierno.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/gobierno-de-nayib-bukele-sepulto-presos-en-fosas/MUQ54VJDSVG2HN7GCDPYDHP35U/story/",
+      "publish_date": "2026-12-15T15:19:06.000Z",
+      "teaser": "Lo clave en 20 segundos: Investigación revela uso de fosas comunes para enterrar presos en El Salvador.",
+      "image_url": "https://www.nacion.com/resizer/v2/R7VJUNYHB5EKRDWLXHTUVXNGOE.jpg?auth=2b68433e8b2aaaa71b5b72adc73aeeb95dcbb4ce9edf9e7947e670723edb51d7&smart=true&width=8256&height=5504",
+      "description": "AFP documenta muertes de presos y entierros en fosas comunes durante la guerra antipandillas en El Salvador.",
+      "featured": false
+    },
+    {
+      "slug": "mopt-aclara-que-pasa-con-la-restriccion-vehicular-en-san-jose-durante-este-mes-de-diciembre",
+      "title": "MOPT aclara qué pasa con la restricción vehicular en San José durante este mes de diciembre",
+      "category": "Costa Rica",
+      "bullets_20s": "• El MOPT ha proporcionado información sobre la restricción vehicular en el mes de diciembre.\n• Se espera que la restricción vehicular ayude a mejorar el tráfico en San José durante el mes festivo.\n• La aclaración incluye detalles sobre qué vehículos están exentos de la restricción.\n• Los ciudadanos deben estar informados sobre las fechas y horas de la restricción vehicular.\n• El Ministerio hace un llamado a la ciudadanía para respetar las normas y evitar sanciones.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/mopt-aclara-que-pasa-con-la-restriccion-vehicular/IUM6ZBW6INHE5FIW5HGT5R6QPQ/story/",
+      "publish_date": "2026-12-15T14:40:34.000Z",
+      "teaser": "Lo clave en 20 segundos: MOPT aclara la restricción vehicular en San José durante diciembre.",
+      "image_url": "https://www.nacion.com/resizer/v2/OYTKCOFBFBGTXADIXQBVTLGRVE.JPG?auth=9b6902ee0cce74b0e45b02cdc1fe4951e0d7396ee330c6b10ae6518547b5001e&smart=true&width=3648&height=2432",
+      "description": "Conozca la aclaración del Ministerio de Obras Públicas y Transportes sobre la aplicación de la restricción vehicular por placas en San José durante diciembre.",
+      "featured": false
+    },
+    {
+      "slug": "jueza-rosaura-chinchilla-encontro-su-perfil-de-facebook-cerrado-y-lo-atribuye-a-ataques-de-troles-y-bots",
+      "title": "Jueza Rosaura Chinchilla encontró su perfil de Facebook cerrado y lo atribuye a ataques de troles y bots",
+      "category": "Costa Rica",
+      "bullets_20s": "• La jueza Rosaura Chinchilla enfrenta ataques en redes sociales tras sus pronunciamientos.\n• Recibe comentarios negativos motivados por sus cuestionamientos políticos recientes.\n• Los troles y bots se han vuelto comunes en las discusiones políticas online.\n• La inmunidad parlamentaria ha sido objeto de debate intenso en Costa Rica.\n• El cierre de perfiles en redes muestra el impacto del acoso digital en la vida pública.",
+      "source_name": "Juan Fernando Lara Salas",
+      "source_url": "https://www.nacion.com/politica/jueza-rosaura-chinchilla-encontro-su-perfil-de/HRNYB4DAANC5TO4Q7WIZDJVYEY/story/",
+      "publish_date": "2026-12-15T14:30:38.000Z",
+      "teaser": "Lo clave en 20 segundos: Jueza Chinchilla denuncia ataques digitales tras declaraciones sobre política.",
+      "image_url": "https://www.nacion.com/resizer/v2/4SX4CK7UKNFCVKZGFIDHAJSUZM.jpg?smart=true&auth=39607ac29e342a33268dda84aecdef90936b74767d69e1b767294917a357132e&width=1440",
+      "description": "Rosaura Chinchilla, jueza penal, dijo que recibió una ola de ataques de troles y bots después de cuestionar argumentos del diputado oficialista José Miguel Villalobos sobre la inmunidad parlamentaria",
+      "featured": false
+    },
+    {
       "slug": "europa-abre-mas-puertas-a-costarricenses-seis-ciudades-para-viajar-directo-sin-visa-de-estados-unidos",
       "title": "Europa abre más puertas a costarricenses: seis ciudades para viajar directo sin visa de Estados Unidos",
       "category": "Costa Rica",
@@ -30,11 +69,11 @@
       "slug": "por-que-la-deuda-de-mexico-alcanzo-un-record-y-como-se-compara-con-otros-paises-de-america-latina",
       "title": "Por qué la deuda de México alcanzó un récord y cómo se compara con otros países de América Latina",
       "category": "Mundo",
-      "bullets_20s": "• La deuda pública en México ha alcanzado niveles récord en las últimas décadas.\n• Este aumento ha generado preocupación sobre las futuras implicaciones económicas.\n• Comparaciones con otros países revelan una situación diversa en América Latina.\n• Analistas destacan la necesidad de políticas fiscales más sostenibles.\n• El riesgo de un incremento en tasas de interés es una alarma para los expertos.",
+      "bullets_20s": "• La deuda de México ha alcanzado su nivel más alto en 35 años, generando preocupaciones entre economistas.\n• Se analizan las implicaciones de esta deuda récord en la economía mexicana y su crecimiento futuro.\n• Otros países de América Latina enfrentan retos similares que podrían influir en sus economías también.\n• Las comparaciones con la deuda de vecinos como Brasil y Argentina podrían brindar contexto adicional.\n• Las agencias calificadoras ya están prestando atención a la situación financiera de México.\n• La fluctuación de la economía global también afectará el manejo de esta deuda en los próximos años.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-15T13:40:47.000Z",
-      "teaser": "Lo clave en 20 segundos: La deuda mexicana alcanza un récord alarmante y su comparación regional.",
+      "teaser": "Lo clave en 20 segundos: La deuda de México alcanza un récord histórico y las alarmas están sonando.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ec5a/live/6f61a230-f88e-11f1-8151-419de05b428f.jpg",
       "description": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo.",
       "featured": false
@@ -199,11 +238,11 @@
       "slug": "mi-esposo-me-drogo-y-permitio-que-otros-hombres-abusaran-de-mi-es-algo-que-le-puede-pasar-a-cualquier-persona",
       "title": "Mi esposo me drogó y permitió que otros hombres abusaran de mí. Es algo que le puede pasar a cualquier persona",
       "category": "Mundo",
-      "bullets_20s": "• La historia de Joanne Young profundiza en el abuso y la violencia en las relaciones.\n• El testimonio revela cómo abusos ocultos pueden ocurrir en matrimonios aparentemente felices.\n• Se destaca la importancia de la concienciación sobre la violencia de género hoy en día.\n• Los expertos sugieren atención a señales de alerta en las relaciones románticas.\n• La entrevista busca crear un diálogo más amplio sobre el consentimiento y el abuso.",
+      "bullets_20s": "• Joanne Young narra su experiencia traumática y cómo afectó su vida personal y emocional.\n• La entrevista revela la realidad de situaciones de abuso en el ámbito doméstico y sus implicaciones.\n• Es esencial hablar sobre el abuso y la violencia como temas que afectan a muchas personas.\n• El testimonio busca generar conciencia sobre lo que se vive en relaciones aparentemente felices.\n• Historias similares muestran que el abuso puede ocurrir en cualquier contexto y sin advertencias.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm0qjx3d4d5jo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-15T11:51:20.000Z",
-      "teaser": "Lo clave en 20 segundos: el testimonio de cómo el abuso puede ser oculto en un matrimonio.",
+      "teaser": "Lo clave en 20 segundos: La impactante historia de Joanne Young sobre abuso y violencia en su matrimonio.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg",
       "description": "En una entrevista exclusiva con el programa de la BBC Newsnight, Joanne Young, que fue violada por su esposo y otros hombres, afirma que antes pensaba que su matrimonio de 20 años era \"feliz\".",
       "featured": false
@@ -368,11 +407,11 @@
       "slug": "de-la-espriella-rompe-relaciones-con-cuba-y-nicaragua-y-pide-a-sus-diplomaticos-abandonar-colombia",
       "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
       "category": "Mundo",
-      "bullets_20s": "• De la Espriella ha criticado fuertemente las políticas de Cuba y Nicaragua recientemente.\n• Las relaciones diplomáticas se han tensado por acusaciones de violaciones a derechos humanos.\n• Ambos países son señalados por acoger a criminales en sus territorios.\n• Este enfrentamiento puede tener repercusiones en la región latinoamericana.\n• La comunidad internacional observa con atención los acontecimientos en Colombia.",
+      "bullets_20s": "• De la Espriella toma decisiones firmes en política exterior respecto a Cuba y Nicaragua.\n• Las relaciones diplomáticas entre Colombia y estos países se ven profundamente afectadas.\n• Las acusaciones de violación de derechos humanos son el núcleo del conflicto.\n• Se solicita a los diplomáticos que abandonen los territorios de Nicaragua y Cuba.\n• Este movimiento puede cambiar el equilibrio político en la región de América Latina.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-15T04:12:33.000Z",
-      "teaser": "Lo clave en 20 segundos: De la Espriella rompe lazos con Cuba y Nicaragua por derechos humanos.",
+      "teaser": "Lo clave en 20 segundos: De la Espriella rompe relaciones con Cuba y Nicaragua por violaciones a derechos humanos.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/370b/live/9a54b820-f833-11f1-8da4-ff7f7dcc36e1.png",
       "description": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
       "featured": false
@@ -576,11 +615,11 @@
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "category": "Ciencia",
-      "bullets_20s": "• EDEPA se celebra cada dos años desde 2009, promoviendo la enseñanza de la estadística.\n• El encuentro reúne a docentes, estudiantes e investigadores de diversas regiones del mundo.\n• La educación estadística es clave para interpretar información y tomar decisiones informadas.\n• Iniciativas académicas son necesarias para fortalecer la educación y reducir desigualdades.\n• El EDEPA fomenta la innovación pedagógica a través de metodologías activas y tecnologías emergentes.\n• Las conferencias magistrales abordan experiencias prácticas de enseñanza en estadística.\n• El evento busca promover la colaboración internacional entre profesionales de la educación.\n• Los talleres prácticos permiten a los participantes experimentar herramientas educativas directamente.\n• La educación de calidad requiere docentes comprometidos con su actualización continua.\n• La cultura estadística es esencial en una sociedad cada vez más orientada a datos.",
+      "bullets_20s": "• EDEPA reúne cada dos años a docentes y estudiantes de Latinoamérica y Europa para discutir estadísticas.\n• El congreso se centra en nuevas formas de enseñanza de la estadística y análisis de datos.\n• La Dra. Guillermina Sánchez López fue la conferencista magistral, abordando estrategias educativas.\n• El evento promueve la colaboración entre educadores para mejorar la calidad de la enseñanza.\n• Se destacan tres objetivos principales: innovación, actualización y colaboración internacional en educación.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: EDEPA destaca la educación estadística en el Tecnológico de Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: EDEPA busca transformar la enseñanza de estadísticas en la era digital.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -849,11 +888,11 @@
       "slug": "80-nuevos-talentos-en-ingenieria-listos-para-impulsar-la-industria-de-dispositivos-medicos-en-costa-rica",
       "title": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "category": "Costa Rica",
-      "bullets_20s": "• La primera generación de Talent Bridge se gradúa con enfoque en la industria médica de Costa Rica.\n• El programa se centra en preparar ingenieros para el sector de dispositivos médicos.\n• Se graduaron 80 estudiantes, principalmente del TEC, listos para el mercado laboral.\n• Talent Bridge une la academia y las empresas para potenciar el talento local.\n• El sector de dispositivos médicos es crucial para las exportaciones de Costa Rica.\n• Los graduados ya están vinculados con empresas en la Zona Franca de La Lima.\n• El programa incluye desafíos reales de la industria para los estudiantes.\n• La formación abarca manufactura y entorno regulado, preparando a los graduados.\n• El TEC, PROCOMER y otros aliados impulsan esta iniciativa clave en el país.\n• Cartago se consolida como un hub para empresas tecnológicas y médicas.",
+      "bullets_20s": "• Talent Bridge prepara a estudiantes para la industria de dispositivos médicos en Costa Rica, clave para el desarrollo económico.\n• El programa cuenta con la colaboración del TEC y empresas para formar ingenieros con habilidades demandadas en el sector.\n• Ochenta graduados fortalecen sus posibilidades laborales en empresas ubicadas en la Zona Franca La Lima de Cartago.\n• Las capacitaciones incluyen temas relevantes para la manufactura de dispositivos médicos, fundamentales para el sector.\n• El programa beneficiará a la industria, mejorando la competitividad y la calidad del talento en el país.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/80-nuevos-talentos-ingenieria-listos-impulsar-industria-dispositivos-medicos-costa-rica",
       "publish_date": "2026-12-14T15:01:05.000Z",
-      "teaser": "Lo clave en 20 segundos: Graduación de 80 ingenieros listos para la industria médica en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: 80 graduados listos para transformar la industria de dispositivos médicos en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/graduacion_talentbridge_2026_gcastillo-01.JPG",
       "description": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "featured": false
@@ -2666,19 +2705,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• Ciento dos estudiantes obtuvieron certificaciones en cursos matemáticos del Tecnológico de Costa Rica.\n• Este programa permitió a estudiantes de colegios recibir créditos universitarios en matemáticas.\n• El TEC busca fortalecer la educación matemática en jóvenes mediante el proyecto Matem-TEC.\n• Los cursos de Precálculo y Cálculo tienen alta demanda entre los estudiantes de secundaria.\n• La formación en matemáticas es clave para un futuro académico exitoso en educación superior.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T00:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 estudiantes graduados en programa de matemáticas del TEC certificarán créditos universitarios.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "eugenia-zamora-los-21-anos-de-la-primera-mujer-en-presidir-el-tse-y-los-procesos-electorales-que-marcaron-su-trayectoria",
       "title": "Eugenia Zamora: los 21 años de la primera mujer en presidir el TSE y los procesos electorales que marcaron su trayectoria",
       "category": "Costa Rica",
@@ -2939,14 +2965,27 @@
       "featured": false
     },
     {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Tecnológico de Costa Rica certificó a 102 estudiantes de secundaria en cursos de matemáticas universitarias.\n• Dicho programa busca mejorar la formación matemática en educación media desde 1987.\n• Los graduados pueden convalidar sus materias al ingresar a las universidades públicas del país.\n• Los cursos incluidos son Precálculo y Cálculo, promoviendo una sólida base matemática.\n• La iniciativa incluye un componente para apoyar docentes de secundaria en su formación académica.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T05:28:22.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 jóvenes se gradúan en cursos de matemáticas en el TEC, preparando futuros universitarios.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
+      "featured": false
+    },
+    {
       "slug": "tec-anunciara-los-mejores-puntajes-del-proceso-admision-2027",
       "title": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "category": "Costa Rica",
-      "bullets_20s": "• El TEC anunciará los mejores 30 puntajes del proceso de Admisión 2027.\n• El evento será el martes 15 de diciembre a las 10 a.m. en Cartago.\n• La actividad se transmitirá en vivo por Facebook y YouTube del TEC.\n• Los resultados son esperados por muchos estudiantes y sus familias.\n• La ceremonia se realizará en el auditorio del Centro de las Artes.",
+      "bullets_20s": "• El TEC revela los 30 mejores puntajes del proceso de Admisión 2027 en un evento especial.\n• La ceremonia se llevará a cabo el 15 de diciembre a las 10 a.m. en Cartago.\n• Los estudiantes podrán ver la transmisión a través de Facebook y Youtube del TEC.\n• El evento se realizará en el auditorio del Centro de las Artes, en el Campus Central.\n• Se espera gran interés por parte de estudiantes y familiares en esta importante noticia.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-anunciara-mejores-puntajes-proceso-admision-2027",
       "publish_date": "2026-12-09T04:00:34.000Z",
-      "teaser": "Lo clave en 20 segundos: El TEC anunciará los mejores puntajes de Admisión 2027 el 15 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: Anuncio de los mejores puntajes de Admisión 2027 del TEC.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/portada_1_1.png",
       "description": "TEC anunciará los mejores puntajes del proceso Admisión 2027",
       "featured": false
@@ -153297,8 +153336,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-15T14:45:27.003Z",
-  "total": 11792,
+  "generated_at": "2026-12-15T15:45:27.396Z",
+  "total": 11795,
   "removed_soccer_news_count": 1779,
   "removed_soccer_news_titles": [
     "El fenómeno DONGFENG en Costa Rica: Grupo Cori Car recibe reconocimiento mundial tras crecer un 221,6%",
