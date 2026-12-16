@@ -1,14 +1,66 @@
 {
   "news": [
     {
+      "slug": "prodhab-precisa-alcance-de-restricciones-de-migracion-y-recalca-deber-de-entregar-informacion-publica",
+      "title": "Prodhab precisa alcance de restricciones de Migración y recalca deber de entregar información pública",
+      "category": "Costa Rica",
+      "bullets_20s": "• Prodhab enfatiza la importancia de la transparencia en la gestión pública en Costa Rica.\n• Las nuevas restricciones de Migración generan incertidumbre sobre la información disponible.\n• Se aclara el acceso público a datos sobre viajes de funcionarios gubernamentales.\n• La claridad en los datos es fundamental para mantener la confianza ciudadana.\n• Las restricciones pueden impactar el acceso a información crítica en el futuro.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/el-pais/prodhab-precisa-alcance-de-restricciones-de/2FLTSIS6CBFRHNNWYB4F65BSSU/story/",
+      "publish_date": "2026-12-16T02:15:58.000Z",
+      "teaser": "Lo clave en 20 segundos: Prodhab aclara el acceso a datos de funcionarios tras restricciones de Migración.",
+      "image_url": "https://www.nacion.com/resizer/v2/QY7AM4V72FEXJJMXLHKISHY7SQ.JPG?smart=true&auth=5bd071df975344e243e80de1b1dff149315adfc270451b0c63876b4c1dc87c13&width=1440",
+      "description": "La Prodhab aclara cuáles datos sobre viajes de funcionarios públicos siguen siendo de acceso público tras las nuevas restricciones de Migración en Costa Rica.",
+      "featured": false
+    },
+    {
+      "slug": "diputados-aprueban-proyecto-para-beneficiar-a-10-familias-de-varablanca-que-genero-denuncias-de-plagio-contra-el-ppso",
+      "title": "Diputados aprueban proyecto para beneficiar a 10 familias de Varablanca que generó denuncias de plagio contra el PPSO",
+      "category": "Costa Rica",
+      "bullets_20s": "• El proyecto busca mejorar la calidad de vida de familias en Varablanca mediante ayuda financiera.\n• Las denuncias de plagio han generado controversia y debate entre los partidos políticos.\n• Se realizó un intenso debate en el Congreso sobre la validez del proyecto aprobado.\n• El PLN señala cuestiones éticas en la tramitación del proyecto y su correspondencia política.\n• El beneficio social es el principal argumento a favor del proyecto en discusión.",
+      "source_name": "Cristian Mora",
+      "source_url": "https://www.nacion.com/politica/diputados-aprueban-proyecto-para-beneficiar-a-10/LJEDZHWNB5GJZNHRYZCIESVLAM/story/",
+      "publish_date": "2026-12-16T01:56:32.000Z",
+      "teaser": "Lo clave en 20 segundos: Proyecto aprobado para ayudar a familias en Varablanca, en medio de denuncias de plagio.",
+      "image_url": "https://www.nacion.com/resizer/v2/N3DNIQVQY5HLXLWLLJUA27B6EY.JPG?auth=299d054da6188eb3e59101008856161f9576de09e784bd64fd5877768ab7cef2&smart=true&width=4000&height=2666",
+      "description": "El Congreso aprobó el proyecto para beneficiar a 10 familias de Varablanca, cuya tramitación generó denuncias de plagio del PLN contra Pueblo Soberano.",
+      "featured": false
+    },
+    {
+      "slug": "salvador-padilla-responde-a-laura-fernandez-e-invita-a-la-presidenta-a-su-despacho-para-discutir-sobre-supuesto-narcogob",
+      "title": "Salvador Padilla responde a Laura Fernández e invita a la presidenta a su despacho para discutir sobre supuesto ‘narcogobierno’",
+      "category": "Costa Rica",
+      "bullets_20s": "• Salvador Padilla reitera sus acusaciones sobre un posible narcogobierno en Costa Rica.\n• Laura Fernández recibió una respuesta formal a sus preocupaciones sobre la seguridad.\n• Padilla invita a Fernández a discutir en persona sobre las preocupaciones planteadas.\n• Los recortes en el presupuesto de seguridad son un tema central en la conversación.\n• El diálogo entre autoridades es vital para abordar la situación de seguridad nacional.\n• Padilla busca aclarar su postura ante las acusaciones y debatir propuestas.\n• Fernández ha sido una voz crítica sobre el manejo de los recursos en seguridad.\n• El narcotráfico es un problema persistente en la región que requiere atención.\n• La invitación a discutir políticas de seguridad muestra un interés en el diálogo.\n• Es importante que los líderes se reúnan para resolver problemas urgentes.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/politica/salvador-padilla-responde-a-laura-fernandez-e/AIJGKNALSJE65O7EGWSBHC5GBA/story/",
+      "publish_date": "2026-12-16T01:46:07.000Z",
+      "teaser": "Lo clave en 20 segundos: Padilla responde Fernández sobre narcogobierno y seguridad.",
+      "image_url": "https://www.nacion.com/resizer/v2/AANWKCIRRZCPHBFXEKNFL3WJJQ.jpeg?auth=2ba00648814ae43e55c20ac513cf214eee902e5598f62dda5d981a40931bbb3f&smart=true&width=2793&height=1571",
+      "description": "Salvador Padilla respondió a Laura Fernández mediante un oficio en el que reiteró sus señalamientos sobre un supuesto narcogobierno y cuestionó los recortes presupuestarios en seguridad.",
+      "featured": false
+    },
+    {
+      "slug": "cuba-anuncia-el-indulto-de-709-presos-por-navidad-en-plena-tension-con-eeuu",
+      "title": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+      "category": "Mundo",
+      "bullets_20s": "• El indulto busca aliviar tensiones políticas en Cuba y mejorar la imagen internacional del país.\n• La decisión se enmarca en la celebración de las festividades navideñas y el fin de año.\n• Medios reportan la liberación de algunos presos políticos, generando reacciones mixtas.\n• La medida también responde a presiones externas y las relaciones complejas con EE.UU.\n• No se han divulgado detalles sobre los procedimientos de investigación de los beneficiarios.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-16T01:42:01.000Z",
+      "teaser": "Lo clave en 20 segundos: Cuba indulta 709 presos en contexto de tensiones con Estados Unidos.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1f1a/live/43b17cd0-f8f4-11f1-b96f-392499922075.jpg",
+      "description": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos.",
+      "featured": false
+    },
+    {
       "slug": "pln-pusc-y-frente-amplio-cuestionan-a-nogui-acosta-por-considerar-innecesarias-las-reuniones-de-jefaturas-de-fraccion-en",
       "title": "PLN, PUSC y Frente Amplio cuestionan a Nogui Acosta por considerar innecesarias las reuniones de jefaturas de fracción en sesiones extraordinarias",
       "category": "Costa Rica",
-      "bullets_20s": "• La postura de Nogui Acosta genera controversia en el ámbito político costarricense actual.\n• Representantes de diferentes partidos expresan su desacuerdo con la declaración del legislador.\n• Las reuniones de jefaturas de fracción se consideran cruciales en la toma de decisiones.\n• El debate sobre la necesidad de estas reuniones busca mejorar el proceso legislativo.\n• Las reacciones desde PLN, PUSC y Frente Amplio destacan la importancia de la colaboración política.",
+      "bullets_20s": "• Los partidos PLN, PUSC y Frente Amplio se oponen a la propuesta de Nogui Acosta.\n• Acosta considera innecesarias las reuniones de jefaturas en las sesiones extraordinarias.\n• La postura de Acosta genera controversia entre los líderes de los partidos políticos.\n• Cada fracción tiene opiniones diferentes sobre la efectividad de estas reuniones.\n• Este tema puede influir en la dinámica legislativa en el país.\n• La discusión refleja distintas visiones sobre el manejo del poder legislativo.",
       "source_name": "Cristian Mora",
       "source_url": "https://www.nacion.com/politica/pln-pusc-y-frente-amplio-cuestionan-a-nogui-acosta/OGLT3QGN55GTVOCFYLVWOYM7I4/story/",
       "publish_date": "2026-12-16T01:18:45.000Z",
-      "teaser": "Lo clave en 20 segundos: PLN, PUSC y Frente Amplio critican a Nogui Acosta por su posición respecto a reuniones.",
+      "teaser": "Lo clave en 20 segundos: PLN, PUSC y Frente Amplio critican a Acosta por su postura sobre reuniones legislativas.",
       "image_url": "https://www.nacion.com/resizer/v2/35RIXAWS65DNPP5K34YTGVBL24.jpeg?smart=true&auth=77ebf0f4da498657e4bc56c32e35e2c1ef0e31a44946b0e70813a84c4ff97a1e&width=1440",
       "description": "PLN, PUSC y Frente Amplio cuestionan la posición de Nogui Acosta sobre las reuniones de jefaturas de fracción durante las sesiones extraordinarias.",
       "featured": false
@@ -106,13 +158,13 @@
     },
     {
       "slug": "el-cofundador-de-anthropic-asegura-que-comenzo-la-singularidad-la-etapa-en-la-que-los-seres-humanos-ya-no-pueden-seguir-",
-      "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "title": "El cofundador de Anthropic asegura que comenzó la 'singularidad', la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
       "category": "Mundo",
-      "bullets_20s": "• Jack Clark, cofundador de Anthropic, destaca el inicio de una nueva era en la inteligencia artificial.\n• La singularidad se refiere a un punto crítico en el desarrollo de IA que podría superar la comprensión humana.\n• Expertos en tecnología muestran dudas sobre la afirmación de Clark, sugiriendo más análisis necesarios.\n• La inteligencia artificial sigue avanzando a un ritmo acelerado e impacta diversas industrias globalmente.\n• El debate sobre la singularidad plantea cuestiones éticas y de seguridad en la tecnología avanzada.",
+      "bullets_20s": "• La singularidad es un concepto que genera debates intensos entre expertos en tecnología.\n• Jack Clark, cofundador de Anthropic, comparte su visión sobre la inteligencia artificial avanzada.\n• El escepticismo sobre la singularidad proviene de diversas perspectivas en el ámbito científico.\n• Esta etapa representa un posible futuro donde la inteligencia artificial supera la capacidad humana.\n• La comunidad tecnológica se encuentra dividida en cuanto a las implicaciones de la singularidad.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-15T23:15:48.000Z",
-      "teaser": "Lo clave en 20 segundos: ¿Estamos a las puertas de la singularidad en inteligencia artificial?",
+      "teaser": "Lo clave en 20 segundos: La singularidad ha comenzado según Jack Clark, pero expertos son escépticos.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/838e/live/f4521670-f8dc-11f1-bb3a-cfb239a1c471.jpg",
       "description": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
       "featured": false
@@ -121,11 +173,11 @@
       "slug": "5-datos-que-revela-el-devastador-informe-de-unicef-sobre-la-violencia-que-sufren-ninos-y-adolescentes-en-america-latina",
       "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
       "category": "Mundo",
-      "bullets_20s": "• Unicef destaca el aumento de homicidios entre menores en varios países de Latinoamérica, enfatizando la urgente necesidad de atención.\n• Los índices de violencia sexual han crecido, afectando la seguridad de niñas y adolescentes en la región de forma alarming.\n• El reclutamiento forzado por grupos armados es una problemática creciente que marca la infancia de muchos en América Latina.\n• El desplazamiento forzado de familias debido a la violencia afecta de manera directa la educación y bienestar de los niños.\n• El miedo constante entre menores se ha convertido en un factor determinante que controla sus vidas diarias en varios países.",
+      "bullets_20s": "• Los homicidios de menores han aumentado notablemente en varios países de América Latina.\n• El reclutamiento forzado de niños por grupos criminales es una problemática creciente.\n• La violencia sexual contra menores de edad se ha vuelto alarmante en la región.\n• El desplazamiento forzado de familias impacta la estabilidad de los jóvenes en contextos difíciles.\n• La sensación de miedo entre los niños afecta su desarrollo emocional y bienestar general.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-15T22:22:16.000Z",
-      "teaser": "Lo clave en 20 segundos: Un impacto devastador de la violencia en la infancia de Latinoamérica.",
+      "teaser": "Lo clave en 20 segundos: Crece la violencia hacia niños en Latinoamérica, según Unicef.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/2b5a/live/0db17920-f8c0-11f1-a579-c307dab33d90.jpg",
       "description": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia.",
       "featured": false
@@ -1005,11 +1057,11 @@
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "category": "Ciencia",
-      "bullets_20s": "• El Encuentro sobre Didáctica de la Estadística se celebra cada dos años desde 2009 en Costa Rica.\n• En el EDEPA, se comparten experiencias y se buscan nuevas formas de enseñar estadística.\n• La conferencia inaugural abordó estrategias activas para formar mentes críticas en la educación estadística.\n• El evento busca fortalecer la cultura estadística en una sociedad donde los datos son cada vez más importantes.\n• El TEC promueve la colaboración internacional en el intercambio de conocimientos sobre enseñanza de estadísticas.",
+      "bullets_20s": "• El Encuentro sobre Didáctica de la Estadística reúne docentes de Latinoamérica y Europa desde 2009.\n• La novena edición del EDEPA se llevó a cabo del 7 al 11 de diciembre en Cartago, Costa Rica.\n• La Dra. Guillermina Sánchez López habló sobre estrategias para formar mentes críticas en el aula.\n• El evento promueve el intercambio de experiencias en la enseñanza de estadística y análisis de datos.\n• La educación estadística es crucial para interpretar información y tomar decisiones fundamentadas.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: EDEPA fortalece la enseñanza de estadísticas y promueve la innovación educativa.",
+      "teaser": "Lo clave en 20 segundos: EDEPA promueve la enseñanza innovadora de la estadística en un mundo de datos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -1278,11 +1330,11 @@
       "slug": "80-nuevos-talentos-en-ingenieria-listos-para-impulsar-la-industria-de-dispositivos-medicos-en-costa-rica",
       "title": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "category": "Costa Rica",
-      "bullets_20s": "• El programa Talent Bridge busca integrar a jóvenes ingenieros en la industria de dispositivos médicos.\n• El TEC, PROCOMER y la Zona Franca de La Lima colaboran en esta iniciativa formativa.\n• Estudiantes reciben capacitación en manufactura y regulación de dispositivos médicos.\n• El sector de dispositivos médicos representa una parte significativa de las exportaciones de Costa Rica.\n• Graduados ya están realizando prácticas en empresas de renombre en Cartago.",
+      "bullets_20s": "• Talent Bridge forma nuevos profesionales para la creciente industria de dispositivos médicos en Costa Rica.\n• El programa es resultado de la colaboración entre el TEC y distintas organizaciones del sector.\n• Ochenta estudiantes de ingeniería se graduaron, listos para entrar al mercado laboral médico.\n• Esta industria representa una parte significativa de las exportaciones de bienes en el país.\n• El TEC contribuye con su experiencia y conexión con los estudiantes para la formación.\n• Los graduados ya están realizando pasantías en empresas de Zona Franca La Lima.\n• La capacitación incluye prácticas en manufactura y entornos regulados de dispositivos médicos.\n• Se busca que los egresados lleguen con conocimientos aplicados desde su formación académica.\n• La enseñanza se enfoca en resolver problemas reales del sector médico y dispositivos.\n• Talent Bridge es clave para el desarrollo de talento humano en la región de Cartago.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/80-nuevos-talentos-ingenieria-listos-impulsar-industria-dispositivos-medicos-costa-rica",
       "publish_date": "2026-12-14T15:01:05.000Z",
-      "teaser": "Lo clave en 20 segundos: Talent Bridge forma a jóvenes ingenieros para dominar la industria médica costarricense.",
+      "teaser": "Lo clave en 20 segundos: 80 nuevos ingenieros listos para innovar en la industria médica de Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/graduacion_talentbridge_2026_gcastillo-01.JPG",
       "description": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "featured": false
@@ -2513,11 +2565,11 @@
       "slug": "nota-perfecta-en-el-tec-fabricio-sancho-delgado-revela-que-la-constancia-fue-su-clave-para-el-exito",
       "title": "Nota perfecta en el TEC: Fabricio Sancho Delgado revela que la constancia fue su clave para el éxito",
       "category": "Costa Rica",
-      "bullets_20s": "• Fabricio Sancho alcanzó calificación perfecta en el Proceso de Admisión 2026-2027 en el TEC.\n• El joven estudiante demostrará su pasión por la ingeniería en Computación tras la admisión.\n• A pesar de adversidades personales, su disciplina y enfoque lo llevaron al éxito académico.\n• Familia surge como apoyo clave en su trayectoria educativa y emocional durante dificultades.\n• El TEC le ofrece grandes oportunidades para su desarrollo profesional en tecnología.",
+      "bullets_20s": "• Fabricio Sancho Delgado logró una nota perfecta en el Proceso de Admisión del TEC, destacando sus esfuerzos constantes.\n• A pesar de enfrentar dificultades personales, mantuvo su enfoque y obtuvo 800 puntos en el examen de admisión.\n• Fabricio aspira a estudiar Ingeniería en Computación, guiado por su interés en los números y la tecnología.\n• La disciplina y la práctica guiada fueron esenciales para su preparación y éxito en el examen de admisión.\n• El TEC es reconocido por su calidad educativa y las oportunidades que ofrece en el campo tecnológico.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/nota-perfecta-tec-fabricio-sancho-delgado-revela-constancia-fue-su-clave-exito",
       "publish_date": "2026-12-11T16:55:46.000Z",
-      "teaser": "Lo clave en 20 segundos: Fabricio Sancho destaca por su constancia y logra nota perfecta en el TEC.",
+      "teaser": "Lo clave en 20 segundos: Fabricio Sancho, con 800 puntos, revela que la constancia fue su secreto para el éxito.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/primeros-puntajes-admision-tec-2026-2027_rgarita-19.jpg",
       "description": "Nota perfecta en el TEC: Fabricio Sancho Delgado revela que la constancia fue su clave para el éxito",
       "featured": false
@@ -3043,19 +3095,6 @@
       "featured": false
     },
     {
-      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
-      "title": "102 colegiales se graduaron en programa matemático del TEC",
-      "category": "Costa Rica",
-      "bullets_20s": "• El TEC celebró la graduación de 102 estudiantes del programa Matemática para la Enseñanza Media.\n• Esta iniciativa busca mejorar la calidad educativa de matemáticas en colegios costarricenses.\n• Los graduados obtienen créditos que se pueden convalidar en universidades públicas del país.\n• Matem-TEC es un proyecto que se inició en 1987 y ha beneficiado a muchos estudiantes.\n• El programa incluye cursos de Precálculo y Cálculo para estudiantes de secundaria.",
-      "source_name": "nchinchilla",
-      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
-      "publish_date": "2026-12-10T05:28:22.000Z",
-      "teaser": "Lo clave en 20 segundos: 102 colegiales se graduaron del programa Matem-TEC, reforzando su preparación académica.",
-      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
-      "description": "102 colegiales se graduaron en programa matemático del TEC",
-      "featured": false
-    },
-    {
       "slug": "colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial",
       "title": "Colombia vive una jornada violenta por ataques con drones y fallido atentado presidencial",
       "category": "Mundo",
@@ -3443,6 +3482,19 @@
       "teaser": "Lo clave en 20 segundos: Sospechosos usan frases cifradas en el Caso Mika para contrabando de licores.",
       "image_url": "https://www.nacion.com/resizer/v2/IYHPY65ERJBDVLCEMW6DCECHKU.JPG?auth=3d22ffb6516a302ec4df5fe823eb4de1a65db3066fd2bcd7e2f0b92f8b22a924&smart=true&width=3000&height=2000",
       "description": "Los imputados en el Caso Mika utilizaban frases en clave para referirse a presuntas actividades de contrabando de licores, según lo señala el expediente que tramita la Fiscalía y el OIJ.",
+      "featured": false
+    },
+    {
+      "slug": "102-colegiales-se-graduaron-en-programa-matematico-del-tec",
+      "title": "102 colegiales se graduaron en programa matemático del TEC",
+      "category": "Costa Rica",
+      "bullets_20s": "• El TEC certificó a 102 estudiantes de secundaria en cursos matemáticos universitarios este ciclo lectivo.\n• De los graduados, 61 completaron Precálculo y 41 finalizaron Cálculo con créditos universitarios.\n• El proyecto Matem-TEC busca mejorar la enseñanza de matemáticas en educación media desde 1987.\n• Este programa promueve la preparación de estudiantes para ingresar a universidades estatales con éxito.\n• La ceremonia destacó la colaboración entre estudiantes, familias y docentes para alcanzar los objetivos educativos.",
+      "source_name": "nchinchilla",
+      "source_url": "http://www.tec.ac.cr/102-colegiales-se-graduaron-programa-matematico-tec",
+      "publish_date": "2026-12-09T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: 102 alumnos culminaron su formación matemática y se abren puertas hacia la educación superior.",
+      "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/matem7.jpeg",
+      "description": "102 colegiales se graduaron en programa matemático del TEC",
       "featured": false
     },
     {
@@ -153739,8 +153791,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-16T01:45:27.874Z",
-  "total": 11826,
+  "generated_at": "2026-12-16T02:45:27.154Z",
+  "total": 11830,
   "removed_soccer_news_count": 1788,
   "removed_soccer_news_titles": [
     "Keylor Navas cumple 40 años y desafía el paso del tiempo: ¿Puede llegar a su cuarto Mundial?",
