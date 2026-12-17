@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "donde-estan-las-11-fincas-bananeras-que-fresh-del-monte-cerro-en-costa-rica",
+      "title": "¿Dónde están las 11 fincas bananeras que Fresh Del Monte cerró en Costa Rica?",
+      "category": "Costa Rica",
+      "bullets_20s": "• Fresh Del Monte ha tomado la difícil decisión de cerrar once fincas en Costa Rica.\n• Las fincas están ubicadas en siete distritos de la provincia de Limón.\n• El cierre incluye una superficie significativa de 4.000 hectáreas afectadas.\n• Esta decisión generará un impacto en el empleo local eliminando alrededor de 3.000 puestos.\n• El sector bananero enfrenta retos severos que afectan su operación y sostenibilidad.",
+      "source_name": "Gustavo Ortega Campos",
+      "source_url": "https://www.nacion.com/economia/donde-estan-las-11-fincas-bananeras-que-fresh-del/OQ4667ND5RFMXCCKXZHTLLYIZQ/story/",
+      "publish_date": "2026-12-17T02:19:28.000Z",
+      "teaser": "Lo clave en 20 segundos: Fresh Del Monte cierra 11 fincas bananeras en Costa Rica y miles de empleos se ven afectados.",
+      "image_url": "https://www.nacion.com/resizer/v2/Z3F4YI552FGSVJOPLYFN3YMWXE.JPG?auth=5766ce12ea196ecb05f5d543d96b795a6973c8a3b8176b4c6b90fa780411117b&smart=true&width=2656&height=1561",
+      "description": "Fresh Del Monte cerró 11 fincas bananeras en siete distritos de Limón. La decisión abarca 4.000 hectáreas y elimina unos 3.000 empleos directos",
+      "featured": false
+    },
+    {
+      "slug": "obispo-y-sacerdotes-de-limon-instan-al-gobierno-a-actuar-ante-despido-de-3000-trabajadores-de-del-monte-mas-pobreza-para",
+      "title": "Obispo y sacerdotes de Limón instan al Gobierno a actuar ante despido de 3.000 trabajadores de Del Monte: ‘Más pobreza para nuestras comunidades’",
+      "category": "Costa Rica",
+      "bullets_20s": "• El obispo Javier Román destaca el impacto económico en Limón por despidos masivos.\n• Los sacerdotes demandan atención inmediata del Gobierno a la crisis laboral.\n• El cierre de fincas de Del Monte representa una pérdida significativa para la región.\n• Las comunidades locales se verán afectadas por el aumento de la pobreza.\n• Se espera que el Gobierno responda a este llamado urgente para buscar soluciones.",
+      "source_name": "Jailine González Gómez",
+      "source_url": "https://www.nacion.com/el-pais/obispo-y-sacerdotes-de-limon-instan-al-gobierno-a/UGGCFNQL7ZCHJHBUCRUATCMLC4/story/",
+      "publish_date": "2026-12-17T02:19:15.000Z",
+      "teaser": "Lo clave en 20 segundos: Sacerdotes de Limón piden al Gobierno actuar frente a despidos masivos que agravan la pobreza.",
+      "image_url": "https://www.nacion.com/resizer/v2/YPI77KWK5RHMZDYLLU5TKWVTZU.jpeg?smart=true&auth=a6cf43749b4dce0bbf4c524942a7980ad0855d3cf504004b70a4b4293c173ded&width=1440",
+      "description": "El obispo Javier Román y el presbiterio de Limón solicitaron acciones urgentes al Gobierno tras el anuncio de 3.000 despidos por el cierre de 11 fincas bananeras de Del Monte.",
+      "featured": false
+    },
+    {
+      "slug": "se-le-escapa-a-rebeca-grynspan-la-secretaria-general-de-la-onu-financial-times-revela-nuevo-escenario",
+      "title": "¿Se le escapa a Rebeca Grynspan la Secretaría General de la ONU? ‘Financial Times’ revela nuevo escenario",
+      "category": "Mundo",
+      "bullets_20s": "• Rebeca Grynspan es una figura clave en la diplomacia actual de la ONU y enfrenta retos.\n• Estados Unidos y Rusia están en desacuerdo sobre la continuidad de su liderazgo.\n• El ‘Financial Times’ destaca la posibilidad de un secretario general interino.\n• Las decisiones sobre la Secretaría General pueden impactar la política internacional.\n• La competencia por el cargo genera inquietud en diversos sectores políticos a nivel global.",
+      "source_name": "Jailine González Gómez",
+      "source_url": "https://www.nacion.com/el-mundo/se-le-escapa-a-rebeca-grynspan-la-secretaria/XEFKPUBU35HSLDURDZT7JANGGA/story/",
+      "publish_date": "2026-12-17T01:32:06.000Z",
+      "teaser": "Lo clave en 20 segundos: La continuidad de Grynspan en la ONU está en riesgo debido a la oposición internacional.",
+      "image_url": "https://www.nacion.com/resizer/v2/3HYKELIQIZH4LLEDKIKEQAYTRY.jpg?smart=true&auth=e42c2fb799a55cfdf9ee5a00be60da4e252d47137fcdcf7c41297fd361923ed2&width=1440",
+      "description": "Rebeca Grynspan enfrenta oposición de EE. UU. y Rusia; la ONU considera nombrar un secretario general interino.",
+      "featured": false
+    },
+    {
       "slug": "choque-entre-dos-vehiculos-deja-a-dos-personas-en-estado-critico-en-la-interamericana-sur",
       "title": "Choque entre dos vehículos deja a dos personas en estado crítico en la Interamericana Sur",
       "category": "Costa Rica",
@@ -17,11 +56,11 @@
       "slug": "4-cascos-azules-de-la-onu-mueren-en-los-altos-del-golan-por-disparos-del-ejercito-israeli",
       "title": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
       "category": "Mundo",
-      "bullets_20s": "• Un ataque de artillería impacta una posición de la ONU en los Altos del Golán.\n• Los cascos azules forman parte de una misión de paz internacional.\n• Este incidente resalta el peligro en zonas de conflicto activo.\n• Las fuerzas de la ONU han estado trabajando en la región desde hace años.\n• Se espera una investigación sobre las circunstancias del incidente.",
+      "bullets_20s": "• Los cascos azules son fuerzas de paz que operan en zonas de conflicto global.\n• La ONU envía misiones de mantenimiento de paz para asegurar la estabilidad.\n• El Altos del Golán es un área de tensión histórica entre Israel y Siria.\n• Los incidentes fatales son preocupantes para las operaciones de paz de la ONU.\n• Los gobiernos suelen expresar condolencias tras la pérdida de vidas de cascos azules.\n• El conflicto en la región ha generado múltiples heridos y atención internacional.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-16T23:28:39.000Z",
-      "teaser": "Lo clave en 20 segundos: Los cascos azules de la ONU sufrieron un ataque en los Altos del Golán.",
+      "teaser": "Lo clave en 20 segundos: mueren cuatro cascos azules en el Altos del Golán por fuego israelí.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "description": "Los cascos azules nepalíes murieron cuando un disparo de artillería alcanzó \"involuntariamente\" una posición de la ONU en los Altos del Golán.",
       "featured": false
@@ -160,11 +199,11 @@
       "slug": "como-la-argentina-de-milei-acabo-entrando-en-recesion-en-medio-de-una-economia-a-dos-velocidades",
       "title": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
       "category": "Mundo",
-      "bullets_20s": "• Argentina ha enfrentado importantes dificultades económicas en los últimos años.\n• La recesión técnica se declaró tras dos trimestres consecutivos de caída del PIB.\n• El gobierno de Milei busca implementar reformas para estabilizar la economía.\n• Los expertos analizan los efectos de esta recesión sobre la población.\n• Se esperan cambios significativos en la política económica del país en 2027.",
-      "source_name": "BBC Mundo",
+      "bullets_20s": "• La economía argentina enfrenta grandes desafíos y pronósticos complicados para el futuro económico del país.\n• El país se encuentra en recesión técnica desde el segundo trimestre de 2026, afectando el crecimiento.\n• La situación se describe como una economía 'a dos velocidades', con sectores muy dispares.\n• Los indicadores económicos son preocupantes y generan incertidumbre entre la población y analistas.\n• Se esperan medidas para intentar estabilizar la economía y buscar la recuperación en 2027.",
+      "source_name": "",
       "source_url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-16T19:52:10.000Z",
-      "teaser": "Lo clave en 20 segundos: Argentina entra en recesión técnica y enfrenta desafíos económicos significativos.",
+      "teaser": "Lo clave en 20 segundos: Argentina entra en recesión técnica y enfrenta desafíos económicos complejos.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/678a/live/f8d991c0-f989-11f1-83aa-1be806eb3ef7.jpg",
       "description": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
       "featured": false
@@ -264,11 +303,11 @@
       "slug": "un-chico-de-14-anos-mato-a-mi-hija-en-su-escuela-y-fue-absuelto-ahora-lucho-por-conseguir-justicia",
       "title": "Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia",
       "category": "Mundo",
-      "bullets_20s": "• La madre busca justicia tras la muerte de su hija en una escuela malasia.\n• Un menor de edad fue absuelto en el caso del asesinato de su hija.\n• La demanda incluye a los padres del niño que cometió el crimen.\n• La situación se ha vuelto un debate sobre la justicia juvenil en Malasia.\n• Aapple Wong lucha contra el sistema judicial que le falló como madre.",
+      "bullets_20s": "• Una madre busca justicia tras el asesinato de su hija en una escuela en Malasia.\n• El acusado es un chico de 14 años que fue absuelto en el caso.\n• Aapple Wong ha demandado a varios involucrados en el trágico suceso.\n• La demanda incluye a los padres del joven y a las autoridades escolares.\n• Este caso ha levantado un debate sobre la violencia juvenil en Malasia.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-16T17:32:16.000Z",
-      "teaser": "Lo clave en 20 segundos: Madre lucha por justicia tras la muerte de su hija en una escuela malasia.",
+      "teaser": "Lo clave en 20 segundos: Una madre lucha por justicia después de una tragedia escolar.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
       "description": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
       "featured": false
@@ -836,11 +875,11 @@
       "slug": "tec-publicara-resultados-de-ingreso-a-carreras-para-el-periodo-2027-el-17-de-diciembre",
       "title": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "category": "Costa Rica",
-      "bullets_20s": "• El Tecnológico de Costa Rica anuncia los resultados de ingreso a carreras el 17 de diciembre.\n• Los postulantes podrán consultar su resultado a partir de las 2:00 p.m en su sistema.\n• El sistema de Admisión TEC será la plataforma donde se publicarán los resultados.\n• Las apelaciones se podrán realizar del 18 al 24 de diciembre en el mismo sistema.\n• Se recomienda revisar las condiciones de admisión para un proceso más claro.",
+      "bullets_20s": "• El Tecnológico de Costa Rica anunciará los resultados de ingreso el 17 de diciembre.\n• Los resultados estarán disponibles a las 2:00 p. m., hora costarricense.\n• Los postulantes pueden consultar sus resultados mediante el Sistema de Admisión TEC.\n• Las apelaciones para los resultados se podrán realizar del 18 al 24 de diciembre.\n• Se recomienda revisar las condiciones de ingreso en la página oficial del TEC.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-publicara-resultados-ingreso-carreras-periodo-2027-17-diciembre",
       "publish_date": "2026-12-15T22:38:21.000Z",
-      "teaser": "Lo clave en 20 segundos: Resultados de ingreso al TEC se publicarán el 17 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: Resultados de ingreso a carreras 2027 se publicarán el 17 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/examen_admision_tec-3_0.jpg",
       "description": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "featured": false
@@ -1732,12 +1771,12 @@
     {
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
-      "category": "Costa Rica",
-      "bullets_20s": "• Desde 2009, el EDEPA se celebra cada dos años para la actualización en enseñanza estadística.\n• Se reúnen docentes, estudiantes e investigadores de Latinoamérica y Europa en este importante encuentro.\n• La Dra. Guillermina Sánchez López presentó estrategias activas para formar mentes críticas en estadística.\n• El evento también busca fortalecer la colaboración internacional y generar redes de profesionales en matemáticas.\n• Se destaca la necesidad de mejorar la cultura estadística en una sociedad cada vez más orientada a los datos.\n• El programa incluye talleres prácticos y conferencias para enriquecer la enseñanza y aprendizaje activo.\n• El TEC reafirma su compromiso con la educación y la innovación mediante este encuentro académico.\n• El EDEPA permite el intercambio de conocimientos sobre metodologías emergentes en matemáticas.\n• Los anteriores encuentros también han generado un impacto positivo en la educación nacional de Costa Rica.\n• Se fomenta el acceso a la educación de calidad y la actualización profesional de docentes de todos los niveles.",
+      "category": "Ciencia",
+      "bullets_20s": "• Desde 2009, el EDEPA reúne a docentes y estudiantes de Latinoamérica y Europa cada dos años.\n• El evento promueve el intercambio de experiencia en la enseñanza de la estadística y probabilidad.\n• La Dra. Guillermina Sánchez López presentó estrategias para formar mentes críticas en su conferencia.\n• El acceso a educación de calidad es vital para el desarrollo humano y la reducción de desigualdades.\n• El EDEPA busca fortalecer la cultura estadística en una sociedad cada vez más basada en datos.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: EDEPA busca innovar en la enseñanza de estadísticas en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: EDEPA busca repensar la enseñanza de la estadística en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -1993,11 +2032,11 @@
       "slug": "80-nuevos-talentos-en-ingenieria-listos-para-impulsar-la-industria-de-dispositivos-medicos-en-costa-rica",
       "title": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "category": "Costa Rica",
-      "bullets_20s": "• El programa Talent Bridge forma ingenieros para el sector de dispositivos médicos en Costa Rica.\n• Ochenta estudiantes de ingeniería se graduaron en el TEC, preparándose para la industria.\n• Talent Bridge fue resultado de una alianza entre el TEC, PROCOMER y empresas del sector.\n• Este sector representa el 48% de las exportaciones de bienes del país, generando miles de empleos.\n• Los egresados cuentan con habilidades específicas para la industria médica desde su práctica.",
+      "bullets_20s": "• El programa Talent Bridge forma talento en ingeniería para la industria de dispositivos médicos en Costa Rica.\n• Ochenta estudiantes de ingeniería se graduaron, con un 94% provenientes del TEC en Cartago.\n• Este programa alinea la educación con las necesidades del sector tecnológico y médico del país.\n• Talent Bridge busca preparar a los estudiantes antes de ingresar a la práctica profesional en empresas.\n• El sector de dispositivos médicos representa casi la mitad de las exportaciones de bienes del país.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/80-nuevos-talentos-ingenieria-listos-impulsar-industria-dispositivos-medicos-costa-rica",
       "publish_date": "2026-12-14T15:01:05.000Z",
-      "teaser": "Lo clave en 20 segundos: Ochenta nuevos ingenieros llegan listos para revolucionar la industria médica en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: 80 nuevos ingenieros capacitados para la industria médica en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/graduacion_talentbridge_2026_gcastillo-01.JPG",
       "description": "80 nuevos talentos en ingeniería listos para impulsar la industria de dispositivos médicos en Costa Rica",
       "featured": false
@@ -3228,13 +3267,13 @@
       "slug": "nota-perfecta-en-el-tec-fabricio-sancho-delgado-revela-que-la-constancia-fue-su-clave-para-el-exito",
       "title": "Nota perfecta en el TEC: Fabricio Sancho Delgado revela que la constancia fue su clave para el éxito",
       "category": "Costa Rica",
-      "bullets_20s": "• Fabricio Sancho Delgado logró una calificación perfecta en el examen de admisión al TEC.\n• La constancia fue fundamental para su preparación, según el propio Fabricio.\n• El joven demostrará sus habilidades en la carrera de Ingeniería en Computación.\n• A pesar de enfrentar adversidades, mantuvo un enfoque admirable en sus estudios.\n• La importancia del apoyo familiar fue clave para su éxito académico.",
+      "bullets_20s": "• Fabricio Sancho Delgado obtuvo una calificación perfecta en el Proceso de Admisión 2026-2027 del TEC.\n• El joven enfrentó retos personales y familiares pero mantuvo su enfoque en los estudios.\n• Fabricio aclamó que la constancia fue su principal herramienta para el éxito académico.\n• A pesar de la adversidad, cerró su ciclo colegial como el mejor promedio de su clase.\n• El ingreso al TEC representa una gran oportunidad para su futuro en Ingeniería en Computación.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/nota-perfecta-tec-fabricio-sancho-delgado-revela-constancia-fue-su-clave-exito",
       "publish_date": "2026-12-11T16:55:46.000Z",
-      "teaser": "Lo clave en 20 segundos: Fabricio Sancho logra nota perfecta en el TEC gracias a su esfuerzo y constancia.",
+      "teaser": "Lo clave en 20 segundos: Fabricio Sancho obtuvo nota perfecta en el TEC destacando por su constancia y dedicación.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/primeros-puntajes-admision-tec-2026-2027_rgarita-19.jpg",
-      "description": "Nota perfecta en el TEC: Fabricio Sancho Delgado revela que la constancia fue su clave para el éxito",
+      "description": "Nota perfecta en el TEC: Fabricio Sancho Delgado revela que la constancia fue su clave para el éxito.",
       "featured": false
     },
     {
@@ -154454,10 +154493,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-17T01:45:27.748Z",
-  "total": 11881,
-  "removed_soccer_news_count": 1793,
+  "generated_at": "2026-12-17T02:45:27.491Z",
+  "total": 11884,
+  "removed_soccer_news_count": 1794,
   "removed_soccer_news_titles": [
+    "La Fedefútbol toma una decisión con la Selección Femenina de Costa Rica",
     "Esta es la ruta que traza Cartaginés para seguir en la pelea por el Apertura 2026",
     "Leonardo Vargas, presidente del Cartaginés: ‘Sí me da para pensar que existan cosas extras que pueden influir’",
     "Jugador de Sporting se devolvió desde México de un día para otro para jugar la final del Apertura 2026",
@@ -154506,7 +154546,6 @@
     "Keylor Navas y otras figuras del fútbol mundial piden a la FIFA dar voz y voto a los jugadores",
     "Dos equipos grandes de Brasil quedaron condenados al descenso",
     "Expresidente del Municipal Liberia habría ofrecido a informante de la DEA propiedades en Guápiles para probar su confianza en presuntos negocios de drogas",
-    "Tras quedar fuera de semifinales, San Carlos anunció su primera salida",
-    "Arsenal vuelve a pinchar y Manchester City se reencuentra con la victoria en la Premier"
+    "Tras quedar fuera de semifinales, San Carlos anunció su primera salida"
   ]
 }
