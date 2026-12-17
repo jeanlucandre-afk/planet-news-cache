@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "presidente-de-sala-iv-sobre-inclusion-de-disposiciones-inconstitucionales-en-presupuesto-2027-en-enero-vamos-a-dar-respu",
+      "title": "Presidente de Sala IV sobre inclusión de disposiciones inconstitucionales en Presupuesto 2027: ‘En enero vamos a dar respuesta de cuál es la ruta a seguir’",
+      "category": "Costa Rica",
+      "bullets_20s": "• El Presidente de la Sala IV anticipa un pronunciamiento temprano sobre la situación legal.\n• El enfoque es el impacto de las disposiciones inconstitucionales en el presupuesto.\n• Se espera una respuesta clara de ruta a seguir para mejorar la situación.\n• El debate sobre la inclusión de normas inconstitucionales genera gran interés.\n• Las acciones del PPSO están bajo el escrutinio del tribunal constitucional.",
+      "source_name": "Lucía Astorga",
+      "source_url": "https://www.nacion.com/politica/presidente-de-sala-iv-sobre-inclusion-de/3BB6WWJFGBGXPBV6Z6DABKRNRQ/story/",
+      "publish_date": "2026-12-17T23:22:20.000Z",
+      "teaser": "Lo clave en 20 segundos: Debate sobre inconstitucionalidad en el presupuesto nacional 2027 se abordará en enero.",
+      "image_url": "https://www.nacion.com/resizer/v2/6PV7BNZINBGNXLEP7ANNG5UMWQ.jpeg?smart=true&auth=5a3428ec630bc61e68d85444b89aef3a1f45f3bfa2d4b52e8e2ebb8f21c39c7e&width=1440",
+      "description": "Fernando Castillo indicó que el tribunal se pronunciará a inicios del próximo año sobre la decisión del PPSO de incluir en el Presupuesto Nacional 2027 disposiciones que ya habían sido declaradas inconstitucionales.",
+      "featured": false
+    },
+    {
+      "slug": "ccss-reanuda-pago-de-licencias-de-cuido-tras-recibir-991-millones",
+      "title": "CCSS reanuda pago de licencias de cuido tras recibir ¢991 millones",
+      "category": "Costa Rica",
+      "bullets_20s": "• La CCSS ha reanudado los pagos de licencias de cuido, beneficiando a muchas familias.\n• Se recibió una importante transferencia de recursos por ¢991 millones para estos pagos.\n• Los subsidios están dirigidos a pacientes terminales y niños con enfermedades graves.\n• Es un alivio para quienes dependen de estos fondos en momentos difíciles.\n• Habrá información sobre cuántos subsidios han sido depositados y los que están en proceso.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/el-pais/ccss-reanuda-pago-de-licencias-de-cuido-tras/4WR727EDCNBKFAC35S5XNJH4C4/story/",
+      "publish_date": "2026-12-17T23:05:34.000Z",
+      "teaser": "Lo clave en 20 segundos: CCSS reanuda pagos de licencias de cuido tras recibir importantes fondos.",
+      "image_url": "https://www.nacion.com/resizer/v2/PCGFGVNHONAEDFSGNE6NLUSREM.jpg?smart=true&auth=afd899d8a535992ce21bcc6900a8ffbec81fb421f0a06270f67d50392b6cc90b&width=1440",
+      "description": "La CCSS reanudó el pago de licencias de cuido para pacientes terminales y menores gravemente enfermos. Conozca cuántos subsidios se depositaron y cuáles siguen en trámite.",
+      "featured": false
+    },
+    {
+      "slug": "procurador-ivan-vincenti-respondio-al-gobierno-que-policias-no-pueden-impedir-allanamientos-a-miembros-de-supremos-poder",
+      "title": "Procurador Iván Vincenti respondió al Gobierno que policías no pueden impedir allanamientos a miembros de supremos poderes",
+      "category": "Costa Rica",
+      "bullets_20s": "• Iván Vincenti Rojas es el procurador general de Costa Rica, actualmente suspendido en su cargo.\n• El Gobierno solicitó aclaraciones sobre el papel de los policías en los allanamientos.\n• El OIJ y el Ministerio Público están realizando investigaciones que requieren allanamientos.\n• Vincenti destaca que la ley permite a las autoridades realizar estas operaciones judiciales.\n• La controversia destaca tensiones entre el poder ejecutivo y judicial en el país.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/politica/procurador-ivan-vincenti-respondio-al-gobierno-que/52UVEG5GQZH7LGUSIRLO4QV4TM/story/",
+      "publish_date": "2026-12-17T22:38:17.000Z",
+      "teaser": "Lo clave en 20 segundos: El procurador responde sobre allanamientos a altos funcionarios.",
+      "image_url": "https://www.nacion.com/resizer/v2/UIJNP5LDDJHTTHKTR2KLSLWGGQ.JPG?auth=08fdeaf51897bb91d50498abcb6fd7468f8e9137def53002fdfc557d4db06ff8&smart=true&width=3000&height=2000",
+      "description": "El procurador general Iván Vincenti Rojas, quien está suspendido del cargo, había respondido al gobierno que los policías no pueden impedir allanamientos del OIJ y el Ministerio Públicos a miembros de los supremos poderes.",
+      "featured": false
+    },
+    {
       "slug": "procurador-suspendido-ivan-vincenti-se-reune-con-embajada-de-estados-unidos",
       "title": "Procurador suspendido, Iván Vincenti, se reúne con Embajada de Estados Unidos",
       "category": "Costa Rica",
@@ -108,11 +147,11 @@
       "slug": "que-dice-la-nueva-ley-epstein-aprobada-por-el-congreso-de-eeuu-y-por-que-trump-intento-bloquearla",
       "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
       "category": "Mundo",
-      "bullets_20s": "• La nueva ley Epstein busca aumentar la transparencia sobre los archivos del caso.\n• Legisladores aseguran que es fundamental revelar información oculta al público.\n• Trump mostró resistencia a la ley, mencionando preocupaciones legales no especificadas.\n• La ley podría afectar a varias figuras de relevancia pública vinculadas al caso.\n• Se espera un debate acalorado sobre la privacidad y derechos legales en EE.UU.",
+      "bullets_20s": "• El Congreso de EE.UU. ha aprobado una nueva ley sobre el caso Epstein recientemente.\n• La ley busca transparencia en relación con archivos aún no publicados del caso Epstein.\n• Trump intentó bloquear la ley citando preocupaciones legales y de privacidad.\n• La ley podría impactar a varias figuras públicas involucradas en el caso Epstein.\n• Los legisladores argumentan que la ley ayuda a las víctimas de delitos sexuales.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T19:18:00.000Z",
-      "teaser": "Lo clave en 20 segundos: La nueva ley Epstein busca transparencia y desata controversia en EE.UU.",
+      "teaser": "Lo clave en 20 segundos: Nueva ley en EE.UU. busca revelar más sobre el caso Epstein.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
       "description": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "featured": false
@@ -121,11 +160,11 @@
       "slug": "por-que-la-poblacion-de-eeuu-crecio-al-ritmo-mas-bajo-registrado-en-la-historia-del-pais",
       "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
       "category": "Mundo",
-      "bullets_20s": "• Estados Unidos experimenta una disminución significativa en su tasa de crecimiento poblacional.\n• La Oficina del Censo proporciona datos cruciales para demostrar esta tendencia histórica.\n• El cambio en políticas migratorias impacta directamente en estas cifras de población.\n• Factores económicos también influyen en el crecimiento de la población en el país.\n• El análisis de estos datos revela patrones de migración y natalidad en EE.UU.",
+      "bullets_20s": "• La población estadounidense creció al ritmo más bajo en la historia del país, según datos recientes.\n• Factores como la migración y el nacimiento de nuevos ciudadanos impactaron este crecimiento poblacional.\n• Las políticas contra la migración implementadas en años recientes pudieron influir en este fenómeno.\n• El análisis de datos demográficos es clave para entender las tendencias actuales en Estados Unidos.\n• El crecimiento poblacional es un indicador de diversas dinámicas sociales y económicas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T19:06:23.000Z",
-      "teaser": "Lo clave en 20 segundos: EE.UU. registra el crecimiento poblacional más bajo de su historia.",
+      "teaser": "Lo clave en 20 segundos: La población de EE.UU. crece a su nivel más bajo, impacto de políticas migratorias.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg",
       "description": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
       "featured": false
@@ -342,11 +381,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento aborda la gestión de cobros judiciales de cuentas específicas.\n• Esta gestión es remitida a la Oficina de Asesoría Legal cuando es necesario.\n• Se establecen directrices claras para optimizar el proceso de cobro.\n• La normativa se actualiza periódicamente para ajustarse a las necesidades actuales.\n• Es fundamental para la recuperación de recursos financieros de la entidad.",
+      "bullets_20s": "• El procedimiento de gestión de cobro es fundamental para la recuperación de deudas.\n• Las cuentas por cobrar deben ser gestionadas por la Oficina de Asesoría Legal.\n• Es esencial seguir el proceso adecuado para asegurar la legalidad del cobro.\n• La última modificación data de diciembre del 2026, lo que indica su importancia.\n• Este tipo de procedimiento puede ayudar a mejorar la liquidez financiera.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Optimización en la gestión de cobros judiciales para cuentas pendientes.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento para la gestión de cobro judicial de cuentas por cobrar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -405,13 +444,13 @@
     },
     {
       "slug": "que-es-el-tercer-comando-puro-la-banda-narcopentecostal-que-usa-la-bandera-de-israel-como-insignia-y-gana-fuerza-en-bras",
-      "title": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
+      "title": "Qué es el Tercer Comando Puro, la banda 'narcopentecostal' que usa la bandera de Israel como insignia y gana fuerza en Brasil",
       "category": "Mundo",
-      "bullets_20s": "• La banda Tercer Comando Puro se ha mostrado como una fuerza en crecimiento en Brasil.\n• Se le considera una de las organizaciones criminales más poderosas en el país sudamericano.\n• Su insignia incluye la bandera de Israel, lo cual ha generado controversia.\n• Los servicios de inteligencia advierten sobre su creciente influencia en diversas regiones.\n• La banda se asocia con movimientos religiosos, lo que añade un trasfondo complejo a su acción.",
+      "bullets_20s": "• El Tercer Comando Puro se destaca por su crecimiento y organización criminal en Brasil.\n• Uso de símbolos religiosos en su imagen, como la bandera de Israel, despierta controversia.\n• Los servicios de inteligencia observan su influencia en diversas comunidades brasileñas.\n• Su personalidad innovadora podría haber captado la atención de jóvenes en Brasil.\n• Estudios iniciales revelan patrones de comportamiento dentro de su estructura jerárquica.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T13:16:27.000Z",
-      "teaser": "Lo clave en 20 segundos: Banda criminal en Brasil crece en influencia y usa símbolos religiosos.",
+      "teaser": "Lo clave en 20 segundos: Un vistazo a la creciente influencia del Tercer Comando Puro en Brasil.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c34f/live/e7e370a0-bf86-11ef-aff0-072ce821b6ab.png",
       "description": "Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.",
       "featured": false
@@ -459,11 +498,11 @@
       "slug": "la-corte-penal-internacional-ordena-arrestar-a-2-altos-mandos-militares-venezolanos-por-presuntos-crimenes-de-lesa-human",
       "title": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
       "category": "Mundo",
-      "bullets_20s": "• La Corte Penal Internacional ha emitido órdenes de arresto para dos mandos militares de Venezuela.\n• Las órdenes se relacionan con crímenes de lesa humanidad bajo el gobierno de Nicolás Maduro.\n• Los implicados son el general Hernández Dala y el coronel Granko Arteaga.\n• Ambos han sido mencionados en varios informes internacionales sobre violaciones de derechos humanos.\n• La decisión refleja el compromiso global de luchar contra la impunidad en crímenes atroces.",
+      "bullets_20s": "• La Corte Penal Internacional toma acciones contra militares venezolanos por crímenes de lesa humanidad.\n• Se mencionan dos altos mandos en la orden de arresto emitida por la corte internacional.\n• El gobierno de Maduro enfrenta creciente presión y escrutinio internacional por violaciones a los derechos humanos.\n• Estos arrestos reflejan la creciente preocupación global sobre la situación en Venezuela actual.\n• Informes internacionales han documentado abusos sistemáticos por parte de las fuerzas armadas en Venezuela.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T12:57:07.000Z",
-      "teaser": "Lo clave en 20 segundos: La Corte Penal Internacional ordena arrestos por crímenes de lesa humanidad en Venezuela.",
+      "teaser": "Lo clave en 20 segundos: Arresto de dos generales venezolanos por crímenes de lesa humanidad en el gobierno de Maduro.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/15c9/live/3ee816c0-fa19-11f1-a380-ff5aea4ad335.jpg",
       "description": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años.",
       "featured": false
@@ -1512,11 +1551,11 @@
       "slug": "tec-publicara-resultados-de-ingreso-a-carreras-para-el-periodo-2027-el-17-de-diciembre",
       "title": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "category": "Costa Rica",
-      "bullets_20s": "• Los resultados de ingreso estarán disponibles desde el 17 de diciembre a las 2:00 p.m.\n• Los postulantes podrán ver sus resultados a través del Sistema de Admisión del TEC.\n• Se recomienda consultar la información oficial sobre el proceso de admisión.\n• Las apelaciones podrán realizarse entre el 18 y el 24 de diciembre de 2026.\n• Es importante seguir los pasos en el sistema para presentar apelaciones.",
+      "bullets_20s": "• Los resultados estarán disponibles el 17 de diciembre de 2026 a las 2:00 p. m.\n• Los postulantes deberán consultar su resultado en el Sistema de Admisión TEC.\n• El plazo para apelaciones será del 18 al 24 de diciembre de 2026.\n• Es vital seguir las condiciones y procesos oficiales del TEC.\n• El examen de admisión es fundamental para el ingreso a las carreras.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-publicara-resultados-ingreso-carreras-periodo-2027-17-diciembre",
       "publish_date": "2026-12-15T22:38:21.000Z",
-      "teaser": "Lo clave en 20 segundos: Resultados de ingreso a carreras en el TEC estarán disponibles pronto.",
+      "teaser": "Lo clave en 20 segundos: Los resultados de ingreso para 2027 se publicarán el 17 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/examen_admision_tec-3_0.jpg",
       "description": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "featured": false
@@ -2396,11 +2435,11 @@
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "category": "Costa Rica",
-      "bullets_20s": "• Desde 2009, el EDEPA reúne a académicos para intercambiar ideas sobre enseñanza estadística.\n• El evento busca promover la cultura estadística en una sociedad cada vez más basada en datos.\n• Conferencias magistrales y talleres prácticos son parte del programa para mejorar la educación.\n• Es fundamental la colaboración internacional para fortalecer la enseñanza de estas disciplinas.\n• El EDEPA ayuda a actualizar a docentes y estudiantes con métodos y herramientas modernas.",
+      "bullets_20s": "• El EDEPA reúne a docentes, estudiantes e investigadores de Latinoamérica y Europa desde 2009.\n• Se analizan los desafíos de la enseñanza de estadística y probabilidad en diversas disciplinas educativas.\n• Las conferencias buscan promover la innovación y actualización en las prácticas pedagógicas actuales.\n• El director del TEC afirma que la educación fortalece el desarrollo humano y reduce desigualdades.\n• Se enfatiza la importancia de una cultura estadística en una sociedad cada vez más dominada por los datos.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: El EDEPA promueve la enseñanza de estadísticas en un mundo impulsado por datos.",
+      "teaser": "Lo clave en 20 segundos: El EDEPA fomenta la enseñanza de estadísticas con un enfoque innovador.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -155117,10 +155156,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-17T22:45:27.776Z",
-  "total": 11932,
-  "removed_soccer_news_count": 1797,
+  "generated_at": "2026-12-17T23:45:27.197Z",
+  "total": 11935,
+  "removed_soccer_news_count": 1798,
   "removed_soccer_news_titles": [
+    "La final de la Copa Oro 2027 será en el estadio de los Cowboys de Dallas",
     "Fútbol europeo el fin de semana: choque de extremos en Inglaterra y el Barcelona va por la docena",
     "La Fedefútbol confirma la salida de Lindsay Camila",
     "La Fedefútbol toma una decisión con la Selección Femenina de Costa Rica",
@@ -155169,7 +155209,6 @@
     "Marvin Obando, sobre Bryan Ruiz en la Selección de Costa Rica: ‘Siento que lo llevan muy rápido’",
     "Kendall Waston le dedica un mensaje a su esposa, Priscila Robles, hablándole como cliente y admirador: vea todo lo que dijo",
     "Equipo de Primera División recibe un duro golpe: pierde juicio y deberá pagar ¢234 millones",
-    "Keylor Navas y otras figuras del fútbol mundial piden a la FIFA dar voz y voto a los jugadores",
-    "Dos equipos grandes de Brasil quedaron condenados al descenso"
+    "Keylor Navas y otras figuras del fútbol mundial piden a la FIFA dar voz y voto a los jugadores"
   ]
 }
