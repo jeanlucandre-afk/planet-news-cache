@@ -1,27 +1,14 @@
 {
   "news": [
     {
-      "slug": "por-que-hay-empresas-chinas-que-estan-pagando-a-jovenes-africanos-para-que-jueguen-a-videojuegos",
-      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-      "category": "Mundo",
-      "bullets_20s": "• Las empresas chinas buscan jóvenes desde África para optimizar el tiempo de juego en Delta Force.\n• Este fenómeno resalta la creciente globalización de la industria de los videojuegos.\n• Los jugadores africanos se ven beneficiados económicamente por esta nueva tendencia.\n• China demuestra interés en crear comunidades de gamers más interactivas alrededor del mundo.\n• Los videojuegos ahora son una estrategia de marketing y entretenimiento a nivel global.",
-      "source_name": "BBC Mundo",
-      "source_url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
-      "publish_date": "2026-12-18T04:56:48.000Z",
-      "teaser": "Lo clave en 20 segundos: empresas chinas financian jóvenes africanos para mejorar la experiencia de juego.",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
-      "description": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
-      "featured": false
-    },
-    {
       "slug": "masa-de-aire-seco-reducira-las-lluvias-en-costa-rica-pero-persistiran-los-fuertes-vientos",
       "title": "Masa de aire seco reducirá las lluvias en Costa Rica, pero persistirán los fuertes vientos",
       "category": "Costa Rica",
-      "bullets_20s": "• El IMN alerta sobre un cambio en las condiciones climáticas en el país este fin de semana.\n• Una masa de aire seco está afectando las lluvias, aunque los vientos seguirán intensos.\n• La reducción de lluvias puede impactar varios sectores, como agricultura y abastecimiento de agua.\n• Se recomienda tener precaución con los fuertes vientos, especialmente en zonas costeras.\n• Las temperaturas mínimas y máximas serán comunicadas por las autoridades meteorológicas.",
+      "bullets_20s": "• El Instituto Meteorológico Nacional compartió el pronóstico climático del día para el país.\n• Se espera una reducción en las lluvias debido a una masa de aire seco presente.\n• Los vientos fuertes continuarán, afectando diversas regiones del país.\n• Autoridades aconsejan precaución ante la intensidad de los vientos esperados.\n• Temperaturas también variarán según la región y condición climática.",
       "source_name": "Silvia Ureña Corrales",
       "source_url": "https://www.nacion.com/sucesos/masa-de-aire-seco-reducira-las-lluvias-en-costa/PDQQAL3EPND7JF6PUWIC62BFS4/story/",
       "publish_date": "2026-12-18T04:55:26.000Z",
-      "teaser": "Lo clave en 20 segundos: masa de aire seco afectará lluvias, pero vientos intensos persistirán en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: masa de aire seco afectará lluvias, pero vientos se mantendrán intensos.",
       "image_url": "https://www.nacion.com/resizer/v2/J4OGGOWUPBBVZKNBYRH66YWVEI.JPG?smart=true&auth=750e2dce85d6b22d7ccc5835319db43df8dd43e3dcc008222bce34fb2e617671&width=1440",
       "description": "Conozca el pronóstico del tiempo del IMN para este viernes 18 de diciembre en Costa Rica, las regiones con mayor intensidad de viento y las temperaturas esperadas.",
       "featured": false
@@ -43,11 +30,11 @@
       "slug": "que-dice-la-nueva-ley-epstein-aprobada-por-el-congreso-de-eeuu-y-por-que-trump-intento-bloquearla",
       "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
       "category": "Mundo",
-      "bullets_20s": "• La nueva legislación busca aumentar la transparencia sobre los casos de Epstein.\n• Se espera que se publiquen más documentos vinculados al caso del delincuente sexual.\n• Trump había mostrado oposición a la ley por motivos estratégicos y legales.\n• Legisladores argumentan que es crucial abordar el legado del caso Epstein.\n• La ley también incluye medidas para proteger a las víctimas de abuso.",
+      "bullets_20s": "• La nueva ley busca aumentar la transparencia sobre los casos relacionados con Epstein.\n• Se espera que se publiquen más documentos relevantes sobre el caso Epstein.\n• Trump intentó frenar la ley argumentando que afecta la privacidad de muchas personas.\n• Los legisladores están enfocados en proporcionar justicia para las víctimas del caso.\n• La aprobación de la ley ha generado controversia en círculos políticos en EE.UU.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-18T03:02:34.000Z",
-      "teaser": "Lo clave en 20 segundos: Nueva ley en EE.UU. busca revelar más sobre el caso Epstein.",
+      "teaser": "Lo clave en 20 segundos: Nueva ley sobre Epstein busca mayor transparencia y la aprobación ha generado polémica.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
       "description": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "featured": false
@@ -89,6 +76,19 @@
       "teaser": "Lo clave en 20 segundos: MOPT pausa obras para facilitar el acceso a playas en temporada alta.",
       "image_url": "https://www.nacion.com/resizer/v2/RBV2VELGG5FA7G2CPZQFJJFSSY.JPG?auth=d8616b6f97c302ad8da737757e53c70df64eb52b97ed508dbfcf30eb3f36acad&smart=true&width=4500&height=3000",
       "description": "Conozca el calendario oficial de suspensión y reactivación de las obras viales en Costa Rica durante fin y principio de año.",
+      "featured": false
+    },
+    {
+      "slug": "por-que-hay-empresas-chinas-que-estan-pagando-a-jovenes-africanos-para-que-jueguen-a-videojuegos",
+      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+      "category": "Mundo",
+      "bullets_20s": "• Las empresas chinas están incentivando a jugadores africanos para mejorar la experiencia de videojuegos.\n• El videojuego Delta Force es popular y atrae atención mundial, incluidos jóvenes de África.\n• Los jóvenes participan en partes del juego que son consideradas menos entretenidas o aburridas.\n• A través de este método, los jugadores chinos logran avanzar más rápidamente en los videojuegos.\n• Esta tendencia muestra una integración cultural y económica entre Asia y África en el sector digital.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-18T00:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Empresas chinas pagan a jóvenes de África para jugar videojuegos en partes aburridas.",
+      "image_url": "",
+      "description": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
       "featured": false
     },
     {
@@ -264,11 +264,11 @@
       "slug": "por-que-la-poblacion-de-eeuu-crecio-al-ritmo-mas-bajo-registrado-en-la-historia-del-pais",
       "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
       "category": "Mundo",
-      "bullets_20s": "• La Oficina del Censo reporta un crecimiento poblacional sin precedentes en EE.UU.\n• El ritmo de crecimiento más bajo afecta diversas áreas como economía y cultura.\n• Factores como la migración influyen en la inusual reducción del crecimiento.\n• La política migratoria del presidente impactó considerablemente en los números.\n• Se espera que este fenómeno tenga repercusiones a largo plazo en la sociedad.",
+      "bullets_20s": "• La población de EE.UU. presenta su crecimiento más lento en la historia reciente del país.\n• Los datos del Censo muestran tendencias de migración que afectan este crecimiento poblacional.\n• Factores económicos y sociales pueden influir en la baja tasa de crecimiento poblacional.\n• Los cambios en las políticas migratorias han tenido un impacto significativo en los datos.\n• Este fenómeno puede tener repercusiones en la economía y la política del país.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T19:06:23.000Z",
-      "teaser": "Lo clave en 20 segundos: Crecimiento poblacional en EE.UU. alcanza niveles históricos por restricciones migratorias.",
+      "teaser": "Lo clave en 20 segundos: La población de EE.UU. crece a su ritmo más lento, afectada por políticas migratorias.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg",
       "description": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
       "featured": false
@@ -485,11 +485,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• La gestión de cobro judicial es un proceso clave en la recuperación de deudas.\n• La Oficina de Asesoría Legal juega un rol fundamental en este procedimiento.\n• El procedimiento establece pasos claros para facilitar el cobro efectivo.\n• Es importante entender los derechos y deberes de ambas partes involucradas.\n• El conocimiento sobre el proceso puede evitar conflictos legales futuros.",
+      "bullets_20s": "• El procedimiento establece las pautas para el cobro judicial eficaz de cuentas pendientes.\n• La Oficina de Asesoría Legal es clave en la gestión de cobros judiciales.\n• Incluye manuales y procedimientos actualizados para facilitar el proceso.\n• Resalta la importancia de las cuentas por cobrar en la gestión financiera.\n• Se menciona la última modificación del procedimiento en diciembre de 2026.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Gestión de cobro judicial de cuentas a la Oficina de Asesoría Legal.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento para gestionar cobros judiciales de cuentas pendientes en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -550,11 +550,11 @@
       "slug": "que-es-el-tercer-comando-puro-la-banda-narcopentecostal-que-usa-la-bandera-de-israel-como-insignia-y-gana-fuerza-en-bras",
       "title": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
       "category": "Mundo",
-      "bullets_20s": "• El Tercer Comando Puro es una de las organizaciones criminales más influyentes en Brasil.\n• Su uso de iconografía religiosa ha llamado la atención de las autoridades y expertos.\n• Se estima que su poder ha crecido a lo largo de los últimos años en varias regiones.\n• Los servicios de inteligencia monitorean sus actividades y expansión criminal.\n• La relación con la bandera de Israel genera debate y críticas en diversas esferas.",
+      "bullets_20s": "• El Tercer Comando Puro se ha convertido en una banda prominente en Brasil en los últimos años.\n• Utilizan simbología religiosa y nacionalista en sus actividades, como la bandera de Israel.\n• El TCP ha sido identificado por las autoridades como una organización criminal de gran influencia.\n• Los servicios de inteligencia siguen de cerca sus operaciones y expansión en el territorio brasileño.\n• Su creciente poder ha generado preocupaciones en la seguridad pública en varias ciudades.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T13:16:27.000Z",
-      "teaser": "Lo clave en 20 segundos: un vistazo a la creciente influencia del Tercer Comando Puro en Brasil.",
+      "teaser": "Lo clave en 20 segundos: Tercer Comando Puro, una banda en expansión en Brasil, simbolizada por su uso de la bandera de Israel.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c34f/live/e7e370a0-bf86-11ef-aff0-072ce821b6ab.png",
       "description": "Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.",
       "featured": false
@@ -1642,11 +1642,11 @@
       "slug": "tec-publicara-resultados-de-ingreso-a-carreras-para-el-periodo-2027-el-17-de-diciembre",
       "title": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "category": "Costa Rica",
-      "bullets_20s": "• Los resultados de admisión estarán disponibles el 17 de diciembre a las 2:00 p. m.\n• Las personas postulantes deberán consultar su resultado por el Sistema de Admisión TEC.\n• Los postulantes podrán conocer los detalles del proceso de admisión en la web oficial.\n• Las apelaciones para los resultados podrán hacerse del 18 al 24 de diciembre.\n• Es importante cumplir con los requisitos establecidos para la apelación de resultados.",
+      "bullets_20s": "• El TEC anunciará los resultados de ingreso a carreras el 17 de diciembre de 2026.\n• Los resultados estarán disponibles a partir de las 2:00 p.m. en el Sistema de Admisión.\n• Los postulantes podrán consultar su puntaje y los cupos disponibles en la plataforma.\n• Desde el 18 hasta el 24 de diciembre, se recibirán apelaciones a los resultados.\n• La información oficial sobre el proceso de admisión se encuentra en el sitio web del TEC.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-publicara-resultados-ingreso-carreras-periodo-2027-17-diciembre",
       "publish_date": "2026-12-15T22:38:21.000Z",
-      "teaser": "Lo clave en 20 segundos: Resultados de ingreso a carreras TEC disponibles el 17 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: Resultados de ingreso a carreras del TEC se publican el 17 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/examen_admision_tec-3_0.jpg",
       "description": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "featured": false
@@ -2526,11 +2526,11 @@
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "category": "Ciencia",
-      "bullets_20s": "• Desde 2009, el EDEPA reúne a docentes y estudiantes para compartir experiencias en estadística y probabilidad.\n• La novena edición se centró en la necesidad de fortalecer la cultura estadística en la sociedad actual.\n• El Dr. Luis Gerardo Meza enfatizó que la educación es clave para reducir desigualdades y mejorar oportunidades.\n• Este encuentro promueve la colaboración internacional entre especialistas en enseñanza de la estadística.\n• Las conferencias y talleres prácticos enriquecen la experiencia de aprendizaje de los participantes.\n• Se abordaron enfoques didácticos y tecnologías emergentes para impulsar la innovación educativa.\n• El evento combina participación presencial y virtual, ampliando su alcance a Latinoamérica y Europa.\n• El EDEPA busca resaltar la labor docente como fundamental para el desarrollo del país.\n• La educación de calidad requiere un compromiso constante con la actualización de los docentes.\n• Los avances tecnológicos hacen urgente la necesidad de desarrollar competencias estadísticas en todos.",
+      "bullets_20s": "• El EDEPA se celebra cada dos años y reúne a profesionales de educación de diferentes países.\n• Se busca la actualización de conocimientos sobre enseñanza de estadística y probabilidad.\n• La Dra. Guillermina Sánchez impartió una conferencia sobre estrategias para formar mentes críticas.\n• El encuentro promueve la colaboración internacional en la enseñanza de la estadística.\n• El acceso a educación de calidad es fundamental para el desarrollo humano y la equidad.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: El EDEPA busca transformar la enseñanza de la estadística en la era de los datos.",
+      "teaser": "Lo clave en 20 segundos: EDEPA es el encuentro para mejorar la educación estadística en tiempos de datos.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -155247,7 +155247,7 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-18T08:45:27.058Z",
+  "generated_at": "2026-12-18T09:45:27.613Z",
   "total": 11942,
   "removed_soccer_news_count": 1799,
   "removed_soccer_news_titles": [
