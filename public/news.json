@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "cortes-de-luz-del-ice-afectaran-limon-y-puntarenas-este-viernes",
+      "title": "Cortes de luz del ICE afectarán Limón y Puntarenas este viernes",
+      "category": "Costa Rica",
+      "bullets_20s": "• El ICE llevará a cabo cortes de luz en Limón y Puntarenas el viernes.\n• Las interrupciones serán necesarias para realizar labores de mantenimiento.\n• Los horarios específicos de cortes serán comunicados por las autoridades.\n• Usuarios afectados deben tomar precauciones el día del corte programado.\n• Se recomienda tener un plan alternativo durante la falta de electricidad.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/cortes-de-luz-del-ice-afectaran-limon-y-puntarenas/2ZBG3ER7BBEDHDCETN7BYO4Y3Y/story/",
+      "publish_date": "2026-12-18T03:30:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Cortes de luz programados por el ICE afectan Limón y Puntarenas este viernes.",
+      "image_url": "https://www.nacion.com/resizer/v2/WONXP6EELFFYTFIJIZB2EEPJCM.JPG?auth=fe14c9c597f5eadf4e71f0689291206a1c9911561000c36536b2b2443b9c606c&smart=true&width=4000&height=2667",
+      "description": "El Instituto Costarricense de Electricidad programó dos cortes de luz para este viernes 18 de diciembre por labores de mantenimiento. Conozca cuáles lugares serán afectados y en qué horarios.",
+      "featured": false
+    },
+    {
       "slug": "que-dice-la-nueva-ley-epstein-aprobada-por-el-congreso-de-eeuu-y-por-que-trump-intento-bloquearla",
       "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
       "category": "Mundo",
-      "bullets_20s": "• El Congreso de EE.UU. ha aprobado una ley relacionada con el caso Epstein y sus implicaciones legales.\n• Se busca la transparencia en los archivos que involucran a Epstein y sus actividades criminales.\n• La ley podría tener un impacto significativo en el manejo de casos de abuso sexual en el futuro.\n• Trump intentó bloquear la ley, argumentando que podría perjudicar a la imagen de ciertos aliados políticos.\n• El debate sobre la ley ha suscitado opiniones divididas en la clase política estadounidense.",
+      "bullets_20s": "• La nueva ley Epstein pretende aumentar la transparencia sobre delitos sexuales en Estados Unidos.\n• Los legisladores buscan que se haga pública más información vinculada al caso Epstein.\n• Trump intentó bloquear la ley argumentando preocupaciones sobre la privacidad y seguridad.\n• La ley podría impactar varios casos de delitos sexuales no resueltos en EE.UU.\n• El Congreso está buscando más responsabilidad en el manejo de casos de abuso sexual.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-18T03:02:34.000Z",
-      "teaser": "Lo clave en 20 segundos: La nueva ley Epstein busca más transparencia sobre casos de abuso en EE.UU.",
+      "teaser": "Lo clave en 20 segundos: Nueva ley busca mayor transparencia sobre Epstein y Trump la desafía.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
       "description": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "featured": false
@@ -225,11 +238,11 @@
       "slug": "por-que-la-poblacion-de-eeuu-crecio-al-ritmo-mas-bajo-registrado-en-la-historia-del-pais",
       "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
       "category": "Mundo",
-      "bullets_20s": "• La población de EE.UU. creció al ritmo más bajo en su historia reciente.\n• Factores como la migración y la natalidad impactan el crecimiento poblacional.\n• Las políticas migratorias influenciaron directamente el censo estadounidense.\n• Este fenómeno marca un cambio significativo en la demografía de EE.UU.\n• El análisis de datos del censo revela tendencias preocupantes para el futuro.",
+      "bullets_20s": "• La población de EE.UU. muestra el crecimiento más lento en su historia reciente.\n• El informe del Censo destaca cambios en las políticas migratorias implementadas.\n• Factores demográficos y económicos han influido significativamente en este resultado.\n• El impacto de la pandemia también se refleja en las cifras de población.\n• Se espera un debate sobre las implicaciones del crecimiento poblacional reducido.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T19:06:23.000Z",
-      "teaser": "Lo clave en 20 segundos: Población de EE.UU. crece al ritmo más bajo por políticas migratorias.",
+      "teaser": "Lo clave en 20 segundos: La población de EE.UU. crece al ritmo más bajo, afectada por políticas migratorias.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg",
       "description": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
       "featured": false
@@ -446,11 +459,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento aborda la gestión adecuada de cobros judiciales en Costa Rica.\n• Se enfoca en cuentas por cobrar remitidas a la Oficina de Asesoría Legal.\n• Destaca la importancia de un manejo legal eficiente en cobros judiciales.\n• Se espera que facilite la recuperación de créditos adeudados.\n• Incluye pautas y protocolos para un proceso judicial exitoso.",
+      "bullets_20s": "• Este procedimiento detalla la gestión de cobro judicial de cuentas por cobrar en Costa Rica.\n• Se remitirán cuentas a la Oficina de Asesoría Legal para su correcta gestión y seguimiento.\n• Los manuales y procedimientos garantizan un manejo adecuado de las cuentas pendientes.\n• La Oficina de Asesoría Legal proporciona asesoría sobre los pasos a seguir en estos casos.\n• La última modificación de este documento se realizó en diciembre del año 2026.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Procedimiento para gestionar cobros judiciales de cuentas en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento de cobro judicial claro y actualizado.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -509,13 +522,13 @@
     },
     {
       "slug": "que-es-el-tercer-comando-puro-la-banda-narcopentecostal-que-usa-la-bandera-de-israel-como-insignia-y-gana-fuerza-en-bras",
-      "title": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
+      "title": "Qué es el Tercer Comando Puro, la banda 'narcopentecostal' que usa la bandera de Israel como insignia y gana fuerza en Brasil",
       "category": "Mundo",
-      "bullets_20s": "• El Tercer Comando Puro se ha convertido en una organización criminal influyente en Brasil.\n• Se identifican con la bandera de Israel, lo que ha generado diversas reacciones.\n• Los servicios de inteligencia alertan sobre su expansión en el territorio brasileño.\n• La banda mezcla elementos religiosos con actividades delictivas justificadas por su ideología.\n• Es la tercera organización criminal más poderosa, superada por otras bien conocidas.",
+      "bullets_20s": "• El Tercer Comando Puro es una organización criminal en Brasil vinculada con el narcotráfico.\n• Se identifica con elementos de la cultura pentecostal, un fenómeno social creciente.\n• Sus operaciones han aumentado considerablemente en diferentes regiones brasileñas.\n• Utilizan la bandera de Israel como insignia, llamando la atención de las autoridades.\n• El análisis de las autoridades advierte sobre su potencial de expansión internacional.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T13:16:27.000Z",
-      "teaser": "Lo clave en 20 segundos: una banda criminal en Brasil que se identifica con Israel.",
+      "teaser": "Lo clave en 20 segundos: Conoce al Tercer Comando Puro y su alarmante influencia en Brasil.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c34f/live/e7e370a0-bf86-11ef-aff0-072ce821b6ab.png",
       "description": "Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.",
       "featured": false
@@ -589,11 +602,11 @@
       "slug": "cuanto-se-parece-la-estrategia-de-maxima-presion-de-trump-sobre-cuba-con-la-que-aplico-en-venezuela-y-que-puede-ser-dife",
       "title": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
       "category": "Mundo",
-      "bullets_20s": "• La estrategia de máxima presión busca ejercer control político en diferentes países de la región.\n• Trump aplica tácticas anteriores utilizadas en Venezuela, generando dudas sobre su efectividad.\n• Las similitudes incluyen sanciones económicas y diplomáticas sobre el gobierno cubano.\n• Analistas discuten la posibilidad de una intervención militar en Cuba, lo cual es polémico.\n• La historia demuestra que las políticas de presión pueden tener consecuencias imprevistas y graves.",
+      "bullets_20s": "• La estrategia de máxima presión de Trump busca afectar la economía cubana con sanciones.\n• La comparación entre las tácticas aplicadas en Cuba y Venezuela es un tema relevante.\n• Washington se muestra firme mientras La Habana observa las acciones de Estados Unidos.\n• El enfoque militar podría ser una posibilidad si las tensiones continúan incrementando.\n• Las decisiones sobre Cuba podrían influir en la política interna estadounidense.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cqdr18rvx8veo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-17T12:15:28.000Z",
-      "teaser": "Lo clave en 20 segundos: Estrategias similares de presión sobre Cuba y Venezuela generan expectativas en el ámbito internacional.",
+      "teaser": "Lo clave en 20 segundos: Se compara la presión de Estados Unidos sobre Cuba y Venezuela.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/730b/live/0ebac200-f9a0-11f1-8b80-f3cfe103793d.jpg",
       "description": "Washington repite ante La Habana varios pasos que dio antes de capturar al presidente venezolano Nicolás Maduro. ¿Lanzará también una operación militar en la isla?",
       "featured": false
@@ -1090,19 +1103,6 @@
       "teaser": "Lo clave en 20 segundos: La Comisión revisará calificaciones de aspirantes a la Sala III después de las entrevistas.",
       "image_url": "https://www.nacion.com/resizer/v2/4WB2IETJEZHN3NVQRIL7GWUNSE.JPG?auth=6f18b235c12063d38a03b99b238d65e3a98146eb3750b3a41cbe706e81ed409b&smart=true&width=6000&height=4000",
       "description": "Los diputados finalizaron la etapa de entrevista a los aspirantes y ahora tendrán que revisar los atestados y calificar las comparecencias antes de remitir una nómina al plenario.",
-      "featured": false
-    },
-    {
-      "slug": "cortes-de-luz-del-ice-afectaran-limon-y-puntarenas-este-viernes",
-      "title": "Cortes de luz del ICE afectarán Limón y Puntarenas este viernes",
-      "category": "Costa Rica",
-      "bullets_20s": "• Los cortes de luz se realizarán en varias zonas de Limón y Puntarenas.\n• Se programan para el viernes 18 de diciembre, según el ICE.\n• Los usuarios deben estar preparados para posibles interrupciones.\n• Se realizarán debido a labores de mantenimiento programado por el ICE.\n• Se darán a conocer las ubicaciones y horarios específicos más adelante.",
-      "source_name": "Marianela Arias Vilchez",
-      "source_url": "https://www.nacion.com/el-pais/cortes-de-luz-del-ice-afectaran-limon-y-puntarenas/2ZBG3ER7BBEDHDCETN7BYO4Y3Y/story/",
-      "publish_date": "2026-12-16T16:57:46.000Z",
-      "teaser": "Lo clave en 20 segundos: cortes de luz programados en Limón y Puntarenas por mantenimiento del ICE.",
-      "image_url": "https://www.nacion.com/resizer/v2/WONXP6EELFFYTFIJIZB2EEPJCM.JPG?auth=fe14c9c597f5eadf4e71f0689291206a1c9911561000c36536b2b2443b9c606c&smart=true&width=4000&height=2667",
-      "description": "El Instituto Costarricense de Electricidad programó dos cortes de luz para este viernes 18 de diciembre por labores de mantenimiento. Conozca cuáles lugares serán afectados y en qué horarios.",
       "featured": false
     },
     {
@@ -1616,11 +1616,11 @@
       "slug": "tec-publicara-resultados-de-ingreso-a-carreras-para-el-periodo-2027-el-17-de-diciembre",
       "title": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "category": "Costa Rica",
-      "bullets_20s": "• Los resultados estarán disponibles el 17 de diciembre de 2026 a las 2:00 p. m.\n• El Sistema de Admisión TEC permitirá consultar los resultados de los postulantes.\n• Las personas podrán conocer su puntaje y los cupos disponibles para cada carrera.\n• El proceso de apelaciones se abrirá del 18 al 24 de diciembre de 2026.\n• Es fundamental ingresar a la sección de apelaciones si se requiere.",
+      "bullets_20s": "• El TEC ofrecerá resultados de ingreso a carreras para el período 2027 en diciembre.\n• Las personas postulantes deben consultar los resultados a través del Sistema de Admisión TEC.\n• Los resultados estarán disponibles desde el 17 de diciembre a las 2:00 p.m. en línea.\n• Es posible apelar los resultados entre el 18 y 24 de diciembre de 2026.\n• La información oficial del proceso se encuentra en la página del Tecnológico de Costa Rica.",
       "source_name": "nchinchilla",
       "source_url": "http://www.tec.ac.cr/tec-publicara-resultados-ingreso-carreras-periodo-2027-17-diciembre",
       "publish_date": "2026-12-15T22:38:21.000Z",
-      "teaser": "Lo clave en 20 segundos: resultados de ingreso a carreras del TEC se publican el 17 de diciembre.",
+      "teaser": "Lo clave en 20 segundos: TEC publicará resultados de ingreso a carreras el 17 de diciembre.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/examen_admision_tec-3_0.jpg",
       "description": "TEC publicará resultados de ingreso a carreras para el período 2027, el 17 de diciembre",
       "featured": false
@@ -2499,12 +2499,12 @@
     {
       "slug": "edepa-un-espacio-del-tec-para-repensar-la-ensenanza-de-la-estadistica-en-la-era-de-los-datos",
       "title": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
-      "category": "Ciencia",
-      "bullets_20s": "• EDEPA se ha convertido en un espacio clave para la enseñanza de la estadística en Costa Rica.\n• Desde 2009, este evento se lleva a cabo cada dos años en el Tecnológico de Costa Rica.\n• Docentes y estudiantes de toda Latinoamérica se reúnen para compartir sus experiencias y conocimientos.\n• La conferecia magistral fue impartida por la Dra. Guillermina Sánchez de México.\n• El evento busca fortalecer la cultura estadística en una comunidad cada vez más basada en datos.",
+      "category": "Costa Rica",
+      "bullets_20s": "• El EDEPA se celebra desde 2009, cada dos años, reuniendo a docentes e investigadores académicos.\n• Se busca actualizar conocimientos y compartir experiencias en la enseñanza de la estadística y análisis de datos.\n• La Dra. Guillermina Sánchez López impartió una conferencia sobre estrategias activas en la enseñanza.\n• El evento se centra en fortalecer la cultura estadística en una sociedad basada en datos.\n• Los avances tecnológicos hacen urgente mejorar habilidades en la interpretación y análisis de datos.\n• El programa combina conferencias, talleres y espacios de intercambio profesional para enriquecer el aprendizaje.\n• Docentes y estudiantes de diferentes niveles educativos participan activamente en este encuentro académico.\n• EDEPA promueve la colaboración internacional y el desarrollo de investigaciones conjuntas entre profesionales.\n• Se hace un llamado a reconocer el valor del docente en la educación y su papel en el desarrollo social.\n• El TEC reafirma su compromiso con la formación continua y la innovación en la enseñanza de matemáticas.",
       "source_name": "sepacheco",
       "source_url": "http://www.tec.ac.cr/edepa-espacio-tec-repensar-ensenanza-estadistica-era-datos",
       "publish_date": "2026-12-14T20:51:54.000Z",
-      "teaser": "Lo clave en 20 segundos: EDEPA reafirma su papel en la enseñanza estadística en Costa Rica y el mundo.",
+      "teaser": "Lo clave en 20 segundos: EDEPA busca transformar la enseñanza de la estadística y fomentar el aprendizaje activo.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/media/img/main/whatsapp-image-2026-12-08-at-4.29.30-pm-3.jpeg",
       "description": "EDEPA: un espacio del TEC para repensar la enseñanza de la estadística en la era de los datos",
       "featured": false
@@ -155221,7 +155221,7 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-18T03:45:27.218Z",
+  "generated_at": "2026-12-18T04:45:27.103Z",
   "total": 11940,
   "removed_soccer_news_count": 1799,
   "removed_soccer_news_titles": [
