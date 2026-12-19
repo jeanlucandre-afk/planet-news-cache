@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "ola-de-ciberataques-en-espana-alcanza-a-dos-nuevas-empresas-y-compromete-datos-personales-de-usuarios",
+      "title": "Ola de ciberataques en España alcanza a dos nuevas empresas y compromete datos personales de usuarios",
+      "category": "Mundo",
+      "bullets_20s": "• Los ciberataques continúan afectando a empresas en diversos sectores alrededor del mundo.\n• Renfe y GLS son las últimas empresas que han sufrido brechas en su seguridad informática.\n• Los datos comprometidos incluyen correos electrónicos y direcciones personales de los usuarios.\n• Es vital que las empresas refuercen sus medidas de ciberseguridad frente a estas amenazas.\n• Los usuarios deben estar atentos a posibles fraudes tras estos incidentes de ciberseguridad.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/ola-de-ciberataques-en-espana-alcanza-a-dos-nuevas/RKQD47JGENCO5OB4VXZPSEADMU/story/",
+      "publish_date": "2026-12-19T18:04:50.000Z",
+      "teaser": "Lo clave en 20 segundos: nuevos ciberataques afectan empresas y exponen datos personales en España.",
+      "image_url": "https://www.nacion.com/resizer/v2/D2Y6E7KAHBAZ3IGR5IYZKGJSW4.jpg?smart=true&auth=ba453a654f57746118e8282dde866eb4e3a583215ad949a57b68f098e20f2616&width=1440",
+      "description": "Ciberataques contra Renfe y GLS en España comprometieron datos personales como correos electrónicos, teléfonos y direcciones postales. Las empresas no precisaron cuántas personas resultaron afectadas.",
+      "featured": false
+    },
+    {
+      "slug": "ministerio-de-seguridad-defiende-a-viceministro-citado-en-aparente-informe-confidencial-sobre-presuntos-vinculos-con-el-",
+      "title": "Ministerio de Seguridad defiende a viceministro citado en aparente informe confidencial sobre presuntos vínculos con el crimen organizado",
+      "category": "Costa Rica",
+      "bullets_20s": "• Ministerio argumenta que el viceministro actuó de manera adecuada ante las acusaciones presentadas.\n• Los señalamientos fueron emitidos en un informe que aún está en discusión y análisis.\n• Defensa verbal del ministerio busca mantener la confianza en las instituciones de seguridad.\n• La situación ha generado debate entre diferentes sectores de la sociedad costarricense.\n• Se espera que surjan más reacciones a este informe en los próximos días.",
+      "source_name": "Sebastián Sánchez, Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/politica/ministerio-de-seguridad-defiende-a-viceministro/QFCODV5XONGTJJZFJJP5LEQ7A4/story/",
+      "publish_date": "2026-12-19T17:48:37.000Z",
+      "teaser": "Lo clave en 20 segundos: El ministerio defiende a su viceministro tras acusaciones graves.",
+      "image_url": "https://www.nacion.com/resizer/v2/CFDKR4YEFZGQDL4HIE5B6SVRA4.JPG?auth=24a2a035ab7b8770337eb77e5cc63f120ce3547179b727f432001b6f5826a727&smart=true&width=3000&height=2000",
+      "description": "El Ministerio de Seguridad Pública defendió el actuar de su viceministro, Nelson Barquero Pérez, quien fue señalado este viernes por presuntos vínculos con el crimen organizado y reprochó que los cuestionamiento ocurran en este momento.",
+      "featured": false
+    },
+    {
+      "slug": "sebastian-calderon-sobrevive-a-una-demoledora-contrarreloj-y-queda-a-un-paso-del-titulo-de-la-vuelta-a-costa-rica",
+      "title": "Sebastián Calderón sobrevive a una demoledora contrarreloj y queda a un paso del título de la Vuelta a Costa Rica",
+      "category": "Costa Rica",
+      "bullets_20s": "• Sebastián Calderón se enfrenta a un reto en la Vuelta a Costa Rica en la contrarreloj.\n• El ciclista líder pierde tiempo valioso pero mantiene su posición en la competencia.\n• La carrera se está acercando a su final con mucha emoción y sorpresas.\n• Luis Aguilar da la batalla y desafía a Calderón en la contrarreloj crítica.\n• El esfuerzo físico y mental de los ciclistas se muestra en cada etapa de la competencia.",
+      "source_name": "Fanny Tayver Marín",
+      "source_url": "https://www.nacion.com/puro-deporte/sebastian-calderon-sobrevive-a-una-demoledora/6IEPL2OEZVDL3ALFDXBLVHKADU/story/",
+      "publish_date": "2026-12-19T17:41:33.000Z",
+      "teaser": "Lo clave en 20 segundos: Calderón se mantiene líder a pesar de perder tiempo crucial en la Vuelta.",
+      "image_url": "https://www.nacion.com/resizer/v2/B6B37LZ325CDFGQUBNX6VTNPUE.JPG?smart=true&auth=8f9ea9a864d8595a0c2dcea95e61c2a8271d793b983364f7e202138635edb8ee&width=1440",
+      "description": "El líder de la Vuelta a Costa Rica, Sebastián Calderón, perdió tres minutos ante Luis Aguilar pero mantuvo su camiseta a falta de una etapa para que termine la carrera.",
+      "featured": false
+    },
+    {
       "slug": "estados-unidos-evalua-delegar-parte-del-control-del-trafico-aereo-a-la-inteligencia-artificial-segun-the-new-york-times",
       "title": "Estados Unidos evalúa delegar parte del control del tráfico aéreo a la inteligencia artificial, según ‘The New York Times’",
       "category": "Mundo",
@@ -277,11 +316,11 @@
       "slug": "como-fueron-aniquilados-los-selknam-de-tierra-del-fuego-y-la-lucha-de-sus-descendientes-para-que-chile-reconociera-que-t",
       "title": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
       "category": "Mundo",
-      "bullets_20s": "• La historia de los selk'nam destaca la resistencia cultural en medio del genocidio.\n• Hema'ny Molina se convirtió en un referente para la lucha por el reconocimiento indígena.\n• Los descendientes buscan reivindicaciones de derechos y reconocimiento histórico.\n• El impacto de la colonización sigue afectando a las comunidades indígenas en la región.\n• Las tradiciones de los selk'nam son parte integral de la identidad de Tierra del Fuego.",
+      "bullets_20s": "• Los selk'nam son un pueblo indígena de Tierra del Fuego con una rica cultura ancestral.\n• Su historia está llena de sufrimiento, resistencia y la lucha por la identidad cultural.\n• Hema'ny Molina ha dedicado su vida a la defensa de su linaje y legado cultural.\n• El reconocimiento oficial por parte de Chile sigue siendo un tema de debate y lucha.\n• Las tradiciones selk'nam son parte importante del patrimonio cultural sudamericano.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-19T12:08:00.000Z",
-      "teaser": "Lo clave en 20 segundos: El legado de los selk'nam y su lucha por la justicia en Chile.",
+      "teaser": "Lo clave en 20 segundos: La lucha de los selk'nam por el reconocimiento y su cultura está lejos de haber terminado.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0f2c/live/2214c960-fa3e-11f1-9bf3-3358e77b22d3.jpg",
       "description": "Hema'ny Molina descubrió que el abuelo que hablaba con los árboles era un niño shelknam arrancado de su tierra y dedicó décadas a demostrarle a Chile que su pueblo seguía vivo.",
       "featured": false
@@ -327,13 +366,13 @@
     },
     {
       "slug": "una-cenicienta-de-la-vida-real-la-chica-pobre-de-gales-que-se-convirtio-en-una-princesa-nordica",
-      "title": "Una 'Cenicienta de la vida real': la chica pobre de Gales que se convirtió en una princesa nórdica",
+      "title": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
       "category": "Mundo",
-      "bullets_20s": "• La historia de una joven que superó la pobreza para convertirse en princesa.\n• Una vida fascinante llena de desafíos y oportunidades inesperadas.\n• El impacto de su historia en la sociedad sueca y galesa contemporánea.\n• Reflexiones sobre la realeza y la percepción del éxito personal.\n• Cómo su vida se convirtió en un ejemplo de esperanza y dedicación.",
+      "bullets_20s": "• La historia de superación de una joven que pasó de la pobreza a ser royalty.\n• Su vida muestra cómo las oportunidades pueden cambiar el rumbo de una persona.\n• La figura de la abuela de Suecia ha capturado la atención de la sociedad.\n• Pocos conocen su origen humilde en Gales, pero su legado perdura.\n• Un palacio real no es solo un lugar, sino un símbolo de transformación.",
       "source_name": "",
       "source_url": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-19T10:59:08.000Z",
-      "teaser": "Lo clave en 20 segundos: De la pobreza a la realeza, una historia inspiradora de vida.",
+      "teaser": "Lo clave en 20 segundos: la increíble historia de una joven que se convirtió en princesa.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/efc2/live/38c14dd0-f7c0-11f1-8195-9b194497d3ab.jpg",
       "description": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?",
       "featured": false
@@ -380,12 +419,12 @@
     {
       "slug": "que-es-la-singularidad-de-la-ia-el-momento-en-el-que-las-maquinas-seran-mas-inteligentes-que-los-humanos-y-como-sabremos",
       "title": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-      "category": "Mundo",
-      "bullets_20s": "• La singularidad de la IA es un concepto que genera mucha expectativa y temor en la sociedad actual.\n• Se refiere a un punto en el que las máquinas superarán la inteligencia humana en gran medida.\n• Implica que las máquinas podrán mejorar sus propias capacidades sin intervención humana.\n• Este fenómeno podría cambiar significativamente la forma en que vivimos y trabajamos.\n• Los expertos advierten sobre la necesidad de regulaciones y ética en el desarrollo de la IA.",
+      "category": "Ciencia",
+      "bullets_20s": "• La singularidad de la IA es un concepto que afecta a la inteligencia artificial actual y futura.\n• Implica que las máquinas puedan mejorar su propia inteligencia sin intervención humana.\n• Las consecuencias de alcanzar esta singularidad pueden ser tanto positivas como negativas.\n• La forma en que reconoceremos este avance en la IA es un tema de debate digno de consideración.\n• Estudios sugieren que la singularidad podría alterar profundamente la estructura social y económica.\n• Una comprensión adecuada de la IA y sus límites es fundamental para avanzar en este campo.\n• La singularidad también plantea dilemas éticos sobre el papel de las máquinas en la humanidad.\n• Hoy por hoy, la investigación sobre IA sigue su curso en laboratorios de todo el mundo.\n• Las oportunidades de progreso tecnológico son emocionantes, pero requieren responsabilidad y vigilancia.\n• Es crucial que la sociedad se prepare para los posibles desafíos que trae la IA futura.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-19T05:00:42.000Z",
-      "teaser": "Lo clave en 20 segundos: La singularidad de la IA podría transformar nuestra existencia y plantea riesgos considerables.",
+      "teaser": "Lo clave en 20 segundos: La IA podría volverse más inteligente que los humanos, planteando retos y oportunidades.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8c9d/live/81410a40-fa5a-11f1-8842-a7f17367fb32.jpg",
       "description": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad.",
       "featured": false
@@ -537,11 +576,11 @@
       "slug": "que-logro-en-su-carrera-la-nina-que-se-ha-vuelto-viral-por-una-entrevista-con-la-bbc-en-1971-en-la-que-cuestionaba-la-de",
       "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
       "category": "Mundo",
-      "bullets_20s": "• Polly Weitzman fue una niña que participó en una entrevista sobre igualdad de género en 1971.\n• Su video, junto a Vivienne Cole, ha resurgido, generando gran interés en las redes sociales hoy.\n• El contenido de la entrevista continúa siendo relevante en discusiones actuales sobre la desigualdad.\n• Las respuestas de Weitzman cuestionan los estereotipos de género establecidos en su época y la nuestra.\n• La entrevista original se realizó por la BBC, lo que resalta su impacto global en la sociedad.",
+      "bullets_20s": "• La entrevista de Polly Weitzman abordó temas de desigualdad de género de manera directa y audaz.\n• El video ha inspirado a nuevas generaciones a cuestionar las normas de género establecidas.\n• Ambas mujeres se destacaron en precisar que la igualdad debe ser una lucha constante.\n• El alcance viral del video ha revivido debates sobre feminismo y derechos de las mujeres.\n• Se ha generado discusión sobre cómo han cambiado las percepciones de género desde 1971.\n• Polly Weitzman continuó su carrera en defensa de los derechos humanos y la igualdad.\n• La entrevista original se destacó por su claridad y valentía al abordar estos temas.\n• La relevancia del video resuena hoy en día en el contexto de la lucha feminista.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-18T20:30:30.000Z",
-      "teaser": "Lo clave en 20 segundos: una niña de 1971 cuestiona la desigualdad de género en un viral video.",
+      "teaser": "Lo clave en 20 segundos: la entrevista de 1971 que sigue inspirando la lucha por la igualdad de género.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/04f5/live/bbca22a0-fb09-11f1-a65e-c357c97eeb8b.png",
       "description": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género.",
       "featured": false
@@ -1369,11 +1408,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento se centra en la gestión de cuentas por cobrar judicialmente.\n• Se remiten cuentas a la Oficina de Asesoría Legal para su gestión adecuada.\n• Se busca mejorar la efectividad en la recuperación de deudas pendientes.\n• Este manual incluye pasos detallados para la gestión del proceso judicial.\n• Se destaca la importancia de seguir protocolos establecidos para cada caso.",
+      "bullets_20s": "• Este procedimiento aborda la gestión de cobro judicial de cuentas pendientes.\n• Implica el manejo de cuentas enviadas a la Oficina de Asesoría Legal.\n• Es un manual que se actualiza frecuentemente para mejorar procesos.\n• Se enfoca en optimizar la recuperación de deudas para la institución.\n• La modificación más reciente se realizó en diciembre de 2026.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Gestión efectiva de cobro judicial de cuentas por cobrar.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento sobre cobro judicial para cuentas por cobrar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -156131,10 +156170,12 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-19T17:45:27.496Z",
-  "total": 12010,
-  "removed_soccer_news_count": 1803,
+  "generated_at": "2026-12-19T18:45:28.156Z",
+  "total": 12013,
+  "removed_soccer_news_count": 1805,
   "removed_soccer_news_titles": [
+    "El Manchester City gana con un doblete de Haaland",
+    "Figuras del fútbol juegan por una noble causa en Quepos: Alonso Solís se enreda con el marcador",
     "Cartaginés sorprende con recurso adicional previo a la apelación",
     "Cartaginés pelea por su cupo en la final: presenta apelación seis horas antes del tiempo límite",
     "¿Ya votó? Concacaf nomina a Ángel Zaldívar y Geancarlo Castro como candidatos al mejor gol del año",
@@ -156182,8 +156223,6 @@
     "Amarini Villatoro habla del golpe que recibió Cartaginés: ‘Me toca levantarlo en tres días’",
     "La FIFA necesita un cambio, según Zidane",
     "Mundial de natación cierra en Pekín con 32 récords batidos",
-    "¿Cómo el ejército de Estados Unidos ejecutó su primer fusilamiento desde la Segunda Guerra Mundial?",
-    "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-    "Platini reclama a la FIFA más de 54 millones de dólares por perjuicios"
+    "¿Cómo el ejército de Estados Unidos ejecutó su primer fusilamiento desde la Segunda Guerra Mundial?"
   ]
 }
