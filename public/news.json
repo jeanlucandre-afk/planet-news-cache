@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "perdida-de-empleos",
+      "title": "Pérdida de empleos",
+      "category": "Costa Rica",
+      "bullets_20s": "• La pérdida de empleos en el sector bananero afecta la economía nacional significativamente.\n• Se alertan sobre los tiempos difíciles que se anticipan para el futuro inmediato.\n• El sector agrícola atraviesa dificultades debido a una baja en la producción.\n• Las empresas están buscando alternativas para mantener la estabilidad laboral.\n• El gobierno debe actuar para mitigar el impacto de esta crisis en los trabajadores.",
+      "source_name": "Nuria Marín Raventós",
+      "source_url": "https://www.nacion.com/opinion/columnistas/perdida-de-empleos/ANP5JJFJKFBYTNFIGE3VZHFZGI/story/",
+      "publish_date": "2026-12-21T15:16:00.000Z",
+      "teaser": "Lo clave en 20 segundos: La economía costarricense enfrenta graves desafíos por la pérdida de empleos.",
+      "image_url": "https://www.nacion.com/resizer/v2/QL6ZPDEF5JA5FFJANUDQ6642G4.png?smart=true&auth=881f20d52e84e4c81c8c6e8ee0936550c24ae434b677efb81a8a18f4802ec68e&width=1440",
+      "description": "El año termina con un golpe muy fuerte en el sector bananero. Los motores de la economía, lenta pero sostenidamente, se van apagando; se esperan tiempos difíciles.",
+      "featured": false
+    },
+    {
+      "slug": "del-abrazo-en-el-boxeo-a-la-politica-tica-por-que-aun-es-tiempo-de-frenar-la-ola-de-polarizacion",
+      "title": "Del abrazo en el boxeo a la política tica: por qué aún es tiempo de frenar la ola de polarización",
+      "category": "Costa Rica",
+      "bullets_20s": "• La polarización en Costa Rica se ha intensificado en los últimos años de manera preocupante.\n• El boxeo, un deporte de contacto, simboliza la lucha ante la falta de diálogo político.\n• La paz social en el país enfrenta retos que requieren soluciones convenidas y participativas.\n• Las grandes cárceles no son la solución a los problemas de enfrentamiento actual.\n• Fomentar el diálogo es esencial para construir un futuro más cohesivo y estable.",
+      "source_name": "Federico Montero Mejía",
+      "source_url": "https://www.nacion.com/opinion/foros/del-abrazo-en-el-boxeo-a-la-politica-tica-por-que/H4BH5646UJBCTETLB5Y3WDILG4/story/",
+      "publish_date": "2026-12-21T14:58:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Reflexionamos sobre la polarización en Costa Rica y su impacto social.",
+      "image_url": "https://www.nacion.com/resizer/v2/XAZOM4NCSRGELMBXBESTYENSVA.jpg?smart=true&auth=b20f6f1a2032bd80fe460df3af1e2f70e289b33ee1c3c6837cd37446cd9fcee0&width=1440",
+      "description": "Una reflexión sobre cómo la polarización en Costa Rica amenaza la paz social y por qué la solución no está en las grandes cárceles, sino en el diálogo.",
+      "featured": false
+    },
+    {
+      "slug": "solsticio-de-invierno-este-21-de-diciembre-costa-rica-tendra-el-dia-mas-corto-del-2026",
+      "title": "Solsticio de invierno: Este 21 de diciembre, Costa Rica tendrá el día más corto del 2026",
+      "category": "Ciencia",
+      "bullets_20s": "• El solsticio de invierno marca el día más corto del año en el hemisferio norte.\n• Este fenómeno ocurre debido a la inclinación del eje terrestre hacia el sol.\n• Costa Rica experimentará menos horas de luz solar durante este día específico.\n• Tradicionalmente, culturas antiguas celebraban este evento Astronómico de diversas maneras.\n• El cambio en la luz solar puede influir en actividades agrícolas y laborales.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/ciencia/solsticio-de-invierno-este-21-de-diciembre-costa/K2DD6VMOWJGXLEAAJA3ZEWAMMU/story/",
+      "publish_date": "2026-12-21T14:55:27.000Z",
+      "teaser": "Lo clave en 20 segundos: El 21 de diciembre, Costa Rica vivirá el día más corto del 2026 por el solsticio de invierno.",
+      "image_url": "https://www.nacion.com/resizer/v2/WWDUHZGOTFDDHPUETREDCAT2UA.JPG?auth=e2b95662470528bc3da62dcd6d3f83b721e3f525291ebafbd02d2ac958ccecf8&smart=true&width=4500&height=3001",
+      "description": "El solsticio de invierno ocurre este lunes 21 de diciembre en Costa Rica y provoca el día más corto del 2026. Conozca por qué disminuye la luz solar, cómo influye en el país y qué sitios antiguos midieron este evento.",
+      "featured": false
+    },
+    {
       "slug": "que-es-el-solsticio-de-invierno-el-fenomeno-astronomico-que-ocurre-este-diciembre",
       "title": "¿Qué es el solsticio de invierno? El fenómeno astronómico que ocurre este diciembre",
       "category": "Ciencia",
@@ -56,11 +95,11 @@
       "slug": "construyeron-un-imperio-de-fianzas-para-migrantes-valorado-en-us200-millones-y-ahora-enfrentan-graves-acusaciones-de-abu",
       "title": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
       "category": "Mundo",
-      "bullets_20s": "• Las acusaciones se centran en abusos sexuales perpetrados por dueños de la empresa.\n• La firma ofrecía servicios de fianzas para migrantes en Estados Unidos.\n• Las víctimas son jóvenes que habían confiado en la empresa para sus trámites.\n• Las denuncias han generado un importante escándalo en el sector migratorio.\n• Se espera que las autoridades investiguen a fondo estas graves acusaciones.\n• El valor del imperio de fianzas es estimado en alrededor de 200 millones de dólares.\n• Las autoridades migratorias de EE.UU. han reaccionado ante estas denuncias.\n• El caso podría tener repercusiones legales significativas para los involucrados.",
+      "bullets_20s": "• Denuncias de abuso sexual emergen de un imperio de fianzas para migrantes en Estados Unidos.\n• La empresa, valorada en miles de millones, enfrenta graves acusaciones de sus antiguos propietarios.\n• Cinco jóvenes han señalado agresiones en un entorno de vulnerabilidad como migrantes.\n• Las acusaciones impactan la confianza en servicios destinados a poblaciones migrantes.\n• Las autoridades investigan las denuncias y los procesos de la empresa involucrada.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-21T12:59:37.000Z",
-      "teaser": "Lo clave en 20 segundos: Graves acusaciones de abuso sexual en una empresa migratoria de EEUU.",
+      "teaser": "Lo clave en 20 segundos: Denuncias de abuso sexual generan controversia en imperio de fianzas migratorias.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg",
       "description": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
       "featured": false
@@ -108,11 +147,11 @@
       "slug": "14-de-las-mejores-imagenes-de-2026",
       "title": "14 de las mejores imágenes de 2026",
       "category": "Mundo",
-      "bullets_20s": "• El año 2026 se ha caracterizado por numerosos eventos políticos y sociales significativos alrededor del mundo.\n• Desde conflictos en Oriente Medio hasta logros científicos, se han capturado momentos únicos en imágenes.\n• La exploración espacial ha dado pasos agigantados, destacando imágenes de la Luna y otros planetas.\n• Las redes sociales se han inundado de fotografías que documentan la vida cotidiana en diferentes culturas.\n• Los avances tecnológicos han permitido capturar momentos con una calidad extraordinaria, las imágenes son impactantes.",
+      "bullets_20s": "• Las imágenes de 2026 capturan momentos históricos y emotivos de distintas partes del mundo.\n• La exploración espacial sigue siendo un tema relevante, destacando la Luna y Marte.\n• Conflictos y guerras han marcado el año, mostrando la resiliencia de las comunidades.\n• Eventos climáticos extremos continúan afectando a diversas regiones del planeta.\n• La vida cotidiana en distintos países también ha sido capturada de forma conmovedora.\n• Imágenes de avances científicos muestran el progreso en la medicina y tecnología.\n• La cultura y el arte emergente reflejan la diversidad y creatividad de las sociedades.\n• Los retos ambientales siguen siendo una preocupación importante a nivel global.\n• Los movimientos sociales han dado visibilidad a importantes luchas por derechos civiles.\n• La naturaleza sigue siendo un tema central, mostrando su belleza y fragilidad.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cw8dvdj3vld1o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-21T12:23:37.000Z",
-      "teaser": "Lo clave en 20 segundos: Momentos inolvidables de un año intenso mostrado en imágenes cautivadoras.",
+      "teaser": "Lo clave en 20 segundos: Las imágenes de 2026 resumen un año intenso en el mundo.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/f516/live/41121510-fafd-11f1-857b-116d6e26972c.jpg",
       "description": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables.",
       "featured": false
@@ -212,11 +251,11 @@
       "slug": "como-una-funcionaria-de-servicios-sociales-consiguio-revelar-el-asesinato-de-una-mujer-y-encontrar-al-culpable",
       "title": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
       "category": "Mundo",
-      "bullets_20s": "• Una funcionaria de servicios sociales jugó un papel crucial en la investigación del asesinato.\n• El caso resalta la importancia del trabajo de los asistentes sociales en la comunidad.\n• Las técnicas de investigación empleadas fueron clave para descubrir la verdad detrás del crimen.\n• Se expone cómo los crímenes a veces son ocultos dentro de roles sociales comunes.\n• El caso ha generado un debate sobre la seguridad de los profesionales en el área social.",
+      "bullets_20s": "• Una funcionaria de servicios sociales detectó irregularidades en el caso de una mujer asesinada.\n• El asesino se hacía pasar por un asistente social, lo que complicó la investigación inicial.\n• La función de los servicios sociales es crucial en la protección de vulnerables en la sociedad.\n• Metodologías de investigación social ayudan a resolver crímenes relacionados con la comunidad.\n• La importancia de la colaboración entre agencias es vital para solucionar casos complejos.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-21T10:26:30.000Z",
-      "teaser": "Lo clave en 20 segundos: Un crimen revelado gracias al ingenio de una funcionaria social.",
+      "teaser": "Lo clave en 20 segundos: una funcionaria destapa un asesinato ferroviario por su trabajo.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/87ae/live/92b7d6d0-f944-11f1-a11e-7d1d67700488.jpg",
       "description": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima.",
       "featured": false
@@ -2578,13 +2617,13 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Este procedimiento es crucial para la mejoría de la gestión financiera en las instituciones.\n• Se busca un proceso más eficiente para el cobro de cuentas por cobrar judicialmente.\n• La Oficina de Asesoría Legal juega un rol fundamental en la gestión de estas cuentas.\n• Mantener un seguimiento adecuado puede reducir conflictos legales en el proceso de cobro.\n• La implementación de este procedimiento puede mejorar la recuperación de fondos perdidos.",
+      "bullets_20s": "• La Oficina de Asesoría Legal gestiona cuentas por cobrar judicialmente.\n• Este procedimiento se utiliza para optimizar el cobro de deudas pendientes.\n• Incluye pasos claros para la presentación de casos judiciales efectivos.\n• Asegura la correcta remisión de documentos a instancias legales competentes.\n• Facilita la comunicación entre deudores y la Oficina de Asesoría Legal.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Proceso para optimizar el cobro judicial de cuentas por cobrar en instituciones.",
+      "teaser": "Lo clave en 20 segundos: gestión efectiva de cobros judiciales en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
-      "description": "evsolano",
+      "description": "Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal.",
       "featured": false
     },
     {
@@ -157340,9 +157379,9 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-21T14:45:27.395Z",
-  "total": 12103,
-  "removed_soccer_news_count": 1814,
+  "generated_at": "2026-12-21T15:45:28.439Z",
+  "total": 12106,
+  "removed_soccer_news_count": 1815,
   "removed_soccer_news_titles": [
     "El fútbol de Costa Rica entra a la semana de Navidad en medio de la incertidumbre",
     "Copa de Campeones de Concacaf: A qué hora y cómo ver este lunes el sorteo de la Concachampions 2027",
