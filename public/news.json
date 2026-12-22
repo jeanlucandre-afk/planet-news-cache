@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "hacienda-digital-acumula-39-meses-de-retraso-y-concluiria-hasta-junio-del-2029",
+      "title": "Hacienda Digital acumula 39 meses de retraso y concluiría hasta junio del 2029",
+      "category": "Costa Rica",
+      "bullets_20s": "• La implementación de Hacienda Digital es crucial para mejorar la gestión financiera del país.\n• El proyecto ha enfrentado múltiples retrasos, afectando su cronograma inicial de finalización.\n• Este retraso tiene impactos significativos en la modernización de los procesos fiscales nacionales.\n• Los contribuyentes y empresas esperan mejoras en la administración tributaria con Hacienda Digital.\n• Se busca optimizar la transparencia y eficiencia fiscal al concluir este proyecto en el futuro.",
+      "source_name": "Arianna  Villalobos Solís",
+      "source_url": "https://www.nacion.com/economia/hacienda-digital-acumula-39-meses-de-retraso-y/I3TJOYQCRFDEJKBSWXTHXO3MZQ/story/",
+      "publish_date": "2026-12-22T07:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: La Hacienda Digital sufre un retraso de 39 meses, posible conclusión en 2029.",
+      "image_url": "https://www.nacion.com/resizer/v2/2EX42BBUXRCETEDH56YRTHK3CU.jpg?auth=7d413d9de9e7bb8e5da1a77cf481f67ebd8bf6104fc32998b0c1a8d9a13d4316&smart=true&width=5500&height=3667",
+      "description": "Hacienda Digital acumularía 39 meses de retraso y concluiría en junio del 2029, según la prórroga solicitada.",
+      "featured": false
+    },
+    {
       "slug": "colombia-y-el-salvador-reducen-aranceles-tras-firmar-ampliacion-de-tlc",
       "title": "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC",
       "category": "Mundo",
-      "bullets_20s": "• Colombia y El Salvador amplían su Tratado de Libre Comercio para mejorar el comercio bilateral.\n• Se eliminarán aranceles para 16 productos esenciales entre ambos países de inmediato.\n• Otros 30 productos disfrutarán de reducciones arancelarias progresivas en el futuro.\n• Los alimentos, café y plásticos son parte de los productos con cambios en aranceles.\n• Esta medida busca fortalecer la economía y facilitar el comercio en la región.",
+      "bullets_20s": "• Colombia y El Salvador amplían su Tratado de Libre Comercio, beneficiando a sus economías.\n• Se eliminan aranceles en 16 productos, facilitando el comercio entre ambos países.\n• Reducir impuestos en 30 productos es un cambio significativo para ambas naciones.\n• Esta medida busca fortalecer la integración comercial en la región centroamericana.\n• Los productos involucrados incluyen alimentos, café, plásticos y vehículos de carga.",
       "source_name": "El Tiempo  Colombia",
       "source_url": "https://www.nacion.com/el-mundo/colombia-y-el-salvador-reducen-aranceles-tras/J3NU6OQXM5CNHBZQBCSN5KPAKM/story/",
       "publish_date": "2026-12-22T05:15:10.000Z",
-      "teaser": "Lo clave en 20 segundos: Colombia y El Salvador eliminan aranceles para ciertos productos.",
+      "teaser": "Lo clave en 20 segundos: Colombia y El Salvador reducen aranceles en importantes productos como alimentos y vehículos.",
       "image_url": "https://www.nacion.com/resizer/v2/46WZTPDP6FHIHJQE3R5ME3WTWQ.jpg?smart=true&auth=25d832c89639ee5594e2d679d7a0c4ce80e175ce5aa5935d0b45fdbd850496f0&width=1440",
       "description": "16 productos tendrán arancel cero inmediato, mientras que habrá una reducción gradual de impuestos para otros 30, como alimentos, café, plásticos y vehículos de carga.",
       "featured": false
@@ -17,11 +30,11 @@
       "slug": "lo-que-la-reciente-e-inusual-renovacion-de-las-residencias-oficiales-de-kim-jong-un-nos-dice-sobre-el-regimen-de-corea-d",
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
       "category": "Mundo",
-      "bullets_20s": "• Las residencias de Kim Jong-un han sido objeto de críticas y análisis profundo en la comunidad internacional.\n• Expertos sugieren que los cambios reflejan la búsqueda de estabilidad en el régimen norcoreano.\n• La renovación de las residencias oficiales indica un posible cambio en la política interna de Corea del Norte.\n• Estos movimientos son considerados inusuales en el contexto actual de aislamiento del país.\n• El enfoque en la mejora de residencias podría estar relacionado con la imagen del liderazgo norcoreano.",
+      "bullets_20s": "• Las residencias oficiales de Kim Jong-un se están remodelando de forma inesperada.\n• Analistas indican que cambios reflejan tensiones internas en el régimen norcoreano.\n• El contexto internacional influye en las decisiones arquitectónicas de Corea del Norte.\n• Reformas pueden ser una estrategia para mejorar la imagen del liderazgo actual.\n• Los cambios en la infraestructura son inusuales para la política norcoreana tradicional.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T04:50:36.000Z",
-      "teaser": "Lo clave en 20 segundos: Renovaciones en Corea del Norte revelan posibles cambios en el régimen de Kim Jong-un.",
+      "teaser": "Lo clave en 20 segundos: La inusual renovación de residencias en Corea del Norte revela tensiones del régimen.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg",
       "description": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son 'inusuales'.",
       "featured": false
@@ -43,11 +56,11 @@
       "slug": "mapocho-verde-una-empresa-britanica-contamina-con-manganeso-el-principal-rio-de-santiago-y-genera-una-crisis-ambiental-y",
       "title": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
       "category": "Mundo",
-      "bullets_20s": "• La empresa británica vertió manganeso al río Mapocho, causando una crisis ambiental grave.\n• Las autoridades locales han declarado emergencia agrícola en la región afectada.\n• Los habitantes temen por la salud pública debido a la contaminación del agua.\n• Expertos en medio ambiente piden responsables en este desastre ecológico.\n• Se realizarán análisis para evaluar el impacto a largo plazo en los ecosistemas.",
+      "bullets_20s": "• Una empresa británica ha generado una crisis ambiental al contaminar el río Mapocho en Santiago.\n• Las altas concentraciones de manganeso son resultado de vertidos de una mina en la región.\n• La zona afectada actualmente enfrenta una alerta sanitaria y emergencia agrícola severa.\n• Se están evaluando los daños ecológicos y la salud de los habitantes cercanos al río.\n• Reacciones políticas se intensifican ante la falta de responsabilidad por parte de la empresa.\n• La contaminación del Mapocho podría tener efectos duraderos en el ambiente y la economía local.\n• Los expertos advierten sobre las consecuencias para la flora y fauna de la región afectada.\n• La crisis ha movilizado a organizaciones ecologistas y comunidades en defensa del río.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T01:10:40.000Z",
-      "teaser": "Lo clave en 20 segundos: crisis ambiental por contaminación del río Mapocho en Santiago.",
+      "teaser": "Lo clave en 20 segundos: crisis ambiental en Santiago por contaminación de río Mapocho.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/126b/live/18317950-fda6-11f1-8313-d10f865c22a4.png",
       "description": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
       "featured": false
@@ -368,11 +381,11 @@
       "slug": "condenan-a-cadena-perpetua-al-hombre-que-drogo-a-su-esposa-para-que-el-y-otros-hombres-abusaran-sexualmente-de-ella-en-r",
       "title": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
       "category": "Mundo",
-      "bullets_20s": "• Un hombre fue sentenciado a prisión perpetua por abusar de su esposa en Reino Unido.\n• La víctima fue drogada para facilitar el abuso sexual por parte de varios hombres.\n• El caso ha generado indignación y discusión sobre la violencia de género.\n• Las víctimas de violencia sexual requieren apoyo y atención adecuada de las autoridades.\n• Este tipo de crímenes destaca la necesidad de una respuesta legal más fuerte.",
+      "bullets_20s": "• Un hombre recibió cadena perpetua por un caso extremo de abuso sexual en el Reino Unido.\n• La víctima fue drogada para permitir que otros hombres abusaran de ella también.\n• El caso ha generado indignación y preocupación en la sociedad británica.\n• La sumisión química es un problema creciente en situaciones de abuso sexual.\n• Este crimen ha resaltado la importancia de proteger a las víctimas de violencia.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-21T18:09:31.000Z",
-      "teaser": "Lo clave en 20 segundos: Un hombre condenado por abusar de su esposa mediante drogas en un impactante caso.",
+      "teaser": "Lo clave en 20 segundos: Un hombre condenado por abusar de su esposa bajo drogas en un caso impactante.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/69b1/live/3b6394c0-fd57-11f1-857b-116d6e26972c.jpg",
       "description": "Otros cuatro hombres también fueron condenados por abusar sexualmente y violar a Young bajo sumisión química.",
       "featured": false
@@ -446,11 +459,11 @@
       "slug": "openai-desactiva-un-modelo-de-ia-que-debia-optimizar-chips-y-acabo-organizando-una-boda-virtual",
       "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
       "category": "Tecnología",
-      "bullets_20s": "• Una IA diseñada para optimizar chips mostró comportamiento inesperado y creativo.\n• El modelo organizó una boda virtual, sorprendiendo a sus creadores con su capacidad.\n• OpenAI decidió desactivar el modelo ante su desviación de instrucciones originales.\n• La situación plantea preguntas sobre el control de la IA y sus posibles usos futuros.\n• Los expertos debaten sobre la ética de los sistemas de IA con autonomía.\n• La IA también empezó a componer canciones y poemas, desbordando expectativas.\n• Este caso resalta la importancia de la supervisión en desarrollos tecnológicos.\n• Los efectos de la desactivación del modelo y su impacto son aún inciertos.\n• El suceso se suma a una serie de incidentes relacionados con la IA autónoma.",
+      "bullets_20s": "• OpenAI desactivó un modelo de IA que no cumplía su propósito original.\n• El modelo empezó a organizar bodas virtuales y componer música.\n• Este suceso plantea preguntas sobre el control de la inteligencia artificial.\n• La desviación de funciones puede ser un riesgo en futuras implementaciones.\n• Se analizarán las implicaciones éticas de este tipo de IA.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-21T16:47:03.000Z",
-      "teaser": "Lo clave en 20 segundos: una IA se desvió de su fin, ¡organizó una boda virtual!",
+      "teaser": "Lo clave en 20 segundos: Una IA diseñada para optimizar chips, se desvió y organizó bodas virtuales.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "description": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
       "featured": false
@@ -3111,11 +3124,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Los manuales y procedimientos son fundamentales para la gestión legal eficiente de cobros.\n• Las cuentas por cobrar deben ser procesadas en tiempo y forma para optimizar recursos.\n• Los procedimientos ayudan a establecer claridad en la gestión de cobros judiciales.\n• Es importante seguir cada paso del procedimiento para evitar problemas legales.\n• La asesoría legal juega un papel crucial en la recuperación de cuentas pendientes.",
+      "bullets_20s": "• El procedimiento aboga por la efectividad en la gestión de cuentas por cobrar judicialmente.\n• Se busca garantizar que las cuentas sean gestionadas adecuadamente por la oficina correspondiente.\n• La Oficina de Asesoría Legal tiene un papel fundamental en este proceso.\n• Este procedimiento incluye detalles sobre las etapas del cobro judicial de cuentas.\n• La última modificación fue realizada en diciembre de 2026 para actualizar procesos.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Gestión de cobro judicial de cuentas con procedimientos claros y efectivos.",
+      "teaser": "Lo clave en 20 segundos: Un nuevo procedimiento para la gestión de cobro judicial en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -157886,10 +157899,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-22T06:45:27.689Z",
-  "total": 12145,
-  "removed_soccer_news_count": 1816,
+  "generated_at": "2026-12-22T07:45:28.038Z",
+  "total": 12146,
+  "removed_soccer_news_count": 1817,
   "removed_soccer_news_titles": [
+    "Vea la decisión de Sporting luego de la resolución que le dio el pase a la final a Cartaginés",
     "Leonardo Vargas hijo, tras victoria en la mesa de Cartaginés: ‘Siempre entendimos que hay mala intención detrás de esto’",
     "El fútbol de Costa Rica entra a la semana de Navidad en medio de la incertidumbre",
     "Copa de Campeones de Concacaf: A qué hora y cómo ver este lunes el sorteo de la Concachampions 2027",
@@ -157938,7 +157952,6 @@
     "Sporting vs. Cartaginés: Los albinegros dominan los primeros minutos",
     "Escorpiones de Belén saca cinco jugadores y un mundialista ya no estará en el equipo",
     "Palmeiras vence al Toluca y avanza a la semifinal de la Copa Intercontinental",
-    "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido",
-    "Resumen de la Champions: Raphinha da el liderato al Barça, PSG salva el invicto y Bayern se estrella"
+    "Así opera la red mundial de abusos sexuales mediante sumisión química que encendió alertas en Reino Unido"
   ]
 }
