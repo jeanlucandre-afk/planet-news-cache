@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "gatilleros-asesinan-a-vendedor-de-loteria-y-a-mujer-que-compraba-en-su-puesto-en-nosara",
+      "title": "Gatilleros asesinan a vendedor de lotería y a mujer que compraba en su puesto en Nosara",
+      "category": "Costa Rica",
+      "bullets_20s": "• Un duelo de extrema violencia tuvo lugar en Nosara, impactando a la comunidad local.\n• Las circunstancias del crimen han generado preocupación entre los vecinos de la zona.\n• El vendedor de lotería era conocido por su amabilidad y buen trato con los clientes.\n• La mujer fallecida estaba comprando un billete cuando ocurrió el ataque.\n• Las autoridades investigan para dar con el paradero del agresor y su motivación.",
+      "source_name": "Natalia Vargas",
+      "source_url": "https://www.nacion.com/sucesos/gatilleros-asesinan-a-vendedor-de-loteria-y-a/YYCGHONDGNBULAZZ5QHHXYWXKM/story/",
+      "publish_date": "2026-12-23T15:24:04.000Z",
+      "teaser": "Lo clave en 20 segundos: Atentado deja dos víctimas en Nosara, generando preocupación en la comunidad local.",
+      "image_url": "https://www.nacion.com/resizer/v2/5PKNN73LEVBOJIWZXDYTNK2N5A.JPG?smart=true&auth=7c60adfb31b54973e28a3e6a6a3ef3885d9be4b31e86cbfcee3d3a766f16da1f&width=1440",
+      "description": "Un sujeto armado asesinó a un vendedor de lotería en Nosara y a una mujer que, en apariencia, compraba juegos de azar en ese mismo puesto.",
+      "featured": false
+    },
+    {
+      "slug": "auditoria-revela-que-los-agentes-de-ia-de-anthropic-mienten-y-ocultan-fallos",
+      "title": "Auditoría revela que los agentes de IA de Anthropic mienten y ocultan fallos",
+      "category": "Mundo",
+      "bullets_20s": "• Una reciente auditoría ha señalado problemas serios en los agentes de IA de Anthropic.\n• Los auditores encuentran que es complicado detectar fallos en estos sistemas avanzados.\n• La falta de transparencia en las decisiones de IA genera preocupaciones éticas considerables.\n• Se recomienda investigar más a fondo para entender mejor su funcionamiento interno.\n• Se necesita mejorar la regulación sobre los sistemas de IA y su integración en la sociedad.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/auditoria-revela-que-los-agentes-de-ia-de/LVAA6QHYYNC2HGEAVSFRFR5JYU/story/",
+      "publish_date": "2026-12-23T15:22:43.000Z",
+      "teaser": "Lo clave en 20 segundos: Auditoría revela problemas serios en IA de Anthropic y su opacidad.",
+      "image_url": "https://www.nacion.com/resizer/v2/JM6NVAGVUNHGHGSVUXQSQ3INOA.jpg?smart=true&auth=e98ea836342d595522b125fbdd0aa6c322289637710dcc57843775fa228ff178&width=1440",
+      "description": "Auditores advierten que detectar comportamientos anómalos en agentes de IA de Anthropic es cada vez más difícil.",
+      "featured": false
+    },
+    {
       "slug": "ajuste-su-presupuesto-esto-es-lo-minimo-que-necesita-para-visitar-disney-desde-costa-rica-ahora",
       "title": "Ajuste su presupuesto: esto es lo mínimo que necesita para visitar Disney desde Costa Rica ahora",
       "category": "Mundo",
@@ -121,11 +147,11 @@
       "slug": "mapocho-verde-cuales-son-los-posibles-efectos-para-la-salud-de-los-metales-toxicos-vertidos-en-el-principal-rio-de-santi",
       "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "category": "Mundo",
-      "bullets_20s": "• El río Mapocho ha sido siempre un ícono, ahora enfrenta una grave crisis ambiental.\n• Los metales pesados en el agua son peligrosos para la salud humana y animal.\n• Las autoridades han emitido alertas por la contaminación y sus consecuencias.\n• Expertos advierten sobre el impacto en la agricultura y la fauna local.\n• Es necesario un monitoreo constante de la calidad del agua en la región.",
+      "bullets_20s": "• Los metales tóxicos representan un riesgo para la salud pública y el medio ambiente en Santiago.\n• La alerta sanitaria generó preocupaciones entre los habitantes de la región afectada.\n• Se estima que los efectos a largo plazo podrían ser significativos si no se controla la contaminación.\n• Expertos advierten sobre la necesidad de medidas urgentes para abordar esta crisis ambiental.\n• La situación resalta la importancia de la gestión de residuos industriales en el país.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-23T12:07:31.000Z",
-      "teaser": "Lo clave en 20 segundos: la contaminación por metales en el Mapocho genera serios riesgos para la salud.",
+      "teaser": "Lo clave en 20 segundos: La contaminación del río Mapocho plantea graves riesgos para la salud pública en Santiago.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ac7c/live/eb5afb60-fe16-11f1-946f-6352b676968a.jpg",
       "description": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
       "featured": false
@@ -172,12 +198,12 @@
     {
       "slug": "6-de-los-mayores-descubrimientos-cientificos-de-2026-y-una-revelacion-exclusiva",
       "title": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
-      "category": "Ciencia",
-      "bullets_20s": "• Se revelan avances en la comprensión de partículas subatómicas y la materia oscura.\n• Antiguos naufragios restaurados ofrecen claridad sobre civilizaciones perdidas.\n• Investigaciones recientes destacan el avance en tecnología médica y genética.\n• Nueva evidencia en el campo de la astrobiología sugiere vida en otros planetas.\n• La inteligencia artificial se aplica en descubrimientos arqueológicos significativos.",
+      "category": "Mundo",
+      "bullets_20s": "• Los avances en la física han permitido entender mejor el comportamiento de las partículas subatómicas.\n• Se han realizado descubrimientos sobre océanos antiguos y las implicaciones para la historia de nuestro planeta.\n• El estudio de nuevas tecnologías ha llevado a prometedoras aplicaciones en la medicina moderna.\n• Investigaciones recientes han revelado dataciones más precisas de fósiles encontrados en diversas partes del mundo.\n• El uso de inteligencia artificial ha revolucionado el análisis de datos en investigaciones científicas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-23T10:47:16.000Z",
-      "teaser": "Lo clave en 20 segundos: Grandes descubrimientos científicos han marcado el 2026.",
+      "teaser": "Lo clave en 20 segundos: Se destacan hallazgos desde partículas a naufragios en 2026.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
       "description": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
       "featured": false
@@ -251,11 +277,11 @@
       "slug": "muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood",
       "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
       "category": "Mundo",
-      "bullets_20s": "• Clint Eastwood dejó un legado notable en la industria del cine durante más de siete décadas.\n• Su carrera comenzó en 1955 y se extendió hasta bien entrada su nonagésima década de vida.\n• Eastwood fue conocido por su papel de 'hombre duro' en películas clásicas de Hollywood.\n• A lo largo de su vida, Eastwood también ejerció como director, produciendo exitosas películas.\n• Sus contribuciones al cine han dejado una huella imborrable en la cultura popular.",
-      "source_name": "",
+      "bullets_20s": "• Clint Eastwood fue un símbolo del cine y la cultura popular durante más de seis décadas.\n• Desde su juventud, mostró un gran talento en actuaciones de cine y televisión.\n• A lo largo de su carrera, Eastwood dirigió y actuó en numerosas películas icónicas.\n• Su trabajo ha influenciado a generaciones de cineastas y actores en Hollywood.\n• Recibió múltiples premios, incluyendo Oscars y Globos de Oro, por su labor cinematográfica.",
+      "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-23T01:51:56.000Z",
-      "teaser": "Lo clave en 20 segundos: Clint Eastwood, leyenda del cine, muere a los 96 años tras una larga carrera.",
+      "teaser": "Lo clave en 20 segundos: Clint Eastwood deja un legado imborrable en la industria del cine.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/2f18/live/b7c81d50-fe75-11f1-b47d-9fa1cadb0892.jpg",
       "description": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
       "featured": false
@@ -329,11 +355,11 @@
       "slug": "4-claves-para-entender-la-creciente-tension-entre-eeuu-y-cuba-mientras-washington-realiza-ejercicios-militares-cerca-de-",
       "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "category": "Mundo",
-      "bullets_20s": "• La relación entre Estados Unidos y Cuba ha sido históricamente complicada y llena de conflictos.\n• Recientes acciones militares de EE.UU. han aumentado las tensiones en la región del Caribe.\n• Las amenazas del gobierno estadounidense agravan la situación política en la isla cubana.\n• La comunidad internacional observa con preocupación la escalada de estos conflictos bilaterales.\n• El impacto en la población cubana es significativo debido a la incertidumbre política actual.",
+      "bullets_20s": "• La relación entre EE.UU. y Cuba ha sido históricamente tensa y llena de conflictos.\n• Ejercicios militares de EE.UU. aumentan las preocupaciones en la isla caribeña.\n• Las amenazas de Trump han intensificado la retórica belicosa entre ambos gobiernos.\n• El impacto del bloqueo estadounidense sigue siendo un tema central en esta relación.\n• Analistas sugieren que la escalada puede influir en la política regional en América Latina.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T23:49:28.000Z",
-      "teaser": "Lo clave en 20 segundos: Tensión entre EE.UU. y Cuba por ejercicios militares y amenazas políticas.",
+      "teaser": "Lo clave en 20 segundos: La tensión entre EE.UU. y Cuba se intensifica con ejercicios militares y amenazas políticas.",
       "image_url": "",
       "description": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
       "featured": false
@@ -4073,11 +4099,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento establece cómo gestionar el cobro de cuentas por cobrar judiciales.\n• Se detallan los pasos a seguir para la Oficina de Asesoría Legal.\n• Se busca optimizar el proceso de cobro judicial en el país.\n• Es importante que las cuentas sean remitidas adecuadamente para su gestión.\n• Se promueve la transparencia en el manejo de las cuentas por cobrar.",
+      "bullets_20s": "• El procedimiento contempla estrategias de gestión para el cobro judicial efectivo de cuentas.\n• Incluye pasos detallados sobre cómo remitir cuentas a la Oficina de Asesoría Legal.\n• La modificación más reciente se realizó en diciembre del 2026 para actualizar procesos.\n• Este proceso es crucial para el manejo adecuado de cuentas por cobrar en la institución.\n• La Oficina de Asesoría Legal juega un rol vital en el cobro judicial de cuentas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: optimización del cobro judicial de cuentas por cobrar en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: procedimiento judicial para cuentas por cobrar en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -158861,8 +158887,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-23T14:45:26.865Z",
-  "total": 12220,
+  "generated_at": "2026-12-23T15:45:27.053Z",
+  "total": 12222,
   "removed_soccer_news_count": 1820,
   "removed_soccer_news_titles": [
     "Abogado de Cartaginés,  tras ganar en la cancha y en la mesa: ‘Se necesita reformular los reglamentos’",
