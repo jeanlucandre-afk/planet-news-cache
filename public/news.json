@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "muere-a-los-96-anos-el-iconico-actor-y-director-clint-eastwood-legendario-hombre-duro-de-hollywood",
+      "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario 'hombre duro' de Hollywood",
+      "category": "Mundo",
+      "bullets_20s": "• Clint Eastwood es conocido por su papel en el cine y la dirección de películas clásicas.\n• Desde 1955, tuvo una carrera destacada en la industria del entretenimiento.\n• La influencia de Eastwood en el cine se siente a lo largo de varias generaciones.\n• Se convirtió en un ícono cultural, asociándose a personajes memorables y fuertes.\n• Su legado continuará inspirando a cineastas y actores en el futuro.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-23T01:51:56.000Z",
+      "teaser": "Lo clave en 20 segundos: Clint Eastwood, ícono de Hollywood, falleció a los 96 años dejando un gran legado.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/2f18/live/b7c81d50-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "description": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
+      "featured": false
+    },
+    {
       "slug": "la-nba-aprueba-la-creacion-de-un-nuevo-equipo-en-las-vegas-para-2029",
       "title": "La NBA aprueba la creación de un nuevo equipo en Las Vegas para 2029",
       "category": "Mundo",
@@ -69,11 +82,11 @@
       "slug": "4-claves-para-entender-la-creciente-tension-entre-eeuu-y-cuba-mientras-washington-realiza-ejercicios-militares-cerca-de-",
       "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "category": "Mundo",
-      "bullets_20s": "• La tensión histórica entre EE.UU. y Cuba se ha intensificado en la última década.\n• Ejercicios militares de EE.UU. cerca de Cuba generan preocupaciones en la isla.\n• Las amenazas del expresidente Trump son un factor clave en esta escalada.\n• El contexto político dentro de Cuba afecta las relaciones con su vecino norteño.\n• Las reacciones internacionales podrían influir en el futuro de esta confrontación.",
+      "bullets_20s": "• Las relaciones entre EE.UU. y Cuba han sido históricamente conflictivas y complejas.\n• Recientes ejercicios militares de EE.UU. aumentan la preocupación en la isla caribeña.\n• Trump ha realizado amenazas que intensifican la tensión entre ambos países.\n• Díaz-Canel busca respuestas para mantener la estabilidad en su gobierno.\n• La atención mundial se centra en la posible escalada del conflicto entre naciones.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T23:49:28.000Z",
-      "teaser": "Lo clave en 20 segundos: La tensión entre EE.UU. y Cuba aumenta por ejercicios militares y amenazas políticas.",
+      "teaser": "Lo clave en 20 segundos: ¿Por qué hay tensión entre EE.UU. y Cuba actualmente?",
       "image_url": "",
       "description": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
       "featured": false
@@ -407,11 +420,11 @@
       "slug": "una-invasion-estadounidense-de-cuba-seria-una-invitacion-al-desastre-le-dice-a-la-bbc-un-destacado-senador-democrata",
       "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
       "category": "Mundo",
-      "bullets_20s": "• Un senador demócrata alerta sobre las posibles consecuencias de una invasión a Cuba por Estados Unidos.\n• La advertencia se centra en las implicaciones de una ocupación militar prolongada en la isla.\n• El contexto actual incluye tensiones políticas y riesgo de conflictos en la región del Caribe.\n• Cuba ha sido históricamente un punto focal de la política exterior estadounidense.\n• La posición del senador refleja preocupaciones sobre la estabilidad internacional y la diplomacia.",
+      "bullets_20s": "• Un senador democrático señala los riesgos de una intervención militar en Cuba por parte de EE.UU.\n• La advertencia enfatiza las consecuencias de una ocupación militar prolongada en la isla.\n• Se menciona la posibilidad de tensiones internacionales en caso de un ataque a Cuba.\n• El contexto político en EE.UU. juega un papel vital en estas consideraciones sobre Cuba.\n• El escenario descrito podría abrir un debate sobre la política exterior del país.\n• La historia de intervenciones militares de EE.UU. en Latinoamérica es compleja.\n• Las relaciones entre EE.UU. y países de la región se verían profundamente afectadas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T15:34:55.000Z",
-      "teaser": "Lo clave en 20 segundos: el senador advierte sobre las graves consecuencias de intervenir militarmente en Cuba.",
+      "teaser": "Lo clave en 20 segundos: Un senador advierte sobre las graves implicaciones de una invasión a Cuba.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/afef/live/8868d5e0-fe1b-11f1-8a12-ff4890b186c7.png",
       "description": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
       "featured": false
@@ -433,11 +446,11 @@
       "slug": "lo-que-los-panaderos-extranjeros-aprendieron-del-pan-en-mexico-el-pais-del-maiz",
       "title": "Lo que los panaderos extranjeros aprendieron del pan en México, el país del maíz",
       "category": "Mundo",
-      "bullets_20s": "• El pan en México representa una tradición profundamente arraigada en la cultura local.\n• Tres panaderos extranjeros comparten su experiencia al aprender sobre la panadería mexicana.\n• El maíz juega un papel esencial en la gastronomía y rituales de México.\n• La comunidad panadera en México se caracteriza por su unión y celebraciones colectivas.\n• Recetas navideñas son una parte fundamental de la cultura panadera en el país.\n• Cada región de México ofrece una variedad única de panes y sabores locales.\n• La historia del pan refleja el intercambio cultural entre México y otros países.\n• Los panaderos aprendieron valiosas lecciones sobre la importancia de los ingredientes locales.\n• El pan en México no es solo alimento, sino un símbolo de identidad y pertenencia.",
+      "bullets_20s": "• La importancia del pan en la cultura mexicana se traduce en tradiciones centenarias que se mantienen.\n• Los panaderos extranjeros destacan la variedad de sabores e ingredientes en el pan mexicano.\n• Algunos panaderos han enfrentado desafíos al adaptar sus recetas al estilo mexicano.\n• El proceso de hacer pan en México incluye rituales que enriquecen la experiencia culinaria.\n• Aprender sobre el pan en México ha cambiado la perspectiva de estos panaderos sobre su propio arte.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmdx1xv8v7dyo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-22T15:01:59.000Z",
-      "teaser": "Lo clave en 20 segundos: Aprendizajes de panaderos extranjeros sobre la rica tradición del pan en México.",
+      "teaser": "Lo clave en 20 segundos: La experiencia de panaderos extranjeros en el ritual del pan mexicano.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/a6ec/live/25c007b0-fe1b-11f1-83aa-1be806eb3ef7.jpg",
       "description": "En el país del maíz, el pan es cosa seria: es un ritual colectivo y un símbolo nacional. Tres panaderos extranjeros lo aprendieron, uno de ellos por las malas. Hablamos con ellos, mientras masaban sus recetas navideñas.",
       "featured": false
@@ -3813,11 +3826,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Detallamos el procedimiento para la gestión de cobro judicial de cuentas.\n• Este proceso es esencial para el manejo de cuentas por cobrar.\n• Mantiene comunicación efectiva con la Oficina de Asesoría Legal.\n• Asegura el cumplimiento de normativas necesarias en el cobro.\n• Busca optimizar la recuperación de recursos económicos.",
+      "bullets_20s": "• Se establece un procedimiento para gestionar el cobro judicial de cuentas por cobrar.\n• El proceso se remite a la Oficina de Asesoría Legal para su manejo adecuado.\n• Se busca mejorar la eficiencia en la recuperación de cuentas pendientes.\n• El manual proporciona pasos claros para cada parte del proceso.\n• Se detalla la documentación necesaria para iniciar un cobro judicial.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Proceso de cobro judicial para cuentas por cobrar.",
+      "teaser": "Lo clave en 20 segundos: Proceso de cobro judicial simplificado para cuentas por cobrar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -158601,8 +158614,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-23T01:45:26.937Z",
-  "total": 12200,
+  "generated_at": "2026-12-23T02:45:26.976Z",
+  "total": 12201,
   "removed_soccer_news_count": 1820,
   "removed_soccer_news_titles": [
     "Abogado de Cartaginés,  tras ganar en la cancha y en la mesa: ‘Se necesita reformular los reglamentos’",
