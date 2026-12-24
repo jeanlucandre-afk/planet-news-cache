@@ -1,6 +1,19 @@
 {
   "news": [
     {
+      "slug": "que-es-la-camara-de-los-lores-y-por-que-el-gobierno-de-reino-unido-quiere-abolirla-tras-casi-7-siglos-de-historia",
+      "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "category": "Mundo",
+      "bullets_20s": "• La Cámara de los Lores es parte del Parlamento del Reino Unido y tiene una historia rica.\n• Se ha debatido su relevancia en la democracia moderna y su papel en la legislación.\n• El gobierno británico busca reformar el sistema legislativo para hacerlo más democrático.\n• El futuro de la Cámara de los Lores podría cambiar drásticamente en los próximos años.\n• Este tema ha generado intensas discusiones sobre la aristocracia y la representación popular.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-24T04:43:24.000Z",
+      "teaser": "Lo clave en 20 segundos: La Cámara de los Lores enfrenta un posible cambio que podría redefinir su función legislativa.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/aa7e/live/7b2d9980-ff18-11f1-aebd-79a7a320d3e1.jpg",
+      "description": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas.",
+      "featured": false
+    },
+    {
       "slug": "lo-que-debe-saber-para-navidad-y-ano-nuevo-pago-de-pensiones-multas-horarios-y-otros-cambios",
       "title": "Lo que debe saber para Navidad y Año Nuevo: pago de pensiones, multas, horarios y otros cambios",
       "category": "Costa Rica",
@@ -290,11 +303,11 @@
       "slug": "la-nueva-represa-para-salvar-el-canal-de-panama-que-desplazara-a-cientos-de-familias",
       "title": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
       "category": "Mundo",
-      "bullets_20s": "• El Canal de Panamá es vital para el comercio entre océanos. Nuevas sequías amenazan su funcionamiento.\n• Una nueva represa busca mitigar las sequías que afectan el tránsito de barcos en el canal.\n• El megaproyecto de la represa podría desplazar a cientos de familias de sus hogares y tierras.\n• Las consecuencias del proyecto son complejas; muchas familias ya enfrentan la pobreza y dificultades.\n• Las autoridades deben equilibrar el desarrollo económico y la protección de comunidades locales.\n• El Canal de Panamá representa una vía crucial para el transporte y comercio globales.",
+      "bullets_20s": "• El Canal de Panamá es vital para el comercio global y su funcionamiento requiere constante atención.\n• Las sequías han impactado gravemente las operaciones del canal, afectando la economía internacional.\n• El megaproyecto de la represa busca asegurar el suministro de agua para el canal.\n• Sin embargo, la construcción de la represa significará el desalojo de numerosas familias.\n• La situación plantea un dilema entre desarrollo económico y los derechos humanos de los afectados.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-23T16:00:43.000Z",
-      "teaser": "Lo clave en 20 segundos: La represa busca salvar el Canal de Panamá, pero desplaza a familias.",
+      "teaser": "Lo clave en 20 segundos: Nueva represa en Panamá busca solucionar sequías pero desplaza a familias.",
       "image_url": "",
       "description": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de personas que ya enfrentan dificultades económicas.",
       "featured": false
@@ -472,11 +485,11 @@
       "slug": "mapocho-verde-cuales-son-los-posibles-efectos-para-la-salud-de-los-metales-toxicos-vertidos-en-el-principal-rio-de-santi",
       "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "category": "Mundo",
-      "bullets_20s": "• Se han detectado metales pesados en el agua del río Mapocho. Esto genera preocupación entre la comunidad.\n• Las alertas sanitarias son un llamado a la acción sobre la calidad del agua en áreas cercanas.\n• Los efectos potenciales en la salud incluyen enfermedades respiratorias y problemas cutáneos.\n• Las autoridades han declarado emergencia agrícola, afectando la producción local en la región.\n• Expertos piden mayor investigación sobre la estabilidad del ecosistema de la zona afectada.",
+      "bullets_20s": "• El río Mapocho es vital para la ecología y salud pública en Santiago de Chile.\n• Los metales tóxicos pueden tener efectos graves en la salud de la población.\n• La alerta sanitaria ha generado preocupaciones en la comunidad local sobre la contaminación.\n• La emergencia agrícola afecta a los cultivos en las cercanías del río Mapocho.\n• Se requiere una vigilancia constante de la calidad del agua en la región.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-23T12:07:31.000Z",
-      "teaser": "Lo clave en 20 segundos: altos niveles de metales tóxicos en el Mapocho generan alerta sanitaria y efectos en salud.",
+      "teaser": "Lo clave en 20 segundos: Las sustancias tóxicas en el Mapocho afectan la salud y la agricultura.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ac7c/live/eb5afb60-fe16-11f1-946f-6352b676968a.jpg",
       "description": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
       "featured": false
@@ -4424,13 +4437,13 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento establece pautas claras para la gestión de cuentas por cobrar judiciales.\n• Abarca desde la remisión de cuentas hasta la resolución en la Oficina de Asesoría Legal.\n• Se actualiza regularmente para ajustarse a cambios en la normativa legal vigente.\n• Es importante para mejorar la efectividad en la recuperación de deudas pendientes.\n• La transparencia en el proceso garantiza una gestión adecuada y responsable de recursos.",
+      "bullets_20s": "• El procedimiento detalla los pasos para la gestión de cobros judiciales en cuentas por cobrar.\n• Incluye protocolos específicos para la Oficina de Asesoría Legal en su actuación y gestión.\n• Se actualiza periódicamente para adaptarse a cambios en la legislación judicial del país.\n• Ofrece orientaciones sobre el manejo adecuado de documentos y comunicaciones legales.\n• Es fundamental para asegurar la recuperación efectiva de deudas pendientes.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Procesos claros para la gestión de cobro judicial en cuentas por cobrar.",
+      "teaser": "Lo clave en 20 segundos: Nuevo procedimiento de cobro judicial para cuentas por cobrar en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
-      "description": "Gestión de cobro judicial de cuentas por cobrar remite a la Oficina de Asesoría Legal del TEC.",
+      "description": "evsolano",
       "featured": false
     },
     {
@@ -159212,10 +159225,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-24T04:45:29.130Z",
-  "total": 12247,
-  "removed_soccer_news_count": 1823,
+  "generated_at": "2026-12-24T05:45:27.425Z",
+  "total": 12248,
+  "removed_soccer_news_count": 1824,
   "removed_soccer_news_titles": [
+    "Amarini Villatoro se refirió al fallo de Kevin Briceño: ‘Son errores de concentración muy graves’",
     "Kevin Briceño comete otro error y Cartaginés pierde en la final: Vea el uno a uno y calificaciones",
     "Óscar Ramírez dice que Yerlan Sosa puede jugar hasta de 10 y recuerda el túnel a Mariano Torres",
     "Rayo mata a seis personas en partido de fútbol en Sudáfrica",
@@ -159264,7 +159278,6 @@
     "El Bayern Múnich continúa su caída libre con una dura derrota en la Bundesliga",
     "Sorpresa mundial: Palmeiras cae ante equipo sudafricano y pierde opción de disputar la Copa Intercontinental",
     "La guerra del fútbol femenino: jugadoras y Fedefútbol se enfrentan tras la eliminación",
-    "Palmeiras enfrenta su último obstáculo antes de citarse con el PSG en la Copa Intercontinental",
-    "Netflix obtiene los derechos para EE. UU. de los próximos dos Mundiales de fútbol"
+    "Palmeiras enfrenta su último obstáculo antes de citarse con el PSG en la Copa Intercontinental"
   ]
 }
