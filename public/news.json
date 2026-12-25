@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "cruz-roja-desplegara-operativos-especiales-para-el-tope-nacional-y-el-carnaval",
+      "title": "Cruz Roja desplegará operativos especiales para el Tope Nacional y el Carnaval",
+      "category": "Costa Rica",
+      "bullets_20s": "• La Cruz Roja estará lista para brindar atención médica en eventos masivos este año.\n• Se prevé un gran número de asistentes en el Carnaval y el Tope Nacional.\n• Habrá 10 puestos de atención operativos en cada jornada de estos eventos.\n• Los voluntarios estarán capacitados para responder a emergencias durante la celebración.\n• Las jornadas buscan garantizar la seguridad de todos los participantes.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/el-pais/cruz-roja-desplegara-operativos-especiales-para-el/ISUQ635ZQRHGNPUEDLZOEPOAZA/story/",
+      "publish_date": "2026-12-25T21:13:48.000Z",
+      "teaser": "Lo clave en 20 segundos: Cruz Roja asegura atención médica en el Tope y Carnaval para cientos de miles.",
+      "image_url": "https://www.nacion.com/resizer/v2/CPWT6PR2PRDZ3PVYPRUK2RZL3Y.JPG?auth=0b9e8d4fc3a917c070c4d8571db11d3509242be928630e3564ae4f90906e3c79&smart=true&width=3984&height=2656",
+      "description": "Cruz Roja habilitará 10 puestos de atención en cada jornada ante la proyección de 300.000 asistentes por día en la capital",
+      "featured": false
+    },
+    {
+      "slug": "daniel-ortega-firma-mensaje-navideno-tras-45-dias-de-ausencia-publica",
+      "title": "Daniel Ortega firma mensaje navideño tras 45 días de ausencia pública",
+      "category": "Mundo",
+      "bullets_20s": "• Daniel Ortega, presidente de Nicaragua, envía mensaje navideño a su pueblo tras una notable ausencia.\n• La ausencia pública de Ortega genera preocupación y especulación sobre su estado de salud actual.\n• Familias Nicaragüenses reciben el mensaje de esperanza en medio de una situación compleja en el país.\n• La política de Nicaragua continúa siendo un tema debatido a nivel internacional y regional.\n• El silencio del régimen sobre la salud de Ortega plantea muchas preguntas sobre la continuidad del liderazgo.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/el-mundo/daniel-ortega-firma-mensaje-navideno-tras-45-dias/WOBM743PMVB3PLIM4MXGGQFLJQ/story/",
+      "publish_date": "2026-12-25T20:25:36.000Z",
+      "teaser": "Lo clave en 20 segundos: Ortega firma un mensaje navideño tras su ausencia pública y el silencio sobre su salud continúa.",
+      "image_url": "https://www.nacion.com/resizer/v2/QRAT34AXCVAWRKYAOJHGWRC3V4.jpg?auth=df2fde5255e127c49cf91a5a28e41258d73d3449153ac4e8afae2010237664df&smart=true&width=1200&height=800",
+      "description": "Daniel Ortega firmó mensaje navideño tras 45 días de ausencia pública; el régimen mantiene silencio sobre su salud.",
+      "featured": false
+    },
+    {
       "slug": "muere-el-atleta-sudafricano-clarence-munyai-a-los-28-anos",
       "title": "Muere el atleta sudafricano Clarence Munyai a los 28 años",
       "category": "Mundo",
-      "bullets_20s": "• Clarence Munyai fue un destacado atleta sudafricano en pruebas de velocidad.\n• Conocido por su increíble talento en los 200 metros planos, dejó su huella.\n• Su muerte ha conmocionado al mundo deportivo por su juventud y habilidades.\n• Las circunstancias de su fallecimiento aún no han sido claramente reportadas.\n• Munyai estableció récords nacionales en su trayectoria como velocista.\n• Los tributos por su carrera siguen llegando desde diferentes rincones del mundo.\n• Su legado inspirará a futuras generaciones de atletas sudafricanos y globales.\n• La comunidad atlética está de luto por la pérdida de un gran competidor.\n• Su impacto en el deporte es recordado con admiración y respeto.\n• El atletismo pierde a uno de sus brillantes talentos en plenos 28 años.",
+      "bullets_20s": "• Clarence Munyai fue un destacado atleta sudafricano, conocido por su velocidad y logros en 200 metros.\n• A lo largo de su carrera, Munyai estableció varios récords y ganaría muchas competencias internacionales.\n• La noticia de su fallecimiento ha causado gran conmoción entre sus amigos y seguidores del atletismo.\n• Las causas de su muerte aún no han sido publicadas, dejando a muchos en incertidumbre.\n• Su legado quedará en la historia del deporte, siendo un referente para futuras generaciones de atletas.",
       "source_name": "AFP",
       "source_url": "https://www.nacion.com/puro-deporte/muere-el-atleta-sudafricano-clarence-munyai-a-los/BE5MD63Q2NFJ7MUFRYHEZQU774/story/",
       "publish_date": "2026-12-25T18:34:38.000Z",
-      "teaser": "Lo clave en 20 segundos: el atleta sudafricano Clarence Munyai muere a los 28 años, las causas son inciertas.",
+      "teaser": "Lo clave en 20 segundos: Murió el atleta Clarence Munyai, destacado en 200 metros, a los 28 años.",
       "image_url": "https://www.nacion.com/resizer/v2/ENIUQPQVH5BS3KRASRJ2ZDOHLA.jpg?smart=true&auth=5d9020312aec86d445c8ab3240f8f2239c9d70a5252cbe48c87d4905dd88d4cb&width=1440",
       "description": "Muere Clarence Munyai, plusmarquista sudafricano de 200 metros, a los 28 años; las causas no fueron confirmadas.",
       "featured": false
@@ -50,6 +76,19 @@
       "teaser": "Lo clave en 20 segundos: OIJ advierte sobre estafas en apps para ver películas gratis.",
       "image_url": "https://www.nacion.com/resizer/v2/UTRQHI3FXJGH5J2N3BA5CJZ7OU.jpg?auth=80edc330c7b2760e3063d7ad0734d9940b626f4114650bfe90355c444c94bfb4&smart=true&width=6000&height=4000",
       "description": "En menos de una semana, el OIJ recibió más de 50 denuncias por aplicaciones maliciosas que ofrecen peliculas gratis",
+      "featured": false
+    },
+    {
+      "slug": "por-que-el-fenomeno-de-el-nino-se-llama-asi-incluso-en-ingles-y-cual-es-su-vinculo-con-la-navidad",
+      "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
+      "category": "Ciencia",
+      "bullets_20s": "• El fenómeno de El Niño afecta los patrones climáticos globalmente durante períodos específicos del año.\n• Su nombre se origina de la relación con el nacimiento de Jesús, observado por pescadores peruanos.\n• Los cambios climáticos pueden impactar en la pesca y agricultura, afectando la economía local.\n• Además de su conexión navideña, tiene efectos importantes sobre ecosistemas marinos y terrestres.\n• Estudios científicos continúan investigando la intensidad y el impacto de este fenómeno climático.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-25T16:30:43.000Z",
+      "teaser": "Lo clave en 20 segundos: El Niño se relaciona con la Navidad y afecta el clima global.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/d591/live/39e421d0-00a6-11f2-965b-77df2263b255.jpg",
+      "description": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
       "featured": false
     },
     {
@@ -95,11 +134,11 @@
       "slug": "la-verdadera-historia-de-nicolas-flamel-y-la-piedra-filosofal-una-de-las-mayores-leyendas-de-la-quimica",
       "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
       "category": "Ciencia",
-      "bullets_20s": "• Nicolas Flamel es conocido por su asociación con la piedra filosofal en la alquimia.\n• La legendaria piedra prometía convertir metales en oro y otorgar la inmortalidad.\n• Flamel y su esposa, Pernelle, vivieron en París durante la Edad Media.\n• Las historias sobre ellos han sido fuentes de fascinación durante siglos.\n• La alquimia, disciplina precursora de la química moderna, influyó en muchos pensadores.",
+      "bullets_20s": "• La leyenda de la piedra filosofal ha capturado la imaginación de muchas generaciones.\n• Nicolas Flamel y su esposa, Pernelle, son personajes centrales de esta fascinante historia.\n• La búsqueda de la inmortalidad y la creación de oro han sido temas recurrentes en la química.\n• A medida que avanzaba la alquimia, la búsqueda de la piedra se volvió un ícono cultural.\n• El mito ha sido explorado en literatura, cine y otros medios a lo largo de los años.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-25T12:31:34.000Z",
-      "teaser": "Lo clave en 20 segundos: La historia de Flamel y su relación con la alquimia sigue cautivando a la ciencia.",
+      "teaser": "Lo clave en 20 segundos: La historia de Nicolas Flamel y la piedra filosofal que cautivó a generaciones.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/20ea/live/3d8afbe0-d3c6-11f1-a701-fddedf244c16.jpg",
       "description": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
       "featured": false
@@ -108,11 +147,11 @@
       "slug": "la-nina-de-8-anos-que-hace-mas-de-un-siglo-logro-que-un-diario-de-eeuu-afirmara-que-papa-noel-existe",
       "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
       "category": "Mundo",
-      "bullets_20s": "• Una niña envió una carta a un periódico preguntando sobre la existencia de Papá Noel.\n• El diario respondió con argumentos que apoyaban la creencia en Papá Noel.\n• La carta fue publicada en un periodo en el que la fe en Santa Claus era crucial.\n• Este evento se ha convertido en una parte importante de la historia navideña.\n• La historia refleja la inocencia y la magia de la infancia en épocas pasadas.",
-      "source_name": "",
+      "bullets_20s": "• Una historia que conecta emociones y tradiciones en la fantasía navideña de Papá Noel.\n• En 1897, un niño planteó una pregunta que desafió creencias y opiniones de la época.\n• El diario neoyorquino decidió responder con una justificación que inspiró a muchos.\n• Esta carta se convirtó en un símbolo del espíritu navideño y las creencias infantiles.\n• Las respuestas que se daban en el pasado reflejan la relación entre fe y magia.",
+      "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-25T12:03:36.000Z",
-      "teaser": "Lo clave en 20 segundos: La historia de una niña que reafirmó la creencia en Papá Noel en 1897.",
+      "teaser": "Lo clave en 20 segundos: un periódico de EE.UU. confirmó la existencia de Papá Noel por una carta infantil.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/ab35/live/599acf30-fd43-11f1-846a-eb263a05727a.jpg",
       "description": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
       "featured": false
@@ -134,11 +173,11 @@
       "slug": "el-abusador-detenido-despues-de-que-la-victima-hiciera-senales-a-un-extrano-mientras-hacia-compras",
       "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
       "category": "Mundo",
-      "bullets_20s": "• Una mujer logró pedir ayuda discretamente en una tienda para liberarse de su situación.\n• El extraño al que hizo señales se convirtió en su aliado para reportar el abuso.\n• Los abusos prolongados generan un impacto emocional y psicológico profundo en las víctimas.\n• La intervención oportuna es crucial para la protección de quienes sufren este tipo de violencia.\n• Este caso resalta la importancia de la atención y respuesta comunitaria ante situaciones de abuso.",
+      "bullets_20s": "• La historia destaca la valentía de una víctima en una situación muy complicada y peligrosa.\n• Las señales hechas a extraños pueden ser un llamado de auxilio efectivo y valiente.\n• La intervención de un extraño condujo a la detención del abusador de la mujer.\n• La relación abusiva controlaba aspectos muy personales de la vida de la víctima.\n• Este caso pone en relieve la importancia de estar alerta ante situaciones sospechosas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-25T10:10:32.000Z",
-      "teaser": "Lo clave en 20 segundos: Una mujer pide ayuda en una tienda, logrando detener a su abusador.",
+      "teaser": "Lo clave en 20 segundos: una víctima envía señales a un extraño y logra su liberación.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg",
       "description": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar.",
       "featured": false
@@ -5035,11 +5074,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento detalla los pasos para gestionar cobros judiciales eficaces.\n• Incluye directrices para remitir cuentas a la Oficina de Asesoría Legal.\n• Se busca optimizar el proceso de cobro y asegurar los derechos legales.\n• Manuales y procedimientos son esenciales para la correcta ejecución.\n• La última modificación se realizó en diciembre de 2026 para actualizar datos.",
+      "bullets_20s": "• El procedimiento aborda la gestión de cuentas por cobrar en el ámbito judicial.\n• Se busca optimizar el proceso de cobro judicial en la Oficina de Asesoría Legal.\n• Se incluyen manuales y guías actualizadas para el manejo de estas cuentas.\n• La última modificación del procedimiento se realizó en diciembre de 2026.\n• Se enfatiza la importancia de un seguimiento adecuado a las cuentas pendientes.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: gestión de cobro judicial de cuentas por cobrar eficiente.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento para la gestión judicial de cuentas por cobrar en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -159823,8 +159862,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-25T20:45:27.585Z",
-  "total": 12294,
+  "generated_at": "2026-12-25T21:45:27.831Z",
+  "total": 12297,
   "removed_soccer_news_count": 1827,
   "removed_soccer_news_titles": [
     "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
