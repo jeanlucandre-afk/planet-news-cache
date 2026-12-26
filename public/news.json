@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "accidentes-de-transito-y-homicidios-dejan-cuatro-personas-fallecidas-este-25-de-diciembre",
+      "title": "Accidentes de tránsito y homicidios dejan cuatro personas fallecidas este 25 de diciembre",
+      "category": "Costa Rica",
+      "bullets_20s": "• El OIJ confirmó el fallecimiento de cuatro personas en diferentes accidentes y homicidios en el país.\n• Los incidentes ocurrieron el 25 de diciembre, una fecha festiva para muchos costarricenses.\n• Guanacaste, San José y Alajuela fueron las regiones con reportes de estos trágicos sucesos.\n• Las autoridades están investigando las circunstancias exactas de cada incidente reportado.\n• Esta situación resalta la importancia de la seguridad y la responsabilidad en las vías públicas.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/sucesos/accidentes-de-transito-y-homicidios-dejan-cuatro/6HPLOTTU55D4LGAJD6SPKIEGO4/story/",
+      "publish_date": "2026-12-26T15:25:10.000Z",
+      "teaser": "Lo clave en 20 segundos: cuatro personas fallecieron en accidentes y homicidios en Costa Rica este 25 de diciembre.",
+      "image_url": "https://www.nacion.com/resizer/v2/SJRUPNRGRVG6JKFBTPIHJIWKZY.jpeg?auth=40fa453c9312b029d58d7e80aade1705c97fa41692c36829eee99bec98064c6e&smart=true&width=1280&height=960",
+      "description": "El Organismo de Investigación Judicial (OIJ) reporta cuatro personas fallecidas el jueves 25 de diciembre en hechos separados registrados en Guanacaste, San José y Alajuela.",
+      "featured": false
+    },
+    {
+      "slug": "hezbola-bloquea-los-accesos-al-aeropuerto-de-beirut-tras-tregua-por-navidad",
+      "title": "Hezbolá bloquea los accesos al aeropuerto de Beirut tras tregua por Navidad",
+      "category": "Mundo",
+      "bullets_20s": "• Hezbolá ha intensificado su protesta tras la tregua por Navidad en Beirut, afectando el acceso al aeropuerto.\n• La situación en el Líbano sigue siendo tensa, y las protestas continúan hacia el gobierno del país.\n• El bloqueo del aeropuerto genera preocupación por la movilidad de los ciudadanos y turistas en la región.\n• Las manifestaciones exigen cambios en la gestión gubernamental y mayor transparencia política en el Líbano.\n• La comunidad internacional observa de cerca estos eventos, dada la historia de inestabilidad en Líbano.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/hezbola-bloquea-los-accesos-al-aeropuerto-de/EYE4KLVGGZCI5NZ6EY6XVK7V3E/story/",
+      "publish_date": "2026-12-26T15:22:44.000Z",
+      "teaser": "Lo clave en 20 segundos: Hezbolá bloquea el aeropuerto de Beirut tras tregua por Navidad, intensificando protestas.",
+      "image_url": "https://www.nacion.com/resizer/v2/KKCEFTDDLBAMNI5BNVXQYJKHCI.jpg?auth=42415642b1435367ceca97163bee86df007803fa836c7aea64f69e815af432f1&smart=true&width=6036&height=4024",
+      "description": "Hezbolá bloquea los accesos al aeropuerto de Beirut y reanuda protestas contra el gobierno tras la tregua navideña.",
+      "featured": false
+    },
+    {
       "slug": "al-menos-17-muertos-en-esmeraldas-ecuador-tras-lluvias-intensas-vinculadas-a-el-nino",
       "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
       "category": "Mundo",
-      "bullets_20s": "• Las lluvias en Ecuador han causado inundaciones y deslizamientos en varias regiones del país en días recientes.\n• El fenómeno El Niño está afectando intensamente el clima en varios países de América Latina este año.\n• Expertos advierten que El Niño impacta el clima global, causando sequías e inundaciones en diversas áreas.\n• La situación en Esmeraldas ha generado preocupación en las autoridades por las medidas de emergencia.\n• Se recomienda a la población mantenerse informada sobre las condiciones climáticas y seguir las instrucciones de seguridad.",
+      "bullets_20s": "• Las intensas lluvias en Ecuador han dejado un saldo trágico en la región de Esmeraldas.\n• El fenómeno El Niño ha sido vinculado a estas precipitaciones extremas en el país.\n• Expertos advierten que este podría ser el evento más fuerte de El Niño registrado.\n• Las autoridades locales trabajan para rescatar a las personas afectadas por las inundaciones.\n• La situación ha generado preocupación en las comunidades de la zona costera del país.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-26T12:06:51.000Z",
-      "teaser": "Lo clave en 20 segundos: Aluviones en Ecuador dejan una tragedia mientras El Niño intensifica su impacto.",
+      "teaser": "Lo clave en 20 segundos: intensas lluvias en Ecuador causan tragedia por El Niño.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/bd50/live/169f1040-0119-11f2-a460-354617f065bd.jpg",
       "description": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
       "featured": false
@@ -43,12 +69,12 @@
       "slug": "6-factores-que-explican-el-sorpresivo-y-espectacular-colapso-de-la-union-sovietica-hace-35-anos-y-su-impacto-hasta-nuest",
       "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
       "category": "Mundo",
-      "bullets_20s": "• El colapso de la URSS fue inesperado y sorprendió tanto a sus líderes como a la comunidad internacional.\n• Diversos factores políticos, económicos y sociales impulsaron la rápida disolución de la Unión Soviética.\n• La influencia de las ideologías y los movimientos nacionalistas jugó un papel clave en este evento histórico.\n• La caída del muro de Berlín en 1989 marcó un cambio importante en la política global y soviética.\n• La transformación económica y política tomada a finales de los 80 también aceleró el colapso del Estado.\n• Hoy en día, el colapso soviético sigue siendo un tema de estudio y reflexión en el ámbito académico.\n• Se exploran consecuencias, como la influencia en los países post-soviéticos y su desarrollo actual.\n• El impacto de este evento puede ser observado en la geopolítica y las relaciones internacionales actuales.",
+      "bullets_20s": "• El colapso de la URSS fue sorprendente y marcó un cambio global en la política.\n• Factores internos como la economía y el descontento popular contribuyeron a su caída.\n• El impacto de la disolución aún se siente en varias regiones del mundo.\n• La Guerra Fría finalizó, alterando relaciones entre potencias mundiales.\n• La fragmentación del país llevó a la creación de nuevas naciones independientes.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-26T04:59:27.000Z",
-      "teaser": "Lo clave en 20 segundos: El análisis del sorpresivo colapso de la URSS y su impacto histórico.",
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/e8f8/live/e9fda270-f87d-11f1-9aef-8f395e25563d.jpg",
+      "teaser": "Lo clave en 20 segundos: Factores internos y externos llevaron a la caída de la Unión Soviética en 1991.",
+      "image_url": "",
       "description": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
       "featured": false
     },
@@ -56,11 +82,11 @@
       "slug": "como-el-imperio-romano-logro-convertir-una-fiesta-pagana-en-la-navidad",
       "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
       "category": "Mundo",
-      "bullets_20s": "• La celebración del 25 de diciembre está arraigada en costumbres antiguas de diferentes culturas.\n• El Imperio romano adoptó festividades paganas para facilitar la conversión al cristianismo.\n• Se incluyen tradiciones de invierno que celebraban la luz y la renovación de la naturaleza.\n• Las festividades romanas ayudaron a que la Navidad ganara popularidad en el mundo occidental.\n• La historia de la Navidad se entrelaza con varias leyendas y rituales de diversas culturas.",
+      "bullets_20s": "• La Navidad tiene raíces en festividades romanas antiguas que eran paganas.\n• El 25 de diciembre fue adoptado para coincidir con celebraciones existentes.\n• Las tradiciones navideñas modernas están influenciadas por costumbres romanas.\n• El impacto del Imperio romano en la cultura cristiana fue significativo.\n• Se transformaron rituales paganos en prácticas cristianas para facilitar la conversión.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-26T00:01:10.000Z",
-      "teaser": "Lo clave en 20 segundos: El origen pagano de la Navidad y su transformación en una festividad cristiana.",
+      "teaser": "Lo clave en 20 segundos: La Navidad se origina de celebraciones paganas en Roma, adaptadas por el cristianismo.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/de09/live/62e205c0-00bf-11f2-857b-116d6e26972c.jpg",
       "description": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
       "featured": false
@@ -5191,11 +5217,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento establece los pasos para gestionar cobros judiciales de cuentas por cobrar.\n• Abarca aspectos legales que deben considerarse en la gestión de cobros judiciales.\n• La Oficina de Asesoría Legal ofrece apoyo y guía durante todo el proceso.\n• Es crucial seguir cada etapa del procedimiento para asegurar su eficacia.\n• La última modificación del procedimiento se realizó en diciembre de 2026.",
+      "bullets_20s": "• El procedimiento establece pasos claros para el cobro judicial de cuentas por cobrar.\n• Incluye directrices sobre cómo remitir cuentas a la Oficina de Asesoría Legal.\n• Se detalla la importancia de un manejo adecuado de las cuentas a cobrar.\n• El manual contribuye a mejorar la eficiencia en la gestión legal de cuentas.\n• Proporciona un marco para la correcta ejecución de los procesos legales.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Gestión eficiente de cobros judiciales en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento para la gestión de cobro judicial de cuentas desde asesoría legal.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -159979,8 +160005,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-26T14:45:27.146Z",
-  "total": 12306,
+  "generated_at": "2026-12-26T15:45:28.203Z",
+  "total": 12308,
   "removed_soccer_news_count": 1828,
   "removed_soccer_news_titles": [
     "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
