@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "astronautas-de-la-estacion-espacial-internacional-realizan-segunda-caminata-espacial-para-reparaciones",
+      "title": "Astronautas de la Estación Espacial Internacional realizan segunda caminata espacial para reparaciones",
+      "category": "Mundo",
+      "bullets_20s": "• Los astronautas están realizando una importante segunda caminata espacial para hacer reparaciones.\n• La Estación Espacial Internacional alberga actualmente a siete astronautas de diversas nacionalidades.\n• Tres estadounidenses, tres rusos y un canadiense se encuentran realizando esta actividad。\n• Las caminatas espaciales son esenciales para el mantenimiento de la EEI y sus sistemas.\n• Los avances tecnológicos en la EEI son vitales para futuras misiones espaciales.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/astronautas-de-la-estacion-espacial-internacional/JCN6YUMKQJAJLGGGGUVO4YLF2Q/story/",
+      "publish_date": "2026-12-27T17:18:00.000Z",
+      "teaser": "Lo clave en 20 segundos: astronautas realizan segunda caminata para reparar la Estación Espacial Internacional.",
+      "image_url": "https://www.nacion.com/resizer/v2/7PLXNLH6URHJDMHHFIWOLDGRLU.jpg?auth=7f01932e701bd531f28f1c86ae7ebe8dee743f49cb4686dbd2dacae534c650a9&smart=true&width=933&height=520",
+      "description": "Actualmente hay siete astronautas a bordo de la Estación Espacial Internacional (EEI): tres estadounidenses, tres rusos y un canadiense.",
+      "featured": false
+    },
+    {
+      "slug": "desate-una-oleada-de-furia-en-internet-por-el-simple-hecho-de-admitir-que-disfruto-aplaudiendo-cuando-aterriza-el-avion",
+      "title": "Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión",
+      "category": "Mundo",
+      "bullets_20s": "• Los aplausos al aterrizar un avión son un fenómeno social curioso y controvertido.\n• La reacción emocional de algunos pasajeros puede variar desde alegría hasta repulsión.\n• Psicólogos analizan la conexión entre el aplauso y la finalización de un viaje.\n• El tema ha generado discusiones intensas en redes sociales alrededor del mundo.\n• El aplaudir al aterrizar puede reflejar una mezcla de alivio y felicidad compartida.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-27T17:17:13.000Z",
+      "teaser": "Lo clave en 20 segundos: Los aplausos tras aterrizar un avión desatan intensas reacciones en internet.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1f7d/live/aafc0280-e831-11f1-917e-35f1674fb52c.jpg",
+      "description": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?",
+      "featured": false
+    },
+    {
+      "slug": "listas-de-espera-de-la-ccss-el-2026-termina-con-datos-de-13-millones-de-casos-pendientes-de-consultas-procedimientos-y-c",
+      "title": "Listas de espera de la CCSS: el 2026 termina con datos de 1,3 millones de casos pendientes de consultas, procedimientos y cirugías",
+      "category": "Costa Rica",
+      "bullets_20s": "• Las listas de espera en la CCSS reflejan una creciente preocupación en la población costarricense.\n• Radiología y Ortopedia son especialidades con alta acumulación de casos pendientes actualmente.\n• La espera para consultas y procedimientos médicos se ha convertido en un reto para el sistema de salud.\n• El informe revela que muchos pacientes están en lista de espera desde hace largo tiempo.\n• Las autoridades de salud buscan soluciones para disminuir estos números alarmantes.\n• Se espera que el próximo año continúen las iniciativas para mejorar la atención médica.\n• La pandemia afectó gravemente los tiempos de espera en varias especialidades médicas.",
+      "source_name": "Fernanda Matarrita Chaves",
+      "source_url": "https://www.nacion.com/el-pais/listas-de-espera-de-la-ccss-el-2026-termina-con/UOMQAX72HNH2RO7E7Q4ADY6FKM/story/",
+      "publish_date": "2026-12-27T17:11:58.000Z",
+      "teaser": "Lo clave en 20 segundos: CCSS terminó 2026 con 1,3 millones de casos en lista de espera y busca soluciones.",
+      "image_url": "https://www.nacion.com/resizer/v2/4KKT7AGYDJCC7GOJGJGWWSXSDY.png?auth=1bd05e7bd11ce22c10991a4c1c3c331bff6f733bebb6271c51cae319ae6b44d6&smart=true&width=1920&height=1080",
+      "description": "Especialidades como Radiología, Ortopedia, Oftalmología y Cirugía general son de las que acumulan más casos de espera en la CCSS",
+      "featured": false
+    },
+    {
       "slug": "naufragio-en-la-costa-de-ecuador-deja-seis-muertos-y-tres-desaparecidos",
       "title": "Naufragio en la costa de Ecuador deja seis muertos y tres desaparecidos",
       "category": "Mundo",
@@ -17,11 +56,11 @@
       "slug": "israel-mata-al-jefe-militar-de-hezbola-en-un-ataque-aereo-cerca-de-beirut",
       "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
       "category": "Mundo",
-      "bullets_20s": "• El ataque aéreo se llevó a cabo cerca de Beirut, capital del Líbano.\n• Israel ha incrementado sus operaciones militares en la región en los últimos meses.\n• El conflicto ha dejado miles de muertos y heridos entre civiles y combatientes.\n• La situación política en Líbano se ha vuelto más tensa tras este ataque.\n• La comunidad internacional está preocupada por el aumento de la violencia en la zona.",
+      "bullets_20s": "• Israel lleva a cabo una serie de ataques aéreos en Líbano desde hace varios meses.\n• El conflicto ha generado una gran pérdida de vidas tanto entre civiles como militantes.\n• Este ataque en particular se centra en un líder de Hezbolá, un grupo islamista.\n• La situación en el Líbano continúa siendo tensa y volátil debido a estos enfrentamientos.\n• Las reacciones internacionales están a la espera de que se estabilice la región.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T15:54:58.000Z",
-      "teaser": "Lo clave en 20 segundos: Israel ataca y mata al jefe de Hezbolá, elevando la tensión en Líbano.",
+      "teaser": "Lo clave en 20 segundos: Israel sigue intensificando sus ataques aéreos en Líbano contra Hezbolá.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/66d6/live/b04883d0-01fe-11f2-83aa-1be806eb3ef7.jpg",
       "description": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
       "featured": false
@@ -82,11 +121,11 @@
       "slug": "ola-de-calor-asociada-al-nino-deja-13-muertos-en-dos-regiones-en-bolivia-mientras-que-en-la-paz-las-lluvias-causan-la-mu",
       "title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
       "category": "Mundo",
-      "bullets_20s": "• El fenómeno de El Niño está causando severas alteraciones climáticas en Sudamérica en los últimos meses.\n• Las olas de calor en las regiones afectadas han llevado a un aumento en las temperaturas extremas.\n• Las lluvias intensas en La Paz han ocasionado inundaciones mortales, exacerbando la crisis actual.\n• Los gobiernos locales están luchando por ofrecer asistencia a las familias afectadas por estos desastres.\n• Los especialistas advierten que el cambio climático podría intensificar estos eventos meteorológicos extremos.",
+      "bullets_20s": "• Bolivia enfrenta una ola de calor severa, asociada al fenómeno El Niño, con trágicas pérdidas humanas.\n• Las lluvias en La Paz han causado devastadores deslaves y han dejado a varias familias en peligro.\n• El cambio climático está intensificando estos fenómenos meteorológicos extremos en Sudamérica y el mundo.\n• El impacto del fenómeno El Niño es un recordatorio de la vulnerabilidad de la región ante inundaciones.\n• Los gobiernos deben tomar medidas para mitigar estos desastres y proteger la vida de sus ciudadanos.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T14:12:31.000Z",
-      "teaser": "Lo clave en 20 segundos: El Niño causa muertes en Bolivia debido a calor y lluvias intensas.",
+      "teaser": "Lo clave en 20 segundos: El Niño provoca muertes en Bolivia por calor y lluvias intensas.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
       "description": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
       "featured": false
@@ -134,11 +173,11 @@
       "slug": "un-buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-de-tensiones-con-el-gobierno-de-la-isla",
       "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
       "category": "Mundo",
-      "bullets_20s": "• El buque de guerra, parte de la Armada de EE.UU., fue avistado cerca de Cuba.\n• El USS Hershel 'Woody' Williams cuenta con helicópteros en su cubierta.\n• Este despliegue naval ocurre en un contexto de tensiones políticas en la región.\n• Las relaciones entre EE.UU. y Cuba se han mantenido tensas en los últimos años.\n• La historia reciente incluye incidentes relacionados con Venezuela y su liderazgo.",
+      "bullets_20s": "• Un buque de guerra estadounidense se encuentra cerca de las costas de Cuba en medio de tensiones políticas.\n• El USS Hershel 'Woody' Williams tiene una función estratégica en la región caribeña por su presencia militar.\n• Cuatro helicópteros están a bordo del buque, mostrando el potencial de acción en situaciones críticas.\n• Las tensiones entre EE.UU. y Cuba han aumentado en los últimos años, especialmente por temas políticos.\n• Esta presencia militar puede influir en las relaciones entre los países de la región del Caribe.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T09:21:42.000Z",
-      "teaser": "Lo clave en 20 segundos: Un buque de guerra de EE.UU. se acerca a Cuba en medio de tensiones políticas.",
+      "teaser": "Lo clave en 20 segundos: Buque de guerra de EE.UU. frente a Cuba ante crecientes tensiones políticas.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
       "description": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
       "featured": false
@@ -147,11 +186,11 @@
       "slug": "por-que-las-superpotencias-del-mundo-son-mas-fragiles-de-lo-que-parecen",
       "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
       "category": "Mundo",
-      "bullets_20s": "• Las superpotencias suelen ser vistas como inquebrantables, pero hay riesgos ocultos.\n• La política interna de los países puede debilitar su influencia global en emergencias.\n• Los cambios climáticos y tecnológicos afectan la estabilidad de estas naciones poderosas.\n• La respuesta a crisis rápidas puede revelar debilidades en su liderazgo y estrategia.\n• Conflictos y alianzas cambiantes impactan el poder de las naciones más fuertes.",
-      "source_name": "BBC",
+      "bullets_20s": "• Las superpotencias a menudo muestran una cara fuerte, pero enfrentan desafíos internos significativos.\n• Cambios económicos rápidos pueden desestabilizar incluso las naciones más fuertes y establecidas del mundo.\n• La política global está más interconectada que nunca, aumentando la fragilidad de las potencias.\n• Conflictos internos y tensiones sociales pueden asegurar que el cambio termine ocurriendo inesperadamente.\n• Nadie está realmente preparado para los cambios drásticos que pueden surgir del descontento popular.",
+      "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T05:02:38.000Z",
-      "teaser": "Lo clave en 20 segundos: las superpotencias pueden aparentar fortaleza, pero enfrentan fragilidades ocultas.",
+      "teaser": "Lo clave en 20 segundos: Las superpotencias son más vulnerables de lo que parecen ante cambios rápidos.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg",
       "description": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
       "featured": false
@@ -5412,11 +5451,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Se establece un nuevo procedimiento para el cobro judicial en Costa Rica.\n• La Oficina de Asesoría Legal manejará las cuentas por cobrar de forma eficiente.\n• El procedimiento busca optimizar el proceso de recuperación de deudas.\n• Incluirá manuales para guiar a las autoridades en el cobro judicial.\n• Empezará a aplicarse a partir de diciembre de 2026 con seguimiento continuo.",
+      "bullets_20s": "• El procedimiento detalla cómo gestionar el cobro judicial de cuentas por cobrar.\n• Está destinado a las cuentas que son remitidas a la Oficina de Asesoría Legal.\n• Incluye etapas clave y documentos necesarios para el proceso legal.\n• Aporta lineamientos claros para una efectiva recuperación de los créditos.\n• Recientemente actualizado, asegura la eficacia en la gestión de cobro.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: nuevo procedimiento de cobro judicial en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Un nuevo procedimiento para gestionar cobros judiciales eficaces.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -160213,10 +160252,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-27T16:45:28.235Z",
-  "total": 12324,
-  "removed_soccer_news_count": 1829,
+  "generated_at": "2026-12-27T17:45:27.561Z",
+  "total": 12327,
+  "removed_soccer_news_count": 1830,
   "removed_soccer_news_titles": [
+    "La nueva vida del exentrenador del Liverpool Jürgen Klopp: rebajó 20 kilos y revela el secreto de su cambio físico",
     "Vea los insultos que atribuye informe a integrante de Cartaginés: ‘Inútil, no sirve para nada, sapo’",
     "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
     "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
@@ -160265,7 +160305,6 @@
     "A Cartaginés le salió caro lo que pasó el domingo contra Sporting",
     "El fenómeno DONGFENG en Costa Rica: Grupo Cori Car recibe reconocimiento mundial tras crecer un 221,6%",
     "Sporting valora pedir los tres puntos del partido contra Cartaginés",
-    "El campeón mundial de Freestyle Motocross encabezará los X-Knights 2027",
-    "Cómo Trump convirtió a Miami en el centro de la política mundial"
+    "El campeón mundial de Freestyle Motocross encabezará los X-Knights 2027"
   ]
 }
