@@ -1,14 +1,40 @@
 {
   "news": [
     {
+      "slug": "presidente-de-la-sala-constitucional-advierte-que-la-seguridad-juridica-es-la-base-del-clima-de-negocios",
+      "title": "Presidente de la Sala Constitucional advierte que ‘la seguridad jurídica es la base del clima de negocios’",
+      "category": "Costa Rica",
+      "bullets_20s": "• El presidente de la Sala Constitucional habla sobre la importancia de la seguridad jurídica.\n• Las empresas priorizan la independencia de poderes al considerar inversiones en el país.\n• La confianza en el Estado es fundamental para el desarrollo económico y empresarial.\n• Fernando Castillo destaca que un clima de negocios positivo atrae nuevas inversiones.\n• El análisis del clima de negocios es crucial para el crecimiento económico y social.",
+      "source_name": "Jorge Arturo Mora",
+      "source_url": "https://www.nacion.com/revista-dominical/presidente-de-la-sala-constitucional-advierte-que/LHH2JDWEAFBPDNDJ36PDPAXB34/story/",
+      "publish_date": "2026-12-28T08:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: La seguridad jurídica es esencial para atraer inversiones en el país.",
+      "image_url": "https://www.nacion.com/resizer/v2/OPSML5LFTZDDVOI73WCQ3YIL7A.JPG?auth=d03b470329ad4c1c8c8b980f32261ffd9cc89a5a9f441bcb0cb9fd8728ac2e5d&smart=true&width=4464&height=2976",
+      "description": "Fernando Castillo, presidente de la Sala Constitucional, comenta cómo las empresas buscan un país con independencia de poderes para invertir con confianza en un Estado",
+      "featured": false
+    },
+    {
+      "slug": "donald-trump-afirma-que-eeuu-lanzo-un-ataque-de-precision-contra-cuba",
+      "title": "Donald Trump afirma que EE.UU. lanzó un \"ataque de precisión\" contra Cuba",
+      "category": "Mundo",
+      "bullets_20s": "• Estados Unidos y Cuba experimentan una escalada significativa de tensiones políticas actuales.\n• El ataque se llevó a cabo después de semanas de preparativos por parte del ejército estadounidense.\n• Trump menciona que el ataque fue un movimiento estratégico y calculado en la región.\n• Ambos países han enfrentado crisis diplomáticas a lo largo de su historia reciente.\n• La opinión pública se divide sobre las acciones militares de EE.UU. en la isla.\n• Expertos analizan las repercusiones geopolíticas de este ataque en América Latina.\n• La comunidad internacional reacciona con preocupación ante el uso de fuerza en la región.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-28T07:29:26.000Z",
+      "teaser": "Lo clave en 20 segundos: EE.UU. lanza ataque contra Cuba tras semanas de tensión política.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7254/live/72f9a950-028f-11f2-8618-17d6bf156cc2.jpg",
+      "description": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.",
+      "featured": false
+    },
+    {
       "slug": "pruebas-nacionales-mas-exigentes-y-aulas-sin-celulares-que-cambio-realmente-en-la-educacion-costarricense",
       "title": "Pruebas nacionales más exigentes y aulas sin celulares: ¿qué cambió realmente en la educación costarricense?",
       "category": "Costa Rica",
-      "bullets_20s": "• El MEP introdujo cambios en la estructura de las pruebas nacionales para mejorar la calidad educativa.\n• Las restricciones en el uso de celulares buscan potenciar la concentración y el aprendizaje en las aulas.\n• Los estudiantes deben enfrentar nuevas pruebas más exigentes que evalúan diversas competencias académicas.\n• El impacto de estas medidas aún está siendo analizado por educadores y expertos en educación.\n• Las reformas educativas se centran en adaptar el sistema a las necesidades del siglo XXI.",
+      "bullets_20s": "• Las pruebas nacionales ahora son más exigentes, buscando mejorar el rendimiento educativo en todos los niveles.\n• Los celulares están prohibidos en aulas, una medida para optimizar el proceso de enseñanza-aprendizaje.\n• El Ministerio de Educación Pública ha indicado que los cambios buscan una educación más centrada en el aprendizaje.\n• Las nuevas evaluaciones permitirán identificar áreas de mejora en el sistema educativo costarricense.\n• El uso de tecnologías en el aula será evaluado para encontrar un balance que favorezca el aprendizaje.",
       "source_name": "Fernanda Matarrita Chaves",
       "source_url": "https://www.nacion.com/el-pais/pruebas-nacionales-mas-exigentes-y-aulas-sin/J54BWGLYVJHHHG6Z2B6NKTGKII/story/",
       "publish_date": "2026-12-28T07:00:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Pruebas más duras y restricciones de celulares marcan un nuevo rumbo educativo.",
+      "teaser": "Lo clave en 20 segundos: cambios importantes en las pruebas y uso de celulares en aulas costarricenses.",
       "image_url": "https://www.nacion.com/resizer/v2/FL3BIE736NCFLDCTHEBDC4O5QU.jpg?auth=e2304de92832b297f607ff68b8f4b7279706c2602cfeb2424baf391b0a24e84c&smart=true&width=6000&height=4000",
       "description": "En el 2026, el MEP implementó dos cambios significativos. Anunció pruebas nacionales más robustas y, tras su primera aplicación, debió hacer una curva de 5 puntos porcentuales. Además, los estudiantes enfrentaron restricciones con el uso del celular en el aula.",
       "featured": false
@@ -30,11 +56,11 @@
       "slug": "singapur-imputa-a-megaspeed-por-presuntos-crimenes-financieros",
       "title": "Singapur imputa a Megaspeed por presuntos crímenes financieros",
       "category": "Mundo",
-      "bullets_20s": "• Singapur ha decidido imputar a la empresa Megaspeed en un caso de delitos financieros.\n• La imputación se centra en el lavado de dinero relacionado con tecnología sensible.\n• Se alega que Megaspeed participó en el desvío de chips Nvidia hacia China.\n• Las autoridades están llevando a cabo una investigación exhaustiva del caso.\n• Este suceso resalta la creciente preocupación por la seguridad tecnológica global.",
+      "bullets_20s": "• La acusación se centra en presuntos delitos de lavado de dinero en Singapur.\n• Megaspeed enfrenta cargos relacionados con la desviación de chips importantes.\n• Chip Nvidia ha sido un tema de discusión en la economía global actual.\n• Las implicaciones legales para Megaspeed pueden ser significativas a futuro.\n• La situación refleja problemas más grandes en el comercio internacional.",
       "source_name": "AFP",
       "source_url": "https://www.nacion.com/economia/singapur-imputa-a-megaspeed-por-presuntos-crimenes/UCTICZ2QABCK5PK56GVAZNAAGA/story/",
       "publish_date": "2026-12-28T04:49:24.000Z",
-      "teaser": "Lo clave en 20 segundos: Singapur imputa a Megaspeed por lavado de dinero relacionado con chips tecnológicos.",
+      "teaser": "Lo clave en 20 segundos: Acusan a Megaspeed de lavado de dinero y desvío de tecnología.",
       "image_url": "https://www.nacion.com/resizer/v2/IZIGKFVBJVGPZO57V4KNB7VAIM.jpg?smart=true&auth=70d9a47daf7521a1f41c30188e599bbff756d87513cea108b60d790e44ca45e7&width=1440",
       "description": "Singapur imputa a Megaspeed por presunto lavado de dinero ligado al desvío de chips Nvidia hacia China.",
       "featured": false
@@ -43,11 +69,11 @@
       "slug": "primer-sorteo-de-consolacion-de-la-loteria-navidena-vea-aqui-la-lista-completa-de-numeros-ganadores-y-premios-de-este-27",
       "title": "Primer sorteo de consolación de la lotería navideña: vea aquí la lista completa de números ganadores y premios de este 27 de diciembre",
       "category": "Costa Rica",
-      "bullets_20s": "• La lotería navideña es una tradición muy esperada en Costa Rica cada diciembre.\n• Este sorteo de consolación se llevó a cabo el 27 de diciembre.\n• Los números ganadores son clave para los participantes de este sorteo.\n• Los premios del sorteo son una parte importante de la cultura navideña local.\n• Consulta la lista completa de números para saber si has ganado.",
+      "bullets_20s": "• El primer sorteo de consolación de la lotería navideña se realizó el 27 de diciembre.\n• Los interesados pueden verificar la lista completa de números ganadores en el enlace.\n• Este sorteo despierta el interés de muchos costarricenses cada año.\n• La lotería navideña es una tradición que acompaña las festividades en el país.\n• Los premios ofrecen una oportunidad de alivio financiero para los ganadores.",
       "source_name": "Yucsiany  Salazar Serrano",
       "source_url": "https://www.nacion.com/el-pais/primer-sorteo-de-consolacion-de-la-loteria/3OHPPDX4TJAELD5ST3B2FL5D44/story/",
       "publish_date": "2026-12-28T04:24:02.000Z",
-      "teaser": "Lo clave en 20 segundos: conoce los números ganadores de la lotería navideña de este año.",
+      "teaser": "Lo clave en 20 segundos: Consulte la lista de ganadores de la lotería navideña de este año.",
       "image_url": "https://www.nacion.com/resizer/v2/2EVCOM4WUBCKVB73RFJUTMZA64.png?auth=34120dc1b8f8cb0f01befbe92e03fd2aac2be865cd490074d4489624e54d9af9&smart=true&width=742&height=776",
       "description": "Lotería navideña: consulte los números ganadores y premios del primer sorteo de consolación del 27 de diciembre.",
       "featured": false
@@ -5698,13 +5724,13 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El manual describe los pasos para gestionar cobros judiciales de cuentas por cobrar.\n• Se establece un protocolo para la remisión de cuentas a la Oficina Legal.\n• Es vital asegurar la documentación adecuada antes de iniciar el cobro.\n• El procedimiento busca optimizar la recuperación de deudas pendientes.\n• Incluye plantillas y formatos necesarios para la correcta gestión.\n• La última modificación se realizó en diciembre de 2026.\n• Destaca la importancia del seguimiento en cada caso judicial.\n• Se sugiere revisar el procedimiento periódicamente para mejorar la eficiencia.",
+      "bullets_20s": "• El procedimiento es una guía para gestionar cuentas por cobrar de forma eficiente.\n• Asegura el cumplimiento de los procesos legales necesarios para el cobro.\n• Beneficia a la Oficina de Asesoría Legal en su labor de recuperación de deudas.\n• Incluye pasos detallados para el envío de cuentas por cobrar a juicio.\n• Promueve la transparencia en la gestión de cobro judicial de cuentas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Protocolo para gestionar cobros judiciales de cuentas por cobrar.",
+      "teaser": "Lo clave en 20 segundos: gestión de cuentas por cobrar judiciales en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
-      "description": "Gestión de cobro judicial de cuentas por cobrar a la Oficina de Asesoría Legal.",
+      "description": "evsolano",
       "featured": false
     },
     {
@@ -160497,10 +160523,23 @@
       "image_url": "https://www.nacion.com/resizer/v2/LB4YAKIN2JGRHCRNHMAXC5YRRE.jpg?smart=true&auth=d3ac8c51693ac10b054df473cd807e3d96509d0fe9b9f63c77f1402440034404&width=1440",
       "description": "LeBron James y su hijo Bronny hicieron historia en la jornada de Navidad de la NBA.",
       "featured": false
+    },
+    {
+      "slug": "trump-anuncia-que-eeuu-lanzo-un-ataque-de-precision-contra-cuba",
+      "title": "Trump anuncia que EE.UU. lanzó un 'ataque de precisión' contra Cuba",
+      "category": "Mundo",
+      "bullets_20s": "• Estados Unidos y Cuba han mantenido tensiones profundas por más de sesenta años desde la revolución.\n• Donald Trump dirige la respuesta militar tras meses de creciente fricción entre ambas naciones.\n• La revolución socialista de Fidel Castro fue un parteaguas en las relaciones entre ambos países.\n• Expertos analizan las implicaciones del ataque sobre la estabilidad regional en América Latina.\n• Este ataque podría traer repercusiones diplomáticas significativas entre Estados Unidos y sus aliados.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+      "publish_date": "",
+      "teaser": "Lo clave en 20 segundos: EE.UU. lanza un ataque de precisión contra Cuba tras meses de tensiones.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/14b8/live/a10d2cf0-0293-11f2-857b-116d6e26972c.png",
+      "description": "Estados Unidos y Cuba están enfrentados desde que triunfó la revolución socialista de Fidel Castro, hace más de seis décadas. Tras meses de gran tensión, el gobierno de Donald Trump atacó la isla.",
+      "featured": false
     }
   ],
-  "generated_at": "2026-12-28T07:45:27.775Z",
-  "total": 12346,
+  "generated_at": "2026-12-28T08:45:28.978Z",
+  "total": 12349,
   "removed_soccer_news_count": 1833,
   "removed_soccer_news_titles": [
     "‘Uno se levantaba y lo primero que hacía era ver el celular’: Randall Cordero cuenta lo que vivió Cartaginés",
