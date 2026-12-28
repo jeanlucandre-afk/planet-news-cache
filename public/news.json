@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "seis-accidentes-acuaticos-dejan-cinco-muertos-durante-este-fin-de-semana",
+      "title": "Seis accidentes acuáticos dejan cinco muertos durante este fin de semana",
+      "category": "Costa Rica",
+      "bullets_20s": "• Aumenta la preocupación por la seguridad en playas y ríos del país tras este fin de semana trágico.\n• Las autoridades recomiendan extremar la precaución al realizar actividades acuáticas en Costa Rica.\n• Cuatro de los accidentes ocurrieron en mar y dos en ríos, según los reportes oficiales.\n• Se han iniciado investigaciones para determinar las causas detrás de estos trágicos incidentes.\n• La temporada de vacaciones incrementa el número de visitantes a zonas acuáticas, lo que representa un riesgo.",
+      "source_name": "Yucsiany  Salazar Serrano",
+      "source_url": "https://www.nacion.com/sucesos/seis-accidentes-acuaticos-dejan-cinco-muertos/3QUZMTNFIVH2JERPVXSKBYP52Y/story/",
+      "publish_date": "2026-12-27T23:43:04.000Z",
+      "teaser": "Lo clave en 20 segundos: Seis accidentes acuáticos en Costa Rica dejaron cinco muertos este fin de semana.",
+      "image_url": "https://www.nacion.com/resizer/v2/R2TURFMHPFCW5PABQSPKME7ZSU.jpeg?auth=37e49c3bb7d5ffd4068f43bf8ed243b0dd82ba75cb70accf0d2473d443e443eb&smart=true&width=1280&height=960",
+      "description": "Seis accidentes acuáticos en Costa Rica dejaron cinco muertos y dos personas en condición crítica durante el fin de semana.",
+      "featured": false
+    },
+    {
+      "slug": "cuba-reivindica-su-legitimo-derecho-a-defenderse-ante-una-agresion-de-estados-unidos",
+      "title": "Cuba reivindica su ‘legítimo derecho’ a defenderse ante una agresión de Estados Unidos",
+      "category": "Mundo",
+      "bullets_20s": "• Cuba defiende su derecho a la autodeterminación frente a amenazas externas y agresiones.\n• Las tensiones entre Cuba y Estados Unidos han aumentado en los últimos meses.\n• El canciller cubano ha respondido directamente a declaraciones del expresidente Trump.\n• Se discute la posibilidad de una operación militar potencial en aguas cercanas a Cuba.\n• La situación en Florida también es relevante para entender el contexto actual.\n• Los líderes cubanos continúan promoviendo la defensa de su soberanía nacional.\n• El escenario internacional está marcado por relaciones tensas entre ambos países.\n• Las declaraciones oficiales han generado preocupación en diferentes sectores políticos.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/cuba-reivindica-su-legitimo-derecho-a-defenderse/5VX2MIDHSJA3BAIZFZDASYJXQU/story/",
+      "publish_date": "2026-12-27T23:37:54.000Z",
+      "teaser": "Lo clave en 20 segundos: Cuba reafirma su derecho a defenderse ante amenazas de EE.UU.",
+      "image_url": "https://www.nacion.com/resizer/v2/BLDJ4MVIGBDSDM2JXGD6NUKLDY.jpg?smart=true&auth=b860df69a583fe3a37c5ede9a1bef9e750b88fc0613510a672d2b4793f16346c&width=1440",
+      "description": "El canciller de Cuba respondió a las declaraciones de Donald Trump sobre una posible operación militar. Conozca qué ocurre en Florida y Guantánamo.",
+      "featured": false
+    },
+    {
       "slug": "primer-premio-de-consolacion-de-la-loteria-navidena-a-que-hora-y-donde-ver-en-vivo-el-sorteo-de-este-domingo",
       "title": "Primer premio de consolación de la lotería navideña: ¿a qué hora y dónde ver en vivo el sorteo de este domingo?",
       "category": "Costa Rica",
@@ -95,11 +121,11 @@
       "slug": "desate-una-oleada-de-furia-en-internet-por-el-simple-hecho-de-admitir-que-disfruto-aplaudiendo-cuando-aterriza-el-avion",
       "title": "Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión",
       "category": "Mundo",
-      "bullets_20s": "• Los aplausos en los aterrizajes de aviones generan diversas reacciones, desde aprobación hasta indignación.\n• Algunos lo ven como una muestra de agradecimiento, mientras que otros lo consideran innecesario.\n• Los psicólogos analizan las razones detrás de esta tradición y sus implicaciones sociales.\n• Las redes sociales amplifican las controversias sobre comportamientos comunes en vuelos.\n• El fenómeno del aplauso ha existido por años, pero ahora recibe más atención que nunca.",
+      "bullets_20s": "• Aplaudir en los aterrizajes de los aviones provoca diversidad de reacciones en los pasajeros.\n• Psicólogos analizan la conexión emocional entre el público y el vuelo en grupo.\n• Cultura y tradición influyen en la práctica de aplaudir al aterrizar.\n• Las redes sociales amplifican la controversia sobre esta costumbre.\n• Más de un usuario comparte sus experiencias sobre aplaudir o no al aterrizar.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T17:17:13.000Z",
-      "teaser": "Lo clave en 20 segundos: ¿Por qué aplaudimos al aterrizar? Analiza la controversia en torno a este gesto.",
+      "teaser": "Lo clave en 20 segundos: Aplaudir al aterrizar genera reacciones diversas y controversias en la red.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1f7d/live/aafc0280-e831-11f1-917e-35f1674fb52c.jpg",
       "description": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?",
       "featured": false
@@ -264,11 +290,11 @@
       "slug": "por-que-las-superpotencias-del-mundo-son-mas-fragiles-de-lo-que-parecen",
       "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
       "category": "Mundo",
-      "bullets_20s": "• Las superpotencias enfrentan desafíos internos que pueden afectar su estabilidad y poder.\n• La percepción de fortaleza puede ocultar debilidades significativas en sus estructuras políticas.\n• Los cambios globales rápidos impactan a estas naciones, generando incertidumbre en sus decisiones.\n• Las crisis económicas pueden desestabilizar incluso a los países más poderosos del mundo.\n• El análisis del editor resalta la vulnerabilidad de las democracias frente a regímenes autoritarios.",
+      "bullets_20s": "• Las superpotencias son vistas como invulnerables, pero tienen debilidades ocultas.\n• Factores internos y externos pueden afectar la estabilidad de estas naciones.\n• Cambios políticos y económicos pueden generar inestabilidad rápida y sorpresiva.\n• La interconexión global hace que las crisis en un país repercutan en otros.\n• La percepción de fortaleza puede ser una ilusión ante realidades complejas.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-27T05:02:38.000Z",
-      "teaser": "Lo clave en 20 segundos: las superpotencias son más frágiles de lo que se cree.",
+      "teaser": "Lo clave en 20 segundos: reflexionamos sobre la fragilidad de las superpotencias en el mundo actual.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg",
       "description": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
       "featured": false
@@ -5529,11 +5555,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento aborda la gestión de cobros judiciales de cuentas por cobrar pendientes.\n• La Oficina de Asesoría Legal es responsable de las gestiones relacionadas con deudas.\n• Se establece un protocolo claro para el manejo de casos de cobro judicial.\n• Se detalla el proceso desde la remisión de cuentas hasta el cobro efectivo.\n• Los manuales y procedimientos ayudan a estandarizar la gestión en la institución.",
+      "bullets_20s": "• Este procedimiento se centra en la gestión de cobros judiciales de cuentas en Costa Rica.\n• Involucra un seguimiento adecuado de cuentas por cobrar desde la asesoría legal.\n• Permite optimizar el proceso de cobro judicial de cuentas pendientes.\n• Ofrece lineamientos claros para la gestión judicial eficiente de documentos.\n• La última actualización fue en diciembre de 2026, fortaleciendo su eficacia.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Gestión y protocolo para cobro judicial de cuentas por cobrar en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Optimización del cobro judicial de cuentas por cobrar en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -160330,8 +160356,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-27T23:45:27.243Z",
-  "total": 12333,
+  "generated_at": "2026-12-28T00:45:26.428Z",
+  "total": 12335,
   "removed_soccer_news_count": 1832,
   "removed_soccer_news_titles": [
     "El Manchester United sale del descenso, mientras el líder Arsenal tropieza en la Premier",
