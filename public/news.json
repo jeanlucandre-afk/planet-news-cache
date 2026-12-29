@@ -1,6 +1,45 @@
 {
   "news": [
     {
+      "slug": "decomisan-aparente-marihuana-y-detienen-a-un-hombre-durante-operativo-en-sarapiqui",
+      "title": "Decomisan aparente marihuana y detienen a un hombre durante operativo en Sarapiquí",
+      "category": "Costa Rica",
+      "bullets_20s": "• Operativo realizado por la Fuerza Pública en Sarapiquí para combatir el narcotráfico local.\n• Se decomisaron 486 gramos de aparente marihuana en dos intervenciones policiales.\n• El cruce de San Miguel fue el lugar donde se llevó a cabo el operativo.\n• Las fuerzas de seguridad continúan luchando contra la venta de drogas en la región.\n• Detenciones policiales buscan desmantelar redes de tráfico de drogas en el país.",
+      "source_name": "Silvia Ureña Corrales",
+      "source_url": "https://www.nacion.com/sucesos/decomisan-aparente-marihuana-y-detienen-a-un/LFFKRBKRWBGRDK4ZUMTSPYQ7A4/story/",
+      "publish_date": "2026-12-29T22:04:40.000Z",
+      "teaser": "Lo clave en 20 segundos: Desmantelan operativo de marihuana en Sarapiquí con detenciones y decomisos.",
+      "image_url": "https://www.nacion.com/resizer/v2/JHN6FBHCMVCSFKVXQVR2F4YAGU.png?smart=true&auth=e98db7a522785253036dd0fc6cfb5c859099aab8c700f72b4d84a8b0b6297e1e&width=1440",
+      "description": "La Fuerza Pública localizó 486 gramos y cuatro paquetes de aparente marihuana durante dos intervenciones policiales en el cruce de San Miguel de Sarapiquí.",
+      "featured": false
+    },
+    {
+      "slug": "dengue-o-chikungunya-las-senales-que-ayudan-a-distinguir-las-dos-enfermedades",
+      "title": "¿Dengue o chikungunya? Las señales que ayudan a distinguir las dos enfermedades",
+      "category": "Ciencia",
+      "bullets_20s": "• El dengue y chikungunya son enfermedades transmitidas por mosquitos, pero presentan síntomas diferentes.\n• Conocer las señales de alerta es crucial para recibir atención médica a tiempo y evitar complicaciones.\n• Ambas enfermedades pueden causar fiebre, dolor articular y erupciones, confundiendo a los pacientes.\n• El dengue suele causar síntomas más graves, como hemorragias y signos de alarma que requieren urgencia.\n• Identificar las diferencias entre dengue y chikungunya ayuda a un diagnóstico adecuado y tratamiento efectivo.",
+      "source_name": "Yucsiany  Salazar Serrano",
+      "source_url": "https://www.nacion.com/mi-bienestar/dengue-o-chikungunya-las-senales-que-ayudan-a/NM7S6BNLQZBVFPOOWUWOA23RMY/story/",
+      "publish_date": "2026-12-29T21:56:09.000Z",
+      "teaser": "Lo clave en 20 segundos: Identifica diferencias entre dengue y chikungunya para recibir atención adecuada.",
+      "image_url": "https://www.nacion.com/resizer/v2/M5I5CQXVJ5DINEMQFAUU5OOZEI.png?auth=3379b7b005790f27eeb32c0eb21163072d83eb30f3d4377fef24e04a6febacb6&smart=true&width=1920&height=1080",
+      "description": "Conozca qué síntomas comparten el dengue y el chikungunya, cuáles son sus diferencias y qué señales requieren atención médica inmediata.",
+      "featured": false
+    },
+    {
+      "slug": "por-que-los-expertos-concluyen-que-el-ataque-de-eeuu-a-cuba-es-ilegal-bajo-el-derecho-internacional",
+      "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+      "category": "Mundo",
+      "bullets_20s": "• El ataque de EE.UU. a Cuba ha sido señalado por varios expertos en derecho internacional.\n• La ONU considera que la acción militar vulnera la legalidad del derecho internacional.\n• Varios países han expresado su respaldo a la postura de Cuba frente al ataque.\n• El argumento de EE.UU. sobre la seguridad nacional es disputado por expertos legales.\n• Las tensiones entre EE.UU. y Cuba se intensifican con este reciente ataque militar.",
+      "source_name": "BBC Mundo",
+      "source_url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
+      "publish_date": "2026-12-29T21:48:51.000Z",
+      "teaser": "Lo clave en 20 segundos: expertos critican el ataque de EE.UU. a Cuba por violar el derecho internacional.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7826/live/1973c100-03bf-11f2-bfc2-5b451b65723c.jpg",
+      "description": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
+      "featured": false
+    },
+    {
       "slug": "alias-el-paisa-paso-de-receptador-de-la-banda-de-diablo-a-cabecilla-de-grupo-ligado-a-12-homicidios-en-la-zona-norte",
       "title": "Alias El Paisa pasó de receptador de la banda de Diablo a cabecilla de grupo ligado a 12 homicidios en la zona norte",
       "category": "Costa Rica",
@@ -160,11 +199,11 @@
       "slug": "las-imagenes-satelitales-que-muestran-el-antes-y-el-despues-del-ataque-de-eeuu-contra-cuba",
       "title": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
       "category": "Mundo",
-      "bullets_20s": "• Las imágenes satelitales ofrecen una visión única del daño tras el ataque en Cuba.\n• Comparando fotos antes y después, se observan los efectos devastadores del bombardeo.\n• Ciencia y tecnología se unen para interpretar el impacto del ataque militar.\n• La información visual permite comprender mejor las consecuencias de la guerra.\n• Las imágenes reflejan cómo la infraestructura de Cuba sufrió importantes daños.",
+      "bullets_20s": "• Las imágenes satelitales ofrecen una perspectiva única sobre el impacto de los conflictos armados.\n• Este análisis visual permite evaluar daños en infraestructuras de manera eficiente.\n• Los satélites proporcionan datos precisos que son accesibles para cualquier país interesado.\n• El estudio de estas imágenes puede ayudar en la toma de decisiones en políticas de seguridad.\n• Las comparativas muestran la magnitud de los daños y afectan la opinión pública internacional.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-29T16:46:53.000Z",
-      "teaser": "Lo clave en 20 segundos: imágenes muestran el daño de EE.UU. en Cuba tras el ataque.",
+      "teaser": "Lo clave en 20 segundos: Las imágenes satelitales revelan el impacto del ataque de EE.UU. en Cuba.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/5b04/live/23a7c0b0-039a-11f2-857b-116d6e26972c.jpg",
       "description": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones.",
       "featured": false
@@ -251,11 +290,11 @@
       "slug": "por-que-a-trump-le-sera-dificil-replicar-en-cuba-el-modelo-de-venezuela",
       "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
       "category": "Mundo",
-      "bullets_20s": "• La influencia de Venezuela en Cuba ha sido significativa en años recientes, pero presenta desafíos únicos.\n• Las diferencias políticas entre ambos gobiernos complican la replicación del modelo venezolano en la isla.\n• La presión estadounidense sobre Cuba se intensifica tras la captura de figuras clave en Venezuela.\n• Cuba y Venezuela enfrentan contextos históricos y sociales distintos, que afectan su relación actual.\n• El éxito de la estrategia de Trump en Cuba dependería de factores internos y externos impredecibles.",
+      "bullets_20s": "• La captura de Maduro cambia la dinámica política en Latinoamérica y su impacto en Cuba es crucial.\n• La historia política de Cuba presenta diferencias significativas con la de Venezuela que complican estrategias.\n• Las relaciones internacionales de Cuba son diferentes y afectan los planes externos de presión.\n• La situación económica en Cuba requiere un enfoque distinto al del modelo venezolano.\n• Trump enfrenta retos únicos en su intento por aplicar tácticas similares en la isla caribeña.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-29T13:11:33.000Z",
-      "teaser": "Lo clave en 20 segundos: Las diferencias entre Cuba y Venezuela dificultan estrategias estadounidenses.",
+      "teaser": "Lo clave en 20 segundos: Las diferencias entre Cuba y Venezuela complican los planes de Trump.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0ecb/live/a8eeb740-0315-11f2-86f1-53db17295282.jpg",
       "description": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en la isla.",
       "featured": false
@@ -355,11 +394,11 @@
       "slug": "3-posibles-respuestas-de-cuba-al-ataque-de-eeuu",
       "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
       "category": "Mundo",
-      "bullets_20s": "• Los ataques de EE.UU. generan una fuerte tensión en la región del Caribe, especialmente en Cuba.\n• Expertos analizan las posibles respuestas que Cuba podría implementar ante este escenario.\n• Las relaciones entre Cuba y EE.UU. han sido históricamente complejas y tensas.\n• Cuba enfrenta un escenario político y militar complicado para responder a provocaciones externas.\n• Es crucial evaluar las implicaciones de cada respuesta en la estabilidad regional de Centroamérica.",
+      "bullets_20s": "• Cuba ha considerado varias alternativas estratégicas en respuesta a posibles ataques armados.\n• El contexto político actual afecta las decisiones que puede tomar La Habana frente a EE.UU.\n• Los expertos analizan las capacidades defensivas y ofensivas de Cuba en este escenario.\n• Históricamente, Cuba ha optado por la diplomacia antes de escalar un conflicto militar.\n• Las relaciones internacionales influencian significativamente las decisiones de La Habana en esta crisis.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-29T10:57:18.000Z",
-      "teaser": "Lo clave en 20 segundos: Cuba enfrenta desafíos ante posibles bombardeos de EE.UU.",
+      "teaser": "Lo clave en 20 segundos: Cuba evalúa sus respuestas a un ataque de EE.UU. en un entorno complejo.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/a845/live/49e90960-0376-11f2-bee4-d9097f1e3b0d.jpg",
       "description": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington.",
       "featured": false
@@ -6920,13 +6959,13 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento detalla pasos para manejar cuentas por cobrar judicialmente.\n• Involucra la Oficina de Asesoría Legal en la gestión de cobros.\n• Establece criterios para remitir cuentas con problemas de cobro.\n• Busca optimizar recuperaciones para mejorar la liquidez financiera.\n• Sigue regulaciones legales pertinentes a los cobros judiciales.",
+      "bullets_20s": "• El procedimiento establece directrices para gestionar cobros judiciales de cuentas pendientes.\n• Se define la función de la Oficina de Asesoría Legal en estos procesos de cobro.\n• El trámite permite mejorar la recuperación de deudas mediante vías legales adecuadas.\n• Incluye pautas para la remisión de cuentas a la entidad correspondiente.\n• Es fundamental para optimizar la gestión financiera en las instituciones públicas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Procedimiento para gestionar cuentas por cobrar judicialmente.",
+      "teaser": "Lo clave en 20 segundos: Conozca el procedimiento para gestionar cobros judiciales de cuentas pendientes.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
-      "description": "evsolano",
+      "description": "evsolano Jue, 17/12/2026 - 08:10 Manuales y Procedimientos Procedimiento: Gestión de cobro judicial de cuentas por cobrar.",
       "featured": false
     },
     {
@@ -161734,8 +161773,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-29T21:45:27.698Z",
-  "total": 12441,
+  "generated_at": "2026-12-29T22:45:27.298Z",
+  "total": 12444,
   "removed_soccer_news_count": 1837,
   "removed_soccer_news_titles": [
     "Brasil arrancará el 2027 con amistosos ante Polonia y Suecia en Europa",
