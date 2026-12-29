@@ -1,14 +1,27 @@
 {
   "news": [
     {
+      "slug": "los-numeros-de-coopenae-asi-quedara-la-cooperativa-tras-la-fusion-con-coopeande",
+      "title": "Los números de Coopenae: así quedará la cooperativa tras la fusión con CoopeAnde",
+      "category": "Costa Rica",
+      "bullets_20s": "• Coopenae y CoopeAnde han decidido fusionarse en busca de mayores beneficios para sus clientes.\n• La integración de las cooperativas busca mejorar la oferta de servicios financieros y atender mejor a los socios.\n• El proceso de fusión se llevará a cabo en un plazo no mayor a 12 meses desde enero de 2027.\n• Ambas cooperativas están trabajando en planificar la transición y minimizar el impacto en los usuarios.\n• Se espera que la nueva cooperativa genere más oportunidades de inversión para sus asociados.",
+      "source_name": "Luis Enrique Brenes",
+      "source_url": "https://www.nacion.com/economia/los-numeros-de-coopenae-asi-quedara-la-cooperativa/RQJ6STI6J5DCRJIKZEEPHE4UZI/story/",
+      "publish_date": "2026-12-29T07:00:00.000Z",
+      "teaser": "Lo clave en 20 segundos: Coopenae se fusiona con CoopeAnde, buscando mejores servicios financieros en Costa Rica.",
+      "image_url": "https://www.nacion.com/resizer/v2/XOWDYD462FH6TA2MATPC4SWT2U.JPG?auth=83ab0dae28d69809d28da0fbaee79ee2f70f92a3cd383734954c294fbdbfa9e0&smart=true&width=3000&height=2000",
+      "description": "El plan de Coopenae es completar, en un plazo máximo de 12 meses a partir de enero de 2027, un proceso gradual de integración.",
+      "featured": false
+    },
+    {
       "slug": "obispos-de-centroamerica-llaman-al-dialogo-tras-ataque-de-estados-unidos-contra-cuba",
       "title": "Obispos de Centroamérica llaman al diálogo tras ataque de Estados Unidos contra Cuba",
       "category": "Mundo",
-      "bullets_20s": "• Los obispos de Centroamérica han hecho un llamado a la paz y al diálogo inmediato en la región.\n• El Sedac mostró su apoyo incondicional a la Iglesia cubana en un momento crítico.\n• La situación en Cuba ha generado preocupación entre líderes religiosos de América Central.\n• Los ataques desde Estados Unidos han intensificado las tensiones en la isla caribeña.\n• El diálogo es fundamental para encontrar soluciones justas y pacíficas en la región.",
+      "bullets_20s": "• Los obispos de Centroamérica abogan por el diálogo ante la reciente tensión.\n• El ataque de Estados Unidos genera preocupación en la región y en la Iglesia.\n• Sedac llama a buscar alternativas pacíficas para resolver conflictos.\n• La solidaridad con Cuba es prioridad para los líderes religiosos centroamericanos.\n• Importancia del diálogo interreligioso en conflictos internacionales como este.",
       "source_name": "Silvia Ureña Corrales",
       "source_url": "https://www.nacion.com/el-pais/obispos-de-centroamerica-llaman-al-dialogo-tras/YNRY3XCPWNCPXMTLYCSCCNPPUY/story/",
       "publish_date": "2026-12-29T04:54:47.000Z",
-      "teaser": "Lo clave en 20 segundos: Obispos de Centroamérica solicitan diálogo tras tensiones con Cuba.",
+      "teaser": "Lo clave en 20 segundos: Obispos centroamericanos abogan por diálogo tras ataque de EE.UU. a Cuba.",
       "image_url": "https://www.nacion.com/resizer/v2/XEU2XGXZPBD7VDUXWNTXPP36GA.jpg?smart=true&auth=a1401efd950f5ca0bdd6289da37401711ed5b96bb90e726ac5df481d53a52230&width=1440",
       "description": "El Secretariado Episcopal de América Central (Sedac) expresó su solidaridad con la Iglesia de Cuba y abogó por una solución pacífica tras el ataque de Estados Unidos.",
       "featured": false
@@ -17,11 +30,11 @@
       "slug": "condiciones-atmosfericas-tipicas-de-diciembre-persistiran-este-martes-en-costa-rica-segun-el-imn",
       "title": "Condiciones atmosféricas típicas de diciembre persistirán este martes en Costa Rica, según el IMN",
       "category": "Costa Rica",
-      "bullets_20s": "• El IMN advierte sobre condiciones típicas de diciembre en todo el país.\n• Se esperan lluvias intermitentes en diversas regiones de Costa Rica.\n• Las temperaturas variarán según la región, afectando actividades al aire libre.\n• Se recomienda a los ciudadanos estar preparados para cambios climáticos rápidamente.\n• Es importante seguir actualizaciones diarias del pronóstico del IMN.",
+      "bullets_20s": "• El Instituto Meteorológico Nacional presenta el pronóstico del tiempo para el martes 29 de diciembre.\n• Se prevén condiciones atmosféricas típicas de diciembre en varias regiones del país.\n• Se informará sobre las lluvias en ciertas áreas y las temperaturas esperadas.\n• Es importante conocer cómo afectará el clima la semana, especialmente en actividades al aire libre.\n• El IMN aconseja a la población estar atenta a actualizaciones del pronóstico meteorológico.",
       "source_name": "Silvia Ureña Corrales",
       "source_url": "https://www.nacion.com/sucesos/condiciones-atmosfericas-tipicas-de-diciembre/DJKJKJWFGZBYLFEHTP3LRDAULE/story/",
       "publish_date": "2026-12-29T03:53:42.000Z",
-      "teaser": "Lo clave en 20 segundos: este martes, el IMN anticipa lluvias y temperaturas variables en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Clima de diciembre se mantendrá, con lluvias y temperaturas esperadas por el IMN.",
       "image_url": "https://www.nacion.com/resizer/v2/VDHRKTF6A5AENOUYGO5PN2YBBQ.JPG?smart=true&auth=7dcde2167a457a4180634b9d641819984d04acd529804daae3dfac2d38215e1c&width=1440",
       "description": "Conozca el pronóstico del tiempo en Costa Rica para este martes 29 de diciembre, las regiones donde se esperan lluvias y las temperaturas previstas por el IMN.",
       "featured": false
@@ -277,11 +290,11 @@
       "slug": "por-que-es-tan-significativo-el-ataque-de-eeuu-a-cuba-mas-alla-de-los-objetivos-militares",
       "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
       "category": "Mundo",
-      "bullets_20s": "• La decisión de EE.UU. genera un cambio en las relaciones diplomáticas en América Latina.\n• Los impactos políticos se sienten en Cuba y en toda la región del Caribe.\n• Históricamente, este ataque puede tener repercusiones duraderas en las políticas exteriores.\n• La incertidumbre en las consecuencias plantea un escenario complejo para los gobiernos.\n• El análisis de expertos es crucial para entender el contexto y sus efectos.",
+      "bullets_20s": "• El ataque representa un cambio radical en la política exterior de EE.UU. hacia Cuba y otras naciones.\n• Las implicaciones históricas podrían afectar las relaciones internacionales en la región del Caribe.\n• Analistas políticos discuten los posibles efectos sobre la estabilidad en Cuba y su gobierno.\n• Existen preocupaciones sobre un aumento en las tensiones militares entre EE.UU. y Cuba tras el ataque.\n• La comunidad internacional podría reaccionar negativamente, provocando conflictos diplomáticos nuevos.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-28T18:14:21.000Z",
-      "teaser": "Lo clave en 20 segundos: un análisis del significado político del ataque de EE.UU. a Cuba.",
+      "teaser": "Lo clave en 20 segundos: el ataque de EE.UU. a Cuba tiene grandes implicaciones históricas y políticas.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/5941/live/6e2e7d50-02ea-11f2-a4a7-53525c6acf58.jpg",
       "description": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
       "featured": false
@@ -433,11 +446,11 @@
       "slug": "las-imagenes-de-la-destruccion-causada-por-el-bombardeo-de-eeuu-en-cuba",
       "title": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
       "category": "Mundo",
-      "bullets_20s": "• Imágenes impactantes muestran la devastación causada por el reciente bombardeo en Cuba.\n• El gobierno de EE.UU. justifica su ataque argumentando la necesidad de neutralizar amenazas.\n• Cuba desmiente las acusaciones y defiende su soberanía ante la comunidad internacional.\n• El conflicto entre ambos países reabre debates sobre la intervención militar y la diplomacia.\n• Analistas sugieren que este acto podría tener repercusiones en las relaciones bilaterales.",
+      "bullets_20s": "• El bombardeo ha generado un fuerte debate sobre la política exterior de EE.UU. hacia Cuba.\n• Las imágenes muestran daños significativos en infraestructuras y áreas civiles de la isla.\n• Criticos de la acción aseguran que se pone en riesgo la soberanía de Cuba y la paz regional.\n• Se informa que los habitantes están preocupados por la escalada de tensiones entre ambas naciones.\n• Expertos sugieren que el ataque podría tener consecuencias diplomáticas a largo plazo.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-28T15:40:58.000Z",
-      "teaser": "Lo clave en 20 segundos: EE.UU. bombardea Cuba, pero la isla niega la amenaza. Impactantes imágenes aquí.",
+      "teaser": "Lo clave en 20 segundos: imágenes impactantes del bombardeo de EE.UU. en Cuba generan controversia internacional.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/2b0c/live/c85b93b0-02ce-11f2-abcf-c1c05d62fe1b.jpg",
       "description": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega.",
       "featured": false
@@ -6543,11 +6556,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• El procedimiento de cobro judicial es crucial para la gestión de cuentas por cobrar en el país.\n• Este manual aborda la metodología que se debe seguir para el cobro judicial eficiente.\n• Se incluyen directrices sobre la documentación necesaria para iniciar el proceso judicial.\n• La Oficina de Asesoría Legal juega un papel importante en este procedimiento de cobro.\n• Este documento se adapta a los cambios en la normatividad legal vigente en Costa Rica.",
+      "bullets_20s": "• Este procedimiento se centra en la gestión de cobro judicial de cuentas por cobrar.\n• Se remitirá a la Oficina de Asesoría Legal toda cuenta en mora significativa.\n• El objetivo es mejorar la recuperación de cuentas perdidas judicialmente.\n• Se contempla un seguimiento muy detallado de cada caso remitido.\n• Incluye pautas sobre cómo presentar la documentación necesaria en el proceso.\n• Los procedimientos tienen como base normativas legalmente establecidas en Costa Rica.\n• Se espera una mayor eficiencia en el proceso de cobro judicial.\n• Es vital que todas las entidades cumplan con este procedimiento actualizado.\n• Se revisarán y actualizarán los lineamientos periódicamente conforme a la ley.\n• Este manual se convierte en una herramienta esencial para la asesoría legal.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: gestión de cobro judicial de cuentas por cobrar en Costa Rica.",
+      "teaser": "Lo clave en 20 segundos: Mejora la gestión de cobro judicial en cuentas por cobrar en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -161357,8 +161370,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-29T06:45:28.065Z",
-  "total": 12412,
+  "generated_at": "2026-12-29T07:45:28.019Z",
+  "total": 12413,
   "removed_soccer_news_count": 1835,
   "removed_soccer_news_titles": [
     "Comité de Licencias de la Fedefútbol lanza seria advertencia a equipo de Primera División",
