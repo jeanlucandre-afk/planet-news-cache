@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "dos-militares-mueren-en-un-ataque-guerrillero-con-drones-en-colombia",
+      "title": "Dos militares mueren en un ataque guerrillero con drones en Colombia",
+      "category": "Mundo",
+      "bullets_20s": "• El ataque fue llevado a cabo en una zona rural de Antioquia, Colombia, afectando a las fuerzas militares.\n• Drones fueron utilizados para lanzar explosivos, innovando en la táctica guerrillera en la región.\n• Las fuerzas armadas colombianas intensifican operaciones para contrarrestar el uso de drones por grupos armados.\n• Este incidente resalta el creciente uso de tecnología en conflictos armados a nivel mundial.\n• Las reacciones ante este ataque incluyen condenas y preocupaciones por la seguridad en Colombia.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/dos-militares-mueren-en-un-ataque-guerrillero-con/JF4EUHCCBZHXDAF3TTFS2OQS7E/story/",
+      "publish_date": "2026-12-31T20:17:04.000Z",
+      "teaser": "Lo clave en 20 segundos: un ataque con drones cobra vidas en Colombia, resaltando el nuevo enfoque guerrillero.",
+      "image_url": "",
+      "description": "El ataque con explosivos lanzados desde drones ocurrió en una zona rural de Colombia en Antioquia.",
+      "featured": false
+    },
+    {
+      "slug": "el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre",
+      "title": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+      "category": "Mundo",
+      "bullets_20s": "• El conflicto en Irán sigue generando tensiones en distintas regiones del mundo y preocupaciones globales.\n• La guerra en Ucrania continúa afectando la estabilidad de Europa y la economía mundial de manera significativa.\n• Las relaciones tensas entre EE. UU. y Cuba añaden un nivel de incertidumbre para muchos ciudadanos.\n• Millones de personas en el mundo están en espera de un año nuevo caracterizado por la esperanza.\n• Las expectativas para 2027 dependen en gran medida de la resolución de estos conflictos internacionales.",
+      "source_name": "AFP",
+      "source_url": "https://www.nacion.com/el-mundo/el-mundo-recibe-el-2027-entre-la-esperanza-y-la/NVPYE7AEZRFONPH3ZYP5UBAE3Q/story/",
+      "publish_date": "2026-12-31T20:07:30.000Z",
+      "teaser": "Lo clave en 20 segundos: Conflictos globales definen la llegada del 2027, llenando de incertidumbre a millones.",
+      "image_url": "",
+      "description": "Mientras llega el año 2027, el conflicto en Irán, la guerra en Ucrania y las tensiones con Cuba mantienen en vilo a millones de personas en el mundo.",
+      "featured": false
+    },
+    {
       "slug": "cia-concluyo-que-drones-fabricados-en-cuba-no-podian-alcanzar-territorio-continental-de-estados-unidos-revela-cnn",
       "title": "CIA concluyó que drones fabricados en Cuba no podían alcanzar territorio continental de Estados Unidos, revela CNN",
       "category": "Mundo",
@@ -42,12 +68,12 @@
     {
       "slug": "que-es-el-agua-gris-y-como-un-pueblo-la-esta-usando-para-evitar-los-peores-efectos-de-la-sequia",
       "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
-      "category": "Mundo",
-      "bullets_20s": "• El agua gris se refiere al agua usada en cocina y baños, que puede ser reciclada.\n• Este sistema de filtración ayuda a reducir el desperdicio de agua en comunidades vulnerables.\n• Reutilizar este recurso contribuye a la sostenibilidad y combate la sequía local.\n• Los cultivos mejoran su rendimiento gracias al uso de agua reciclada en su irrigación.\n• Se han implementado nuevas técnicas para asegurar la seguridad sanitaria de esta agua reutilizada.",
+      "category": "Ciencia",
+      "bullets_20s": "• El agua gris se refiere al agua residual de actividades cotidianas como cocinar y bañarse.\n• Este sistema de filtración busca mitigar los efectos de la sequía en comunidades locales.\n• La reutilización de agua gris es clave para la sostenibilidad en tiempos de escasez.\n• Permite que se utilice en el riego de cultivos, beneficiando la agricultura local.\n• Este método reduce la demanda de agua potable, conservando recursos valiosos.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T17:59:52.000Z",
-      "teaser": "Lo clave en 20 segundos: Descubre cómo el agua gris ayuda a combatir la sequía en comunidades vulnerables.",
+      "teaser": "Lo clave en 20 segundos: El agua gris se reutiliza para riego, mitigando la sequía.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/43c0/live/41de10d0-ef3a-11f1-a094-5fdc692f3e33.jpg",
       "description": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos.",
       "featured": false
@@ -108,13 +134,13 @@
       "slug": "la-historia-de-1500-millones-de-personas-como-es-el-museo-mas-grande-del-mundo-que-inaugura-india",
       "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
       "category": "Mundo",
-      "bullets_20s": "• India está próxima a inaugurar el museo más grande del mundo en 2027, un hito cultural notable.\n• El museo buscará representar 5.000 años de historia, mostrando la diversidad y riqueza del país.\n• Arquitectos han trabajado arduamente en su diseño, combinando elementos modernos y tradicionales en un solo lugar.\n• La inauguración marcará un punto importante en la historia de la museografía mundial y su narrativa.\n• Se prevé que recibirá millones de visitantes interesados en la cultura y la historia de la humanidad.",
+      "bullets_20s": "• India se prepara para inaugurar el museo más grande, destacando su rica historia y diversidad cultural.\n• El museo abarca 5.000 años de historia de una de las civilizaciones más antiguas del mundo.\n• Arquitectos han diseñado un espacio que representa la evolución cultural y social de India.\n• La inauguración está programada para 2027, con varias fases de desarrollo aún pendientes.\n• Este proyecto busca atraer turismo y educar sobre la rica herencia cultural de India.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T16:18:13.000Z",
-      "teaser": "Lo clave en 20 segundos: India abrirá un museo que narra 5.000 años de historia en 2027.",
-      "image_url": "",
-      "description": "En 2027 se inaugurará la primera fase del ambicioso museo 'civilizacional' de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
+      "teaser": "Lo clave en 20 segundos: India abrirá un museo que narra su historia milenaria en 2027.",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0451/live/ce7efdc0-f7e0-11f1-a177-cdd300155b36.jpg",
+      "description": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
       "featured": false
     },
     {
@@ -160,11 +186,11 @@
       "slug": "de-un-increible-eclipse-solar-a-un-robot-atleta-que-se-desploma-15-de-las-imagenes-mas-impactantes-de-2026",
       "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
       "category": "Mundo",
-      "bullets_20s": "• Un eclipse solar espectacular que maravilla a miles de espectadores en todo el mundo.\n• Un robot atleta que simboliza los avances tecnológicos y su caída sorprendente en plena competencia.\n• La fotografía captura momentos clave que evocan la historia del arte en la contemporaneidad.\n• Los artistas contemporáneos buscan nuevas formas de representar la realidad a través de la imagen.\n• Las imágenes impactantes reflejan la diversidad de experiencias humanas durante el año 2026.",
+      "bullets_20s": "• El eclipse solar de 2026 dejó impresionantes imágenes capturadas por fotógrafos profesionales y aficionados.\n• El desplome de un robot atleta resaltó la importancia de la tecnología en la actualidad.\n• Fotografías artísticas evocan obras maestras del pasado y asombran por su creatividad.\n• Este año fue significativo para la fotografía, marcando momentos históricos y culturales.\n• Las imágenes reflejan cómo la naturaleza y la tecnología conviven de manera extraordinaria.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T14:38:28.000Z",
-      "teaser": "Lo clave en 20 segundos: un eclipse, un robot y las imágenes más impactantes del 2026.",
+      "teaser": "Lo clave en 20 segundos: Impactantes imágenes del eclipse solar y un robot atleta, capturadas en 2026.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg",
       "description": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado.",
       "featured": false
@@ -277,11 +303,11 @@
       "slug": "que-aprendi-sobre-la-emocion-mas-incomprendida-al-analizar-26000-cosas-de-las-que-se-arrepienten-las-personas",
       "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
       "category": "Mundo",
-      "bullets_20s": "• Daniel Pink explora el tema del arrepentimiento en su investigación personal y profesional.\n• Se analizaron 26.000 manifiestos de arrepentimiento de diferentes personas en su estudio.\n• El arrepentimiento es considerado por muchos como una emoción negativa que debemos evitar.\n• Pink propone que el arrepentimiento puede ser una herramienta valiosa para el crecimiento personal.\n• La forma en que enfrentamos el arrepentimiento puede transformar nuestras decisiones futuras.",
+      "bullets_20s": "• El arrepentimiento es una emoción común en la vida humana, pero muchas veces se malinterpreta.\n• Daniel Pink analizó miles de casos para entender la naturaleza del arrepentimiento.\n• La investigación revela que el arrepentimiento puede tener un valor significativo para el crecimiento personal.\n• Una adecuada gestión de los arrepentimientos puede llevar a decisiones más sabias en el futuro.\n• Las emociones como el arrepentimiento pueden guiar nuestros procesos de aprendizaje y autoconocimiento.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T10:26:28.000Z",
-      "teaser": "Lo clave en 20 segundos: El arrepentimiento puede ser valioso para el crecimiento personal según Daniel Pink.",
+      "teaser": "Lo clave en 20 segundos: Descubre cómo el arrepentimiento puede transformar la vida personal.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/60ac/live/8df15bf0-fa32-11f1-b7e9-fba478f7680d.jpg",
       "description": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”. Por eso, se propuso reclamarla.",
       "featured": false
@@ -329,11 +355,11 @@
       "slug": "por-que-corea-del-sur-paso-de-ser-un-pais-exportador-de-bebes-a-cerrar-el-ano-sin-autorizar-ninguna-adopcion-internacion",
       "title": "Por qué Corea del Sur pasó de ser un país 'exportador de bebés' a cerrar el año sin autorizar ninguna adopción internacional",
       "category": "Mundo",
-      "bullets_20s": "• Corea del Sur ha pasado de ser un país conocido por la adopción internacional.\n• Las irregularidades en los procesos de adopción han despertado preocupaciones sociales.\n• Las autoridades han decidido no permitir más adopciones internacionales en el país.\n• El cambio de política busca proteger los derechos de los niños en el país.\n• Historicamente, Corea del Sur fue un modelo en la adopción internacional.\n• El cierre a adopciones refleja cambios en la percepción social y cultural.\n• Las familias locales ahora tienen más opciones para adoptar niños en su país.\n• Las reformas legales están siendo consideradas para regular la adopción interna.\n• Los organismos de adopción están respondiendo a esta nueva política con adaptación.",
+      "bullets_20s": "• Corea del Sur ha cambiado de políticas sobre adopciones internacionales en los últimos años.\n• Se investigan irregularidades que afectan la adopción de niños por familias en el exterior.\n• El cierre de adopciones internacionales ha generado críticas en la comunidad internacional.\n• Las autoridades surcoreanas buscan mejorar el bienestar de los niños y la adopción nacional.\n• El país fue anteriormente conocido como un importante exportador de bebés para adopción.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T04:58:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Corea del Sur detiene adopciones internacionales por irregularidades en procesos.",
+      "teaser": "Lo clave en 20 segundos: Corea del Sur frena las adopciones internacionales por recientes irregularidades.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/f3e1/live/c7873d80-045f-11f2-bf77-69cfcc2b6d8b.jpg",
       "description": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras.",
       "featured": false
@@ -8181,11 +8207,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Este procedimiento se centra en la gestión de cobro judicial de cuentas pendientes.\n• Se remiten las cuentas a la Oficina de Asesoría Legal para su tratamiento.\n• La legalidad y el cumplimiento son fundamentales en cada paso del proceso.\n• Los manuales se actualizarán regularmente para adaptarse a cambios normativos.\n• Los procedimientos buscan maximizar la recuperación de deudas legales.",
+      "bullets_20s": "• El procedimiento detalla cómo gestionar el cobro judicial de cuentas pendientes.\n• Incluye pautas para la remisión de información a la Oficina de Asesoría Legal.\n• Establece los pasos necesarios para iniciar un proceso judicial eficaz.\n• Destaca la importancia de una buena gestión en la recuperación de deudas.\n• Proporciona un marco legal para enfrentar deudas no pagadas.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Cómo gestionar cobros judiciales de cuentas por cobrar eficientemente.",
+      "teaser": "Lo clave en 20 segundos: procedimiento para gestionar cobros judiciales de cuentas por cobrar.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -162995,8 +163021,8 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-31T19:45:27.423Z",
-  "total": 12538,
+  "generated_at": "2026-12-31T20:45:27.612Z",
+  "total": 12540,
   "removed_soccer_news_count": 1844,
   "removed_soccer_news_titles": [
     "Sídney, la ‘capital mundial del Año Nuevo’, recibe 2027 con sus fuegos artificiales",
