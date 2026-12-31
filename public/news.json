@@ -1,6 +1,32 @@
 {
   "news": [
     {
+      "slug": "festejemos-con-salud",
+      "title": "Festejemos con salud",
+      "category": "Costa Rica",
+      "bullets_20s": "• Es importante celebrar con moderación para mantener la salud general durante las festividades.\n• Celebraciones excesivas pueden afectar la salud física y mental de las personas.\n• Evitar saturar los consultorios médicos en enero es vital para el bienestar colectivo.\n• Una planificación adecuada entre las festividades y la alimentación es esencial para todos.\n• Recordar siempre la importancia del autocuidado tras las celebraciones es una tarea fundamental.",
+      "source_name": "Lectores de La Nación",
+      "source_url": "https://www.nacion.com/opinion/cartas/festejemos-con-salud/XIVO2AKWPRACRIGZ6R2XUBGWEM/story/",
+      "publish_date": "2026-12-31T13:30:00.000Z",
+      "teaser": "Lo clave en 20 segundos: ¡Celebra con moderación y cuida tu salud durante las fiestas!",
+      "image_url": "https://www.nacion.com/resizer/v2/HWQUK2RFGRGPJFIVPMTSGWOVK4.png?smart=true&auth=13b240b0fab5c371f6efd89ffefa1e052b04a2d7fa0cfd6b35036fca7d49e1a3&width=1440",
+      "description": "Su organismo le pasará la factura si hay excesos: no tiene sentido saturar en enero los consultorios de gastroenterología, diabetología o nutrición.",
+      "featured": false
+    },
+    {
+      "slug": "hace-50-anos-piden-ayuda-a-manuel-mora-para-liberar-a-excombatiente-cubano",
+      "title": "Hace 50 años: Piden ayuda a Manuel Mora para liberar a excombatiente cubano",
+      "category": "Costa Rica",
+      "bullets_20s": "• La historia de Manuel Mora y su papel clave en la política costarricense de la época.\n• Contexto histórico del conflicto cubano y su relación con Costa Rica durante los años 70.\n• El atentado que sufrió Huber Matos y sus repercusiones en la región.\n• La importancia de la solidaridad en la lucha por los derechos humanos en el pasado.\n• Eventos que llevaron a la solicitud de ayuda hacia Manuel Mora en 1976.\n• Impacto de este evento en la memoria histórica de Costa Rica.\n• Recuerdos sobre la vida y trayectoria de Huber Matos en Cuba.\n• Reflexiones sobre la influencia de estas acciones en el presente político.\n• Análisis de cómo la historia de Mora y Matos refleja la lucha por la libertad.\n• Papel de Costa Rica en conflictos internacionales durante la Guerra Fría.",
+      "source_name": "Marianela Arias Vilchez",
+      "source_url": "https://www.nacion.com/el-pais/hace-50-anos-piden-ayuda-a-manuel-mora-para/2G4SYFICHVHVVNJYM5KCOGFQJQ/story/",
+      "publish_date": "2026-12-31T13:30:00.000Z",
+      "teaser": "Lo clave en 20 segundos: un evento clave en la historia costarricense de 1976.",
+      "image_url": "https://www.nacion.com/resizer/v2/WO6UT35CUZAIHLH7US62KQ7DB4.jpeg?auth=6576b5f0a6cccf2db16392d5c56bd29e0feec91eb8ababff38a756e13df8487d&smart=true&width=1280&height=1108",
+      "description": "En diciembre de 1976, tras sobrevivir a un atentado en Costa Rica, el hijo de Huber Matos solicitó la ayuda de Manuel Mora para liberar a su padre, preso en Cuba.",
+      "featured": false
+    },
+    {
       "slug": "abrir-la-celda-fundar-la-republica",
       "title": "Abrir la celda, fundar la República",
       "category": "Mundo",
@@ -42,12 +68,12 @@
     {
       "slug": "como-funciona-la-quimica-que-da-color-a-los-fuegos-artificiales",
       "title": "Cómo funciona la química que da color a los fuegos artificiales",
-      "category": "Mundo",
-      "bullets_20s": "• Los fuegos artificiales son una mezcla de química y arte visual en sus exhibiciones nocturnas.\n• Diferentes compuestos químicos producen los distintos colores que vemos en el cielo.\n• Existen reacciones específicas que permiten crear formas y sonidos únicos en cada espectáculo.\n• La química detrás de los fuegos artificiales es un campo de estudio fascinante y complejo.\n• A pesar de su popularidad, los fuegos artificiales tienen un impacto ambiental significativo.",
+      "category": "Ciencia",
+      "bullets_20s": "• Los fuegos artificiales son el resultado de una serie de reacciones químicas fascinantes.\n• Diferentes metales producen colores únicos cuando se calientan en la llama.\n• El uso de químicos inteligentes permite diseñar espectáculos visuales impresionantes.\n• Sin embargo, estos eventos lucen brillantes por un tiempo limitado.\n• Existen preocupaciones ambientales relacionadas con los fuegos artificiales y su uso continuo.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T11:31:17.000Z",
-      "teaser": "Lo clave en 20 segundos: descubre la química detrás de los colores en los fuegos artificiales.",
+      "teaser": "Lo clave en 20 segundos: Conoce la química detrás de los colores en los fuegos artificiales.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg",
       "description": "Los fuegos artificiales obtienen sus colores, formas y sonidos mediante reacciones cuidadosamente sincronizadas. A pesar del cariño que les tenemos, es posible que estos espectáculos no iluminen nuestros cielos para siempre.",
       "featured": false
@@ -82,11 +108,11 @@
       "slug": "que-aprendi-sobre-la-emocion-mas-incomprendida-al-analizar-26000-cosas-de-las-que-se-arrepienten-las-personas",
       "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
       "category": "Mundo",
-      "bullets_20s": "• El análisis incluyó 26.000 reflexiones sobre arrepentimientos personales y su significado emocional.\n• La investigación busca desmitificar la emoción del arrepentimiento y su potencial valor.\n• Daniel Pink comparte sus hallazgos acerca de cómo manejar los arrepentimientos.\n• El artículo destaca la importancia de entender nuestras emociones más complejas.\n• Establece que el arrepentimiento puede ser un motor para el cambio personal y crecimiento.",
+      "bullets_20s": "• El arrepentimiento es una emoción compleja que muchas personas experimentan a lo largo de su vida.\n• Daniel Pink llevó a cabo un estudio sobre cómo el arrepentimiento afecta la vida diaria de las personas.\n• La investigación incluyó el análisis de 26,000 cosas de las que las personas se arrepienten.\n• Descubrir la dignidad del arrepentimiento puede ayudar a las personas a crecer emocionalmente.\n• La identificación de arrepentimientos comunes puede ofrecer insights sobre la naturaleza humana.\n• Las emociones a menudo llevan a la reflexión y al aprendizaje en nuestras decisiones futuras.\n• Entender el arrepentimiento puede facilitar procesos de perdón y autocompasión.\n• Al explorar el arrepentimiento, se puede encontrar un sentido de propósito en el dolor emocional.\n• La comunidad científica está comenzando a valorar más los efectos positivos del arrepentimiento.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T10:26:28.000Z",
-      "teaser": "Lo clave en 20 segundos: El arrepentimiento puede ser valioso si aprendemos a gestionarlo adecuadamente.",
+      "teaser": "Lo clave en 20 segundos: Explora cómo el arrepentimiento puede ser valioso para el crecimiento personal.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/60ac/live/8df15bf0-fa32-11f1-b7e9-fba478f7680d.jpg",
       "description": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más incomprendida, pero potencialmente la más valiosa”. Por eso, se propuso reclamarla.",
       "featured": false
@@ -134,11 +160,11 @@
       "slug": "por-que-corea-del-sur-paso-de-ser-un-pais-exportador-de-bebes-a-cerrar-el-ano-sin-autorizar-ninguna-adopcion-internacion",
       "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
       "category": "Mundo",
-      "bullets_20s": "• Corea del Sur ha cambiado su política de adopción internacional en años recientes.\n• Las irregularidades han generado un clima de desconfianza en el sistema de adopciones.\n• Autoridades afirman que es necesario proteger los derechos de los niños involucrados.\n• El país ahora busca incentivar la adopción nacional sobre la internacional.\n• El cierre de adopciones se alinea con un enfoque más crítico hacia las familias adoptivas.",
+      "bullets_20s": "• Corea del Sur fue conocido como un país que permitía la adopción internacional de bebés.\n• En años recientes, se descubrieron irregularidades en los procesos de adopción.\n• Las autoridades decidieron suspender las adopciones internacionales tras varias denuncias.\n• Familias extranjeras que esperaban adoptar se ven afectadas por esta decisión.\n• Los cambios reflejan un enfoque más estricto hacia el bienestar infantil en el país.",
       "source_name": "BBC Mundo",
       "source_url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
       "publish_date": "2026-12-31T04:58:00.000Z",
-      "teaser": "Lo clave en 20 segundos: Corea del Sur cierra adopciones internacionales tras irregularidades graves.",
+      "teaser": "Lo clave en 20 segundos: Corea del Sur cierra adopciones internacionales tras irregularidades detectadas.",
       "image_url": "https://ichef.bbci.co.uk/news/1200/branded_mundo/f3e1/live/c7873d80-045f-11f2-bf77-69cfcc2b6d8b.jpg",
       "description": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras.",
       "featured": false
@@ -7986,11 +8012,11 @@
       "slug": "procedimiento-gestion-de-cobro-judicial-de-cuentas-por-cobrar-remitidas-a-la-oficina-de-asesoria-legal",
       "title": "Procedimiento: Gestión de cobro judicial de cuentas por cobrar remitidas a la Oficina de Asesoría Legal",
       "category": "Costa Rica",
-      "bullets_20s": "• Se establece un procedimiento claro para gestionar cobros judiciales de cuentas.\n• El manual busca optimizar el tránsito de cuentas por cobrar.\n• Instrucciones detalladas para remitir cuentas a la asesoría legal.\n• Se busca agilizar procesos y reducir tiempos de cobro judicial.\n• Este procedimiento es parte de las mejoras administrativas implementadas.",
+      "bullets_20s": "• El procedimiento se centra en el manejo judicial de cuentas por cobrar en Costa Rica.\n• Evalúa la importancia de la asesoría legal en el proceso de cobro efectivo.\n• Establece directrices para asegurar una gestión adecuada de los cobros judiciales.\n• Detalla las fases del proceso y los documentos necesarios para iniciar acciones.\n• Promueve la transparencia en la gestión de deudas y litigios legales.",
       "source_name": "evsolano",
       "source_url": "http://www.tec.ac.cr/procedimiento-gestion-cobro-judicial-cuentas-cobrar-remitidas-oficina-asesoria-legal",
       "publish_date": "2026-12-17T14:10:49.000Z",
-      "teaser": "Lo clave en 20 segundos: Proceso de gestión de cobro judicial para cuentas por cobrar.",
+      "teaser": "Lo clave en 20 segundos: Procedimiento para la gestión de cobros judiciales en Costa Rica.",
       "image_url": "http://www.tec.ac.cr/sites/default/files/default_images/reg_change.png",
       "description": "evsolano",
       "featured": false
@@ -162800,10 +162826,11 @@
       "featured": false
     }
   ],
-  "generated_at": "2026-12-31T13:45:27.469Z",
-  "total": 12523,
-  "removed_soccer_news_count": 1843,
+  "generated_at": "2026-12-31T14:45:28.414Z",
+  "total": 12525,
+  "removed_soccer_news_count": 1844,
   "removed_soccer_news_titles": [
+    "Sídney, la ‘capital mundial del Año Nuevo’, recibe 2027 con sus fuegos artificiales",
     "Portero Diógenes del Santos murió tras accidente de lancha en Brasil",
     "Wembanyama lidera votación para el Juego de las Estrellas de la NBA",
     "La crítica de Rónald Gómez a los jugadores de la Selección de Costa Rica: ‘Usted no tenía que decirle a Wilmer o Paté, venga sepa jugar’",
@@ -162852,7 +162879,6 @@
     "Leonardo Vargas, presidente del Cartaginés: ‘Sí me da para pensar que existan cosas extras que pueden influir’",
     "Jugador de Sporting se devolvió desde México de un día para otro para jugar la final del Apertura 2026",
     "El PSG revalida su título de la Copa Intercontinental",
-    "Presidente de Cartaginés habla del masajista que tiene en problemas al equipo: ‘Está muy dolido’",
-    "Keylor Navas cumple 40 años y desafía el paso del tiempo: ¿Puede llegar a su cuarto Mundial?"
+    "Presidente de Cartaginés habla del masajista que tiene en problemas al equipo: ‘Está muy dolido’"
   ]
 }
